@@ -1,0 +1,45 @@
+## Intro
+* The *template* is the primary CloudFormation artifact. It defines the system that will be provisioned. 
+  It is JSON, with a mechanism for adding comments (funny, I came up with the same scheme for *udp_forwarder*).
+* There are several ways that you can initialize a template. You can start with an existing template, 
+  and you can have the CloudFormer tool create a template from an existing AWS instance. I first tried 
+  CloudFormer, but it was very complicated and wanted to create a a bunch of specifications that 
+  didn't mean anything to me. Finally, I just started with a Rails sample template, and edited this. 
+  It was quite straightforward.
+* Disable 'Rollback' in order to preserve the instance if the provisioning fails. Then you can log in 
+  and check the log files to find out what went wrong.
+* `tail -f /var/log/cfn-init.log` seems to be the best way to track the provisioning.
+* You will see the CloudFormation stack instance listed on the CloudFormation service page, as well as 
+  in the EC2 dashboard.
+
+## Creating a Stack
+* Choose the CloudFormation service from the AWS services menu on the web interface. 
+* Punch "Create Stack" to start the process.
+* Configure:
+  1. In the "Select Template" tab, give the stack a name. Upload the template file from your local machine. 
+  2. In the "Specify Parameters" tab, you can stick with the default values for now. But select an EC2 KeyPair
+     which will allow you to ssh into the instance.
+  3. In the "Options" tab, open the Advanced section, and change "Rollback on Failure" to *No*. This will
+     keep the instance running when the provisioning fails, so that you can log in and diagnose the problem.
+  4. In the "Review" tab, verify that everything looks good, and then mash the Create button. You will be taken
+     to the stack summary page. Select the stack, and go to the Events tab to watch the progress of the stack
+     creation.
+  5. Once the stack is running, the Outputs tab will provide a URL for the new CHORDS portal.
+
+## The Template
+* The most useful bit of information seems to be: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-init.html.
+* *Configsets* have a number of sections, which define different families of actions. The most important fact
+  is the order in which these are executed, which the documentations tells us: 
+
+> The cfn-init helper script processes these configuration sections in the following order: 
+> packages, groups, users, sources, files, commands, and then services. If you require a different 
+> order, separate your sections into different config keys, and then use a configset that specifies 
+> the order in which the config keys should be processed.
+
+## Eclipse
+* You can install the AWS Tools For Eclipse, which provides an Eclipse interface to AWS.
+* However, access credentials  (Access Key ID and a Secret Key) are required for this remote access. These are part of the AWS IAM system. You can go to that page, select the user, and see a list of Access Key ID. The Secret Key is only avaiable once, when you create an Access Key. Save both in a secure location.
+
+
+
+
