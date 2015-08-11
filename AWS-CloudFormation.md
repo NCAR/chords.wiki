@@ -1,6 +1,7 @@
 ## Intro
 * The *template* is the primary CloudFormation artifact. It defines the system that will be provisioned. 
-  It is JSON, with a mechanism for adding comments (funny, I came up with the same scheme for *udp_forwarder*).
+  It is JSON, with a mechanism for adding comments (funny, I came up a similar configuration
+  scheme for *udp_forwarder*).
 * There are several ways that you can initialize a template. You can start with an existing template, 
   and you can have the CloudFormer tool create a template from an existing AWS instance. I first tried 
   CloudFormer, but it was very complicated and wanted to create a a bunch of specifications that 
