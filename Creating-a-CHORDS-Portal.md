@@ -1,7 +1,9 @@
 * Choose the *CloudFormation* service from the AWS [services page](https://aws.amazon.com/).
 * Mash *Create Stack* to start the CloudFormation wizard.
 * Configure:
-  1. In the "Select Template" page, give the stack a name. Choose to load the template from S3 at: https://s3-us-west-2.amazonaws.com/chords-template/chords.template.
+  1. In the "Select Template" page, give the stack a name. Paste the following link into 
+     "Specify an S3 template URL": 
+    * https://s3-us-west-2.amazonaws.com/chords-template/chords.template
   2. In the "Specify Parameters" page, you can stick with the default values for now. But select an EC2 KeyPair. 
      This will allow you to ssh into the instance.
   3. In the "Review" page, verify that everything looks good, and then mash the *Create* button. You will be taken
