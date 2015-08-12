@@ -4,7 +4,7 @@
   1. In the "Select Template" page, give the stack a name. Paste the following link into 
      "Specify an S3 template URL": 
     * https://s3-us-west-2.amazonaws.com/chords-template/chords.template
-  2. In the "Specify Parameters" page, you can stick with the default values for now. But select an EC2 KeyPair. 
+  2. In the "Specify Parameters" page, select an EC2 KeyPair for *KeyName*. 
      This will allow you to ssh into the instance.
   3. In the "Review" page, verify that everything looks good, and then mash the *Create* button. You will be taken
      to the stack summary page. Select the stack, and go to the *Events* tab to watch the progress of the stack
