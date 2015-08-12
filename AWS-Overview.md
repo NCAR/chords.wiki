@@ -1,14 +1,14 @@
 Amazon Web Services can be a bit overwhelming. When last counted, there were 48 tools listed on the [front page](https://us-west-2.console.aws.amazon.com/).
 
 We primarily use these three:
-* **EC2**: This is the Elastic Cloud Computing dashboard). It is used to manage instances of virtual 
+* **EC2**: This is the Elastic Cloud Computing dashboard. It is used to manage instances of virtual 
   machines. Stacks started by OpsWorks and CloudFormation will both appear here.
 * **CloudFormation**: Used to instantiate stacks based on a template. The template can prompt for user
   provided parameters, to customize the instance. This facility is employed by users who are spinning up 
-  their own CHORDS instance. N.B. We need to find a way to update CHORDS Rails software on a running CHORDS
-  instance, without loosing the existing database.
+  their own CHORDS instance. *N.B. We need to find a way to update CHORDS Rails software on a running CHORDS
+  instance, without loosing the existing database.*
 * **OpsWorks**: A DevOps application management service. It allows you to package and instantiate systems that 
-  are a combination of operating system, services and applications (Linux, MySql, Rails, custom code). It's
+  are a combination of operating system, services and applications (Linux, MySql, Rails, custom code). Its
   big advantage seems to be that there is a one-button capability to redeploy the CHORDS application
-  code, without regenerating system. This means that the existing database will not be lost.
+  code, without regenerating the system. This means that the existing database will not be lost.
 
