@@ -25,7 +25,8 @@ I don't know what 'update' means).
 * Choose the CloudFormation service from the AWS services menu on the web interface. 
 * Punch "Create Stack" to start the process.
 * Configure:
-  1. In the "Select Template" tab, give the stack a name. Upload the template file from your local machine. 
+  1. In the "Select Template" tab, give the stack a name. Upload the template file from your local machine,
+     or have it fectched from S3 at: https://s3-us-west-2.amazonaws.com/chords-template/chords.template.
   2. In the "Specify Parameters" tab, you can stick with the default values for now. But select an EC2 KeyPair
      which will allow you to ssh into the instance.
   3. In the "Options" tab, open the Advanced section, and change "Rollback on Failure" to *No*. This will
