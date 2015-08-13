@@ -1,4 +1,4 @@
-## Notes
+## Hints
 * The *template* is the primary CloudFormation artifact. It defines the system that will be provisioned. 
   It is JSON, with a mechanism for adding comments (funny, I came up a similar configuration
   scheme for *udp_forwarder*).
@@ -37,6 +37,7 @@ I don't know what 'update' means).
   5. Once the stack is running, the Outputs tab will provide a URL for the new CHORDS portal.
 
 ## The Template
+### Notes
 * The most useful bit of information seems to be: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-init.html.
 * Being JSON, it's really easy to create a malformed template. There are tools, such as the AWS Eclipse add-on,
   which can verify well formed JSON.
@@ -51,13 +52,45 @@ I don't know what 'update' means).
 > order, separate your sections into different config keys, and then use a configset that specifies 
 > the order in which the config keys should be processed.
 
+### Structure
+The [AWS CloudFormation Reference](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html)
+is the ultimate source of information. However, it doesn't give a very good
+"big picture" overview of how everything fits together. Here are some concepts that I've gleaned.
+
+The [template anatomy](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/template-anatomy.html)
+is a good place to start. 
+
+The only required section is *Resources*, but our template contains the following
+top-level sections:
+* *Description*: A concise summary of what the stack provides.
+* *Parameters*: User settable parameters that will appear during the CloudFormation stack creation process.
+* *Mappings*: Simply a set of hashes that other parts of the template can reference.
+* *Resources*: This is the main section, with multiple entries. Each resource defines an AWS resource
+  that will be provisioned or referenced. Thus, you might have resources defined for an EC2 instance, an 
+  ElasticIP value, an S3 bucket, etc. You can provision multiple EC2 Instances if that is your
+  stack architecture design.
+* *Outputs*: Defines results from the stack creation process that will appear in the Outputs tab
+  of the CloudFormation console.
+
+### The EC2 Instance Resource
+The CHORDS template specifies one machine image resource, which is named *WebServer*. Within *WebServer* 
+are the following sections:
+* *Type*: Specifies an EC2 Instance.
+* *Properties*: Information on how to build the EC2 instance. The name of a canned AWS AMI is determined,
+  security groups are assigned, and so on. The *UserData* section specifies a script which will be
+  run once when the instance is finally running. This script initiates installation of the application
+  infrastructure.
+* *MetaData*: This specifies a JSON structure that will be available to the *UserData* script, once the 
+  EC2 instance is running. For CHORDS, the *UserData* calls *cfn-int*, which uses this information.
+  *This is where the bulk of the application bootstrapping takes place.*
+* *CreationPolicy*: Specifies a time limit allowed for stack creation.
+
 ## Eclipse
 * You can easily survive without using Eclipse, just using the online AWS management tools.
 * You can install the AWS Tools For Eclipse, which provides an Eclipse interface to AWS.
 * However, access credentials  (Access Key ID and a Secret Key) are required for this remote access. These 
   are part of the AWS IAM system. You can go to that page, select the user, and see a list of Access Key ID. 
   The Secret Key is only available once, when you create an Access Key. Save both in a secure location.
-
 
 
 
