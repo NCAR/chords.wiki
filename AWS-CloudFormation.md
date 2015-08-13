@@ -25,8 +25,8 @@ You mash the *Create Stack* button. This is roughly what happens:
 
 The process of provisioning the CHORDS EC2 instance (aka *WebServer*) is roughy as follows:
  1. *WebServer::Properties::ImageId* specifies an AMI that will be instantiated.
- 2. *WebServer::Properties::UserData* contains a script that will be run after the instance is running. 
-   For CHORDS, this script runs [*cfn-init*](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-init.html).
+ 2. *WebServer::Properties::UserData* contains a script that will be executed after the instance is running. 
+   For CHORDS, this script then runs [*cfn-init*](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-init.html).
  3. *cfn-init* follows the recipe provided in *WebServer::MetaData::AWS::CloudFormation::Init to install
    all of CHORDS infrastructure. The [AWS::CloudFormation::Init reference](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-init.html)
    describes the format and functions of the JSON specification.
