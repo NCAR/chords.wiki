@@ -14,7 +14,8 @@
 
 After the creation has started, you will be taken 
 to the stack summary page. Select the stack, and go to the *Events* tab to watch the progress 
-of the stack creation. It usually takes about 4 minutes to complete.
+of the stack creation. It usually takes about 4 minutes to complete, but it can take much longer, 
+depending upon AWS loads.
 
 Once the stack is running, the *Outputs* tab will provide a URL for the new CHORDS Portal. Click on the 
 link to access the portal.
