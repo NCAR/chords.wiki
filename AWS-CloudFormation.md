@@ -16,25 +16,20 @@
   in the EC2 dashboard.
 * If you stop or restart the instance, a new IP will be assigned to it.
 
-## Creating a Stack
-A stack is simply an EC2 instance of your template. You start the provisioning process from the CloudFormation
-service, but after that you control the instance from the EC2 dashboard. Two exceptions are that you can
-update, and/or delete the stack (instance) from the same CloudFormation service. (At the moment
-I don't know what 'update' means).
+## What Happens When Creating a Stack
+You mash the *Create Stack* button. This is roughly what happens:
+ 1. CloudFormation parses your template. The items in the *Parameters* section are extracted.
+ 2. You are presented with configuration pages, letting you set or override defaults for the parameters.
+ 3. Provisioning for each item in the *Resources* is begun.
+ 4. When the resources are provisioned, items defined on the *Output* section are displayed in the output tab.
 
-* Choose the CloudFormation service from the AWS services menu on the web interface. 
-* Punch "Create Stack" to start the process.
-* Configure:
-  1. In the "Select Template" tab, give the stack a name. Upload the template file from your local machine,
-     or have it fectched from S3 at: https://s3-us-west-2.amazonaws.com/chords-template/chords.template.
-  2. In the "Specify Parameters" tab, you can stick with the default values for now. But select an EC2 KeyPair
-     which will allow you to ssh into the instance.
-  3. In the "Options" tab, open the Advanced section, and change "Rollback on Failure" to *No*. This will
-     keep the instance running when the provisioning fails, so that you can log in and diagnose the problem.
-  4. In the "Review" tab, verify that everything looks good, and then mash the Create button. You will be taken
-     to the stack summary page. Select the stack, and go to the Events tab to watch the progress of the stack
-     creation.
-  5. Once the stack is running, the Outputs tab will provide a URL for the new CHORDS portal.
+The process of provisioning the CHORDS EC2 instance (aka *WebServer*) is roughy as follows:
+ 1. *WebServer::Properties::ImageId* specifies an AMI that will be instantiated.
+ 2. *WebServer::Properties::UserData* contains a script that will be run after the instance is running. 
+   For CHORDS, this script runs [*cfn-init*](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-init.html).
+ 3. *cfn-init* follows the recipe provided in *WebServer::MetaData::AWS::CloudFormation::Init to install
+   all of CHORDS infrastructure. The [AWS::CloudFormation::Init reference](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-init.html)
+   describes the format and functions of the JSON specification.
 
 ## The Template
 ### Notes
@@ -91,6 +86,5 @@ are the following sections:
 * However, access credentials  (Access Key ID and a Secret Key) are required for this remote access. These 
   are part of the AWS IAM system. You can go to that page, select the user, and see a list of Access Key ID. 
   The Secret Key is only available once, when you create an Access Key. Save both in a secure location.
-
 
 
