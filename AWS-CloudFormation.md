@@ -33,7 +33,8 @@ The process of provisioning the CHORDS EC2 instance (aka *WebServer*) is roughy 
 
 ## The Template
 ### Notes
-* The most useful bit of information seems to be: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-init.html.
+* The key section is the resource *MetaData*, which is used by *cfn-init*. The most useful reference is
+  [AWS::CloudFormation::Init reference](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-init.html).
 * Being JSON, it's really easy to create a malformed template. There are tools, such as the AWS Eclipse add-on,
   which can verify well formed JSON.
 * However, it seems that the only way to debug a template is to repeatedly create a new stack, ssh into
@@ -86,5 +87,4 @@ are the following sections:
 * However, access credentials  (Access Key ID and a Secret Key) are required for this remote access. These 
   are part of the AWS IAM system. You can go to that page, select the user, and see a list of Access Key ID. 
   The Secret Key is only available once, when you create an Access Key. Save both in a secure location.
-
 
