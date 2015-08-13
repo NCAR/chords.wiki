@@ -33,7 +33,7 @@ The process of provisioning the CHORDS EC2 instance (aka *WebServer*) is roughy 
 
 ## The Template
 ### Notes
-* The key section is the resource *MetaData*, which is used by *cfn-init*. The most useful reference is
+* The key section is the resource *MetaData*, which is used by *cfn-init*. The most useful reference is the
   [AWS::CloudFormation::Init reference](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-init.html).
 * Being JSON, it's really easy to create a malformed template. There are tools, such as the AWS Eclipse add-on,
   which can verify well formed JSON.
