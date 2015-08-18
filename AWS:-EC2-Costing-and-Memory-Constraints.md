@@ -15,10 +15,12 @@ t2.micro and t2.medium were tested with the CloudFormation template, which uses 
 the rails server bloats up significantly over time. After a day of usage, with about a few measurements per second,
 the t2.micro ran out of available memory, and had to be stopped/started. The server will then start with a small memory footprint again.
 
-There are two messages here:
+There are several messages here:
 * When running *rails server*, ssh in and monitor the size of the ruby process. Plan to start/stop occasionally.
   It might make sense to just do a daily cycle.
 * We should plan to switch the CloudFormation template to use Apache and Passenger, which are suited to operational
   usage.
+* Also, the OpsWorks system sets up some swap space, although it's quite small. The CloudFormation template does
+  not. Should we include swap space? Need to be somewhat careful that it doesn't incur significant disk fees.
 
 
