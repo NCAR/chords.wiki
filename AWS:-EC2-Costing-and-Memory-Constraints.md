@@ -18,8 +18,10 @@ the t2.micro ran out of available memory, and had to be stopped/started. The ser
 There are several messages here:
 * When running *rails server*, ssh in and monitor the size of the ruby process. Plan to start/stop occasionally.
   It might make sense to just do a daily cycle.
-* We should plan to switch the CloudFormation template to use Apache and Passenger, which are suited to operational
-  usage.
+* We have switched to the CloudFormation template to use Apache and Passenger, which are suited to operational
+  usage. Have seen an instance which, after running for a few weeks, *nginx* returns a 502:Bad Gateway error.
+  Suspect that there may be a resource issue here. Oddly enough, the OpsWorks instance which has been running
+  for months, doesn't exhibit this behavior.
 * Also, the OpsWorks system sets up some swap space, although it's quite small. The CloudFormation template does
   not. Should we include swap space? Need to be somewhat careful that it doesn't incur significant disk fees.
 
