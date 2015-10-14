@@ -2,8 +2,10 @@ Gary configured the FL, ML and NWSC weather stations to fork their UDP packets t
 This happens on the digikey serial-to-network devices.
 
 The *udp_forwarder* is running on chords.fl-ext.ucar.edu, and translates the datagrams to http: GETs, 
-which are sent to chords.dyndns.org. The process is managed by *systemd*, configured 
-in */usr/lib/systemd/system/chords_udp_forwarder.service*:
+which are sent to chords.dyndns.org. The process is managed by *systemd*.
+
+## Systemd Configuration
+*chords_udp_forwarder* is configured  in */usr/lib/systemd/system/chords_udp_forwarder.service*:
 
     #
     # Systemd unit description for managing the CHORDS udp_forwarder.
