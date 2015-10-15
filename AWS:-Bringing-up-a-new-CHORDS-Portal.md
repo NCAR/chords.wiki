@@ -18,7 +18,7 @@ of the stack creation. It usually takes about 4 minutes to complete, but it can 
 depending upon AWS loads.
 
 Once the stack is running, the *Outputs* tab will provide a URL for the new CHORDS Portal. Click on the 
-link to access the portal.
+link to access the Portal.
 
 If the provisioning fails, the instance will be stopped, and you won't know why. You can redo the process, 
 and disable the rollback, so that the instance is left running. To do this, when on the *Options* page, 
