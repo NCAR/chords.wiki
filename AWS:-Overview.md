@@ -5,8 +5,11 @@ We primarily use these services:
   machines. Stacks started by OpsWorks and CloudFormation will both appear here.
 * **CloudFormation**: Used to instantiate stacks based on a template. The template can prompt for user
   provided parameters, to customize the instance. This facility is employed by users who are spinning up 
-  their own CHORDS instance. *N.B. We need to find a way to update CHORDS Rails software on a running CHORDS
-  instance, without loosing the existing database.*
+  their own CHORDS instance. Stopping and starting a Portal instance will preserve the database. To update the software running on this kind of portal:
+  * *ssh* into the portal using the AWS instance key.
+  * *cd chords_testbed*
+  * *sudo git pull*
+  * This process works as long as there are no database or gem updates. For the latter, a more complex procedure is required.
 * **OpsWorks**: A DevOps application management service. It allows you to package and instantiate systems that 
   are a combination of operating system, services and applications (Linux, MySql, Rails, custom code). Its
   big advantage seems to be that there is a one-button capability to redeploy the CHORDS application
