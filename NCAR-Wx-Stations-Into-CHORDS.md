@@ -10,6 +10,11 @@ which are sent to chords.dyndns.org. The process is managed by *systemd*.
     #
     # Systemd unit description for managing the CHORDS udp_forwarder.
     #
+    # Systemd convention locates this file in /usr/lib/systemd/system/chords_udp_forwarder.service,
+    # with a link to it from /etc/systemd/system/multi-user.target.wants/chords_udp_forwarder.service
+    # 
+    # To customize the udp_forwarder command line, edit /usr/lib/systemd/system/chords_udp_forwarder.service
+    #
     # When you make a change to a service file:
     #  systemctl daemon-reload
     #
@@ -17,22 +22,25 @@ which are sent to chords.dyndns.org. The process is managed by *systemd*.
     #  systemctl enable chords_udp_forwarder
     #  systemctl start  chords_udp_forwarder
     #
+    # To restart:
+    #  systemctl restart chords_udp_forwarder
+    #
+    # "ps -eo cmd" is a good way to see if the command is running.
+    #
     # Here's how to see your log files:
     #  since the last boot:
-    #    journalctl -b -0 _SYSTEMD_UNIT=chords_udp_forwarder.service
+    #    journalctl -b -u chords_udp_forwarder.service
     #  To "follow" the log messages add a -f  (like tail -f):
-    #    journalctl -f _SYSTEMD_UNIT=chords_udp_forwarder.service
+    #    journalctl -f -u chords_udp_forwarder.service
     #
     [Unit]
     Description=CHORDS UDP Forwarder
 
     [Service]
     Type=simple
-    ExecStart=/usr/local/src/chords_testbed/bin/udp_forwarder/udp_forwarder.rb -v -c \
-       /usr/local/src/chords_testbed/bin/udp_forwarder/ncar_wx.json
+    ExecStart=/usr/local/src/chords_testbed/bin/udp_forwarder/udp_forwarder.rb -v -c /usr/local/src/chords_testbed/bin/udp_forwarder/ncar_wx.json
     Restart=always
     RestartSec=10
 
     [Install]
     WantedBy=multi-user.target
-
