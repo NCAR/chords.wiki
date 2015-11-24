@@ -2,7 +2,7 @@ Meteobridge is the internet appliance used by Charlie's wx station to capture da
 
 A typical URL specification is:
 
-`http://192.168.0.43:3000/measurement?time=[YYYY]:[MM]:[DD]T[hh]:[mm]:[ss],wind=[wind0wind-act],tdry=[th0temp-act],dewpt=[th0dew-act],rainrate=[rain0rate-act],raintotal=[rain0total-act]`
+`http://name.chordsrt.com/measurement?time=[YYYY]:[MM]:[DD]T[hh]:[mm]:[ss],wind=[wind0wind-act],tdry=[th0temp-act],dewpt=[th0dew-act],rainrate=[rain0rate-act],raintotal=[rain0total-act],key=xxxx`
 
 which produces:
 
