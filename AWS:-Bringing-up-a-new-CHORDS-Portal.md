@@ -1,6 +1,6 @@
 ## Depricated
 
-This process is now covered more accurately at ncar.github.io/chords_portal.
+This process is now covered more accurately at the [CHORDS Portal User Site](ncar.github.io/chords_portal).
 
 * Choose the *CloudFormation* service from the AWS [services page](https://aws.amazon.com/).
 * Mash *Create Stack* to start the CloudFormation wizard.
