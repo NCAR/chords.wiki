@@ -1,6 +1,6 @@
 ## Running on your local dev system
 
-* to start a development system:
+* to start the server in development mode:
 
     cd chords_portal
     bundle exec passenger start --port 3000 -e development
