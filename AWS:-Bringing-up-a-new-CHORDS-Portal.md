@@ -1,4 +1,4 @@
-## Depricated
+## Deprecated
 
 This process is now covered more accurately at the [CHORDS Portal User Site](http://ncar.github.io/chords_portal).
 
