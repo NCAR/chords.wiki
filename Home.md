@@ -1,1 +1,1 @@
-Welcome to the chords_testbed wiki!
+Welcome to the chords_portal wiki!
