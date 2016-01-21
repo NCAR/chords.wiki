@@ -10,7 +10,7 @@ The script can be downloaded from GitHub thusly:
 To try it out, do:
 
     cd paws_to_chords
-    ./paws_to_chords.py -v -c config.json
+    python paws_to_chords.py -v -c config.json
 
 The sample configuration has bogus values for sensitive items. The script will scrape the files in
 the sample_data directory, and try to send a couple of URL's to http://xxxx.xxxx.xxx.
