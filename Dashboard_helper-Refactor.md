@@ -6,7 +6,7 @@ The original dashboard_helper submitted a query for each individual instrument. 
 this created 15 queries. The code was refactored so that the same information was collected for all instruments,
 reducing the number of queries down to a constant 3.
 
-This table presents the results, which were scraped from the Rails log. It conveniently provides a summary of
+This table presents the results, which were scraped from the Rails log. The log conveniently provides a summary of
 the total time, the time spent evaluating the view, and the time spent in the database access, for rendering
 of a page.
 
