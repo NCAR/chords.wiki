@@ -1,21 +1,39 @@
 Experimenting with heroku. 
-* For some reason, it didn't seem to recognize mysql, so I created a branch named hero, which was copied from the
-  _pg_ postgres branch. 
+
+## Bringing up a portal
+
+Install the heroku command line tool from the heroku web site. From then on the _heroku_ command
+will be used.
+
+* For some reason, it didn't seem to recognize mysql, so I used the _pg_ branch.
 * Make sure that _gem 'rails_12factor'_ is in the Gemfile. If you have to add it, do a _bundle install_, 
   and then check Gemfile and Gemfile.lock into the repository.
 
+Clone and switch to the _pg_ branch:
+
     git clone https://github.com/NCAR/chords_portal.git
     cd chords_portal
-    git checkout hero
+    git checkout pg
 
-Create the heroku app:
+Create the heroku app. Note the special git push command, which pushed the local _pg_ branch to a branch named master:
 
-    heroku create chords-hero
-    git push heroku hero:master
+    heroku create chords-pg
+    git push heroku pg:master
     heroku run rake db:migrate
     heroku run rake db:seed
 
 Shortcut to open the web page:
+
     heroku open
 
+## Heroku hints
 
+|    Command  |Action                                                    |
+|-------------|----------------------------------------------------------|
+|heroku psql  |You can easily connect to the remote database, using psql.|
+|heroku bash  |Open a shell on your remote system.                       |
+|heroku logs -t|Tail the logs on the remote system .                     |
+|heroku logs -n 500|Look at the last 500 log lines.                      |
+
+
+    
