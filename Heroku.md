@@ -1,17 +1,21 @@
-
-Add _gem 'rails_12factor'_ to the Gemfile.
+Experimenting with heroku. 
+* For some reason, it didn't seem to recognize mysql, so I created a branch named hero, which was copied from the
+  _pg_ postgres branch. 
+* Make sure that _gem 'rails_12factor'_ is in the Gemfile. If you have to add it, do a _bundle install_, 
+  and then check Gemfile and Gemfile.lock into the repository.
 
     git clone https://github.com/NCAR/chords_portal.git
     cd chords_portal
     git checkout hero
-    bundle install
-    git add Gemfile.lock
-    git commit -m"Added rails_12factor"
-    heroku config:add RACK_ENV=development RAILS_ENV=development
-    heroku config:add BUILDPACK_URL=https://github.com/joelcogen/heroku-buildpack-rails-unicorn-nginx
+
+Create the heroku app:
+
+    heroku create chords-hero
     git push heroku hero:master
     heroku run rake db:migrate
     heroku run rake db:seed
+
+Shortcut to open the web page:
     heroku open
 
 
