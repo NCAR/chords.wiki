@@ -6,8 +6,13 @@ Install the heroku command line tool from the heroku web site. From then on the 
 will be used.
 
 * For some reason, it didn't seem to recognize mysql, so I used the _pg_ branch.
+* Trying to get the development version was also difficult, so I let heroku start up the default 
+  production configuration. Note that heroku will ignore our database.yml, and ceate it's own.
 * Make sure that _gem 'rails_12factor'_ is in the Gemfile. If you have to add it, do a _bundle install_, 
   and then check Gemfile and Gemfile.lock into the repository.
+
+**Eventually I got the site running. But _best_in_place_ doesn't work on this deployment, and so nothing 
+can be configured.**
 
 Clone and switch to the _pg_ branch:
 
@@ -31,9 +36,11 @@ Shortcut to open the web page:
 |    Command  |Action                                                    |
 |-------------|----------------------------------------------------------|
 |heroku psql  |You can easily connect to the remote database, using psql.|
-|heroku bash  |Open a shell on your remote system.                       |
+|heroku run bash|Open a shell on your remote system.                     |
 |heroku logs -t|Tail the logs on the remote system .                     |
 |heroku logs -n 500|Look at the last 500 log lines.                      |
+|heroku open  |Browse to the website (saves finding and typing the URL)  |
+
 
 
     
