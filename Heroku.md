@@ -12,8 +12,8 @@ will be used.
 * Make sure that _gem 'rails_12factor'_ is in the Gemfile. If you have to add it, do a _bundle install_, 
   and then check Gemfile and Gemfile.lock into the repository.
 
-**Eventually I got the site running. But _best_in_place_ doesn't work on this deployment, and so nothing 
-can be configured.**
+**Eventually I got the site running. But for some reason, assets are not getting served properly, and so 
+  the site is useless.** It seems to have something to do with the handling of assets in rails production mode.
 
 Clone and switch to the _pg_ branch:
 
