@@ -2,7 +2,7 @@
 
 It took a bit of learning and fiddling to get CHORDS going on heroku. There were a few stumbling blocks:
 
-* heroku does not look fondly upon development mode.
+* heroku does not look fondly upon development mode. And so production mode is used.
 * A special _git push_ is required to deploy a non-master branch.
 * _Rails.configuration.database_configuration[Rails.env]["database"]_ does not return the name of the actual heroku database.
 * _gem 'rails_12factor'_ had to be added to Gemfile, for asset serving. It doesn't seem to work though.
