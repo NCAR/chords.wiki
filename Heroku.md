@@ -1,9 +1,14 @@
-Experimenting with heroku. 
+## Summary 
+
+**Eventually I got the site running. But for some reason, assets are not getting served properly, and so the site is useless.** It seems to have something to do with the handling of assets in rails production mode. This is strictly a production mode issue, as the same problem shows up if I run on my local machine in production mode.
 
 ## Bringing up a portal
 
+### Heroku CLI
 Install the heroku command line tool from the heroku web site. From then on the _heroku_ command
 will be used.
+
+### Steps
 
 * For some reason, it didn't seem to recognize mysql, so I used the (postgres) _pg_ branch.
 * Trying to get the development version was also difficult, so I let heroku start up the 
@@ -11,11 +16,6 @@ will be used.
   it's own creation.
 * Make sure that _gem 'rails_12factor'_ is in the Gemfile. If you have to add it, do a _bundle install_, 
   and then check Gemfile and Gemfile.lock into the repository.
-
-**Eventually I got the site running. But for some reason, assets are not getting served properly, and so 
-  the site is useless.** It seems to have something to do with the handling of assets in rails production mode.
-  This is strictly a production mode issue, as the same problem shows up if I run on my local machine in
-  production mode.
 
 Clone and switch to the _pg_ branch:
 
