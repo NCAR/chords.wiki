@@ -5,7 +5,7 @@ which are sent to chords.dyndns.org. The process is managed by *systemd*.
 
 ## Systemd Configuration
 *chords_udp_forwarder* is configured  in */usr/lib/systemd/system/chords_udp_forwarder.service* (the following 
-are comments from chords_portal/bin/udp_forwarder/chords_udp_forwarder.service):
+are comments from bin/udp_forwarder/chords_udp_forwarder.service):
 
     #
     # Systemd unit description for managing the CHORDS udp_forwarder.
