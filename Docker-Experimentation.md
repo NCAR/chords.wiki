@@ -1,4 +1,14 @@
 ## Random Notes on Docker Prototyping
+This will change as I figure out the correct way to do it.
+
+* Using docker-compose to create multiple cooperating containers. The containers are:
+  * app: The rails app code and web server
+  * mysql: The mysql database.
+* Running Rails with the builtin WEBrick server. A next step is to add nginx.
+* Modifications to config/database to access the mysql server running in the other container:
+  * Removed username, password and socket.
+  * Added host, port.
+  * Need to figure out how to do the username/password specification, especially for production mode.
 
 docker-compose.yml:
 
