@@ -1,4 +1,4 @@
-## Random Notes on Docker Prototyping
+### Random Notes on Docker Prototyping
 This will change as I figure out the correct way to do it.
 
 * Using docker-compose to create multiple cooperating containers. The containers are:
@@ -9,6 +9,8 @@ This will change as I figure out the correct way to do it.
   * Removed username, password and socket.
   * Added host, port.
   * Need to figure out how to do the username/password specification, especially for production mode.
+* Addition to config/application.rb, so that rails would stop complaining about writing to the console:
+    * _config.web_console.whitelisted_ips = '192.168.0.0/16'_
 
 docker-compose.yml:
 
@@ -31,10 +33,15 @@ docker-compose.yml:
 
 Creating the images:
 
-    docker-compose build
-    docker-compose up -d  
+    # Build the containers
+    docker-compose build                    
+    # Start the rails server (app) and database (mysql) containers
+    docker-compose up -d 
+    # Run new app containers, each one executing one rake command.
+    # The containers will stop themselves after each command.              
     docker-compose run app rake db:create
     docker-compose run app rake db:migrate
     docker-compose run app rake db:seed
 
+* At this point a complete portal system is running and available.
 * If the startup of the database complains that it is already running, that's because a mysql pid file exists in the tmp directory (in the directory you are running the docker image from). _rm -f tmp_ and run _docker-compose up -d_ again.
