@@ -8,6 +8,8 @@ This will change as I figure out the correct way to do it.
 > eval $(docker-machine env)  
 > docker-compose up -d  
 
+Then browse to the [CHORDS portal](http://192.168.100.99)
+
 ### Details
 Clone the docker branch of _chords_portal_. There will be two small docker related files in the top directory: 
 _Dockerfile_ and _docker-compose.yml_.
