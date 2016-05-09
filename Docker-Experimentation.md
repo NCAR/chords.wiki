@@ -5,7 +5,7 @@ This will change as I figure out the correct way to do it.
 
 > git clone -b docker https://github.com/NCAR/chords_portal.git  
 > cd chords_portal  
-> docker-compose build  
+> eval $(docker-machine env)  
 > docker-compose up -d  
 
 ### Details
