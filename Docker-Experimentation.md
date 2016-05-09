@@ -1,6 +1,14 @@
 ### Random Notes on Docker Prototyping
 This will change as I figure out the correct way to do it.
 
+### Quickstart
+
+> git clone -b docker https://github.com/NCAR/chords_portal.git  
+> cd chords_portal  
+> docker-compose build  
+> docker-compose up -d  
+
+### Details
 Clone the docker branch of _chords_portal_. There will be two small docker related files in the top directory: 
 _Dockerfile_ and _docker-compose.yml_.
 
