@@ -4,54 +4,16 @@ This will change as I figure out the correct way to do it.
 * Using docker-compose to create multiple cooperating containers. The containers are:
   * app: The rails app code and web server
   * mysql: The mysql database.
-* Running Rails with the builtin WEBrick server. A next step is to add nginx.
-* Modifications to config/database to access the mysql server running in the other container:
-  * Removed username, password and socket.
-  * Added host, port.
-  * Need to figure out how to do the username/password specification, especially for production mode.
+* Running Rails with the passenger.
+* Modifications to config/database.yml to access the mysql server running in the other container:
+  * Replaced socket with host and port.
 * Addition to config/application.rb, so that rails would stop complaining about writing to the console:
     * _config.web_console.whitelisted_ips = '192.168.0.0/16'_
 
-Dockerfile for CHORDS rails server:
-
-    FROM ruby:2.2 
-    MAINTAINER martinc@ucar.edu
-    
-    # Install apt based dependencies required to run Rails as 
-    # well as RubyGems. As the Ruby image itself is based on a 
-    # Debian image, we use apt-get to install those.
-    RUN apt-get update && apt-get install -y \ 
-      build-essential \ 
-      nodejs
-    
-    # Configure the main working directory. This is the base 
-    # directory used in any further RUN, COPY, and ENTRYPOINT 
-    # commands.
-    RUN mkdir -p /app 
-    WORKDIR /app
-    
-    # Copy the Gemfile as well as the Gemfile.lock and install 
-    # the RubyGems. This is a separate step so the dependencies 
-    # will be cached unless changes to one of those two files 
-    # are made.
-    COPY Gemfile Gemfile.lock ./ 
-    RUN gem install bundler && bundle install --jobs 20 --retry 5
-      
-    # Copy the main application.
-    COPY . ./
-    
-    # Expose port 3000 to the Docker host, so we can access it 
-    # from the outside.
-    EXPOSE 3000
-    
-    # Configure an entry point, so we don't need to specify 
-    # "bundle exec" for each of our commands.
-    ENTRYPOINT ["bundle", "exec"]
-    
-    # The main command to run when the container starts. Also 
-    # tell the Rails dev server to bind to all interfaces by 
-    # default.
-    CMD ["rails", "server", "-b", "0.0.0.0"]
+Dockerfile for creating the Rails app server:
+ * Based on the Docker ruby:2.2 image.
+ * apt-get build-essential nodejs mysql-client. Mysql-client is added so that mysql commands can
+   be issued to give the chords user permissions to use the databases.
 
 docker-compose.yml:
 
