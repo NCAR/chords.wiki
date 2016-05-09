@@ -31,8 +31,8 @@ Procedure:
  * Create and run the containers:
 >   docker-compose up -d
    
-   This will run _/chords_startup.sh_ in the _app_ container after it has booted. This performs
-   various initialization tasks, and then runs the Rails server.
+   This will create the _mysql_ and _app_ containers. It runs _/chords_startup.sh_ in the _app_ container after it has 
+   booted. This script performs various initialization tasks, and then runs the Rails server.
  
  * At this point a complete portal system is running and available. The two containers will be named _chordsportal_app_1_
    and _chordsportal_mysql_1_.
