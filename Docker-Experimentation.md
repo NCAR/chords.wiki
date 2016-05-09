@@ -20,7 +20,7 @@ The _Dockerfile_ for creating the Rails app server is:
    be issued to give the chords user permissions to use the databases.
 
 Although there is a CMD in the Dockerfile which runs the server, it is overridden by the command
-specified in _docker_compose.yml, which tells _/chords_startup.sh_ to be run on initial boot up
+specified in _docker_compose.yml_, which tells _/chords_startup.sh_ to be run on initial boot up
 of the Rails server.
 
 Procedure:
