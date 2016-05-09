@@ -1,50 +1,55 @@
 ### Random Notes on Docker Prototyping
 This will change as I figure out the correct way to do it.
 
+Clone the docker branch of _chords_portal_. There will be two small docker related files in the top directory: 
+_Dockerfile_ and _docker-compose.yml_.
+
+We are:
 * Using docker-compose to create multiple cooperating containers. The containers are:
-  * app: The rails app code and web server
-  * mysql: The mysql database.
+  * app: The rails app code and web server. Customized from a ruby image.
+  * mysql: The mysql database. This uses a stock mysql image.
 * Running Rails with the passenger.
 * Modifications to config/database.yml to access the mysql server running in the other container:
   * Replaced socket with host and port.
 * Addition to config/application.rb, so that rails would stop complaining about writing to the console:
     * _config.web_console.whitelisted_ips = '192.168.0.0/16'_
 
-Dockerfile for creating the Rails app server:
+The Dockerfile for creating the Rails app server is:
  * Based on the Docker ruby:2.2 image.
- * apt-get build-essential nodejs mysql-client. Mysql-client is added so that mysql commands can
+ * Issues "apt-get build-essential nodejs mysql-client". Mysql-client is added so that mysql commands can
    be issued to give the chords user permissions to use the databases.
 
-docker-compose.yml:
+Although there is a CMD in the Dockerfile which runs the server, it is overridden by the command
+specified on _docker_compose.yml, which names _chords_startup.sh_ to be run on initial boot up
+of the Rails server.
 
-    app:
-      build: .
-      command: bundle exec rails server -p 3000 -b '0.0.0.0'
-      volumes:
-        - .:/app
-      ports:
-        - "3000:3000"
-      links:
-        - mysql
+Using docker-compose:
+ * Change to the _chords_portal_ directory.
+ * Build the images:
+>   docker-compose build
 
-    mysql:
-      image: mysql
-      environment:
-        - MYSQL_ALLOW_EMPTY_PASSWORD=1
-      ports:
-        - "3306"
+ * Create and run the containers:
+>   docker-compose up -d
+   
+   This will run _/chords_startup.sh_ in the _app_ container after it has booted. This performs
+   various initialization tasks, and then runs the Rails server.
+ 
+ * At this point a complete portal system is running and available. The two containers will be named _chordsportal_app_1_
+   and _chordsportal_mysql_1_.
 
-Creating the images:
+ * If you need to edit either the docker configurations or the rails code,
 
-    # Build the containers
-    docker-compose build                    
-    # Start the rails server (app) and database (mysql) containers
-    docker-compose up -d 
-    # Run new app containers, each one executing one rake command.
-    # The containers will stop themselves after each command.              
-    docker-compose run app rake db:create
-    docker-compose run app rake db:migrate
-    docker-compose run app rake db:seed
+Monitoring and interacting with the containers:
+ * I've found _kitematic_ (installed as part of the Docker Toolbox on OSX) to be very convenient for
+   managing the containers. Use it to kill the container by hitting the X button. If a container is 
+   running a web server, _kitematic_ even provides a button that you can mash to open a page in your browser,
+   pointed at the server. It also shows the console output from the containers.
+ * It's incredibly useful to be able to run _bash_ in the containers and poke around, for debugging or whatever:
 
-* At this point a complete portal system is running and available.
-* If the startup of the database complains that it is already running, that's because a mysql pid file exists in the tmp directory (in the directory you are running the docker image from). _rm -f tmp_ and run _docker-compose up -d_ again.
+>  Lucy:chords_portal martinc$ docker exec -it chordsportal_app_1 /bin/bash  
+>  root@d09f2f8cc8c8:/app# uname -a                                                        
+>  root@d09f2f8cc8c8:/app# uname -sno  
+>  Linux d09f2f8cc8c8 GNU/Linux  
+>  Lucy:chords_portal martinc$  
+
+
