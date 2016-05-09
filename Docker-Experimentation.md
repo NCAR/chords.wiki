@@ -8,22 +8,22 @@ We are:
 * Using docker-compose to create multiple cooperating containers. The containers are:
   * app: The rails app code and web server. Customized from a ruby image.
   * mysql: The mysql database. This uses a stock mysql image.
-* Running Rails with the passenger.
-* Modifications to config/database.yml to access the mysql server running in the other container:
+* Running Rails with _Passenger_ as the server.
+* Modifications to _config/database.yml_ to access the mysql server running in the other container are:
   * Replaced socket with host and port.
 * Addition to config/application.rb, so that rails would stop complaining about writing to the console:
     * _config.web_console.whitelisted_ips = '192.168.0.0/16'_
 
-The Dockerfile for creating the Rails app server is:
+The _Dockerfile_ for creating the Rails app server is:
  * Based on the Docker ruby:2.2 image.
  * Issues "apt-get build-essential nodejs mysql-client". Mysql-client is added so that mysql commands can
    be issued to give the chords user permissions to use the databases.
 
 Although there is a CMD in the Dockerfile which runs the server, it is overridden by the command
-specified on _docker_compose.yml, which names _chords_startup.sh_ to be run on initial boot up
+specified in _docker_compose.yml, which tells _/chords_startup.sh_ to be run on initial boot up
 of the Rails server.
 
-Using docker-compose:
+Procedure:
  * Change to the _chords_portal_ directory.
  * Build the images:
 >   docker-compose build
@@ -37,7 +37,12 @@ Using docker-compose:
  * At this point a complete portal system is running and available. The two containers will be named _chordsportal_app_1_
    and _chordsportal_mysql_1_.
 
- * If you need to edit either the docker configurations or the rails code,
+ * If you need to edit either the docker configurations or the rails code, just make your edits, kill the 
+   containers, and run the docker-compose commands again.
+
+ * If you want to edit and test the Rails code without re-builing/restarting the container,
+   you can add a volume specification pointing to _/app_, in _docker-compose.yml_ This 
+   lets you mirror your git working copy of _app_ to the container.
 
 Monitoring and interacting with the containers:
  * I've found _kitematic_ (installed as part of the Docker Toolbox on OSX) to be very convenient for
