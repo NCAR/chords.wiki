@@ -1,4 +1,10 @@
-This assumes that you have docker installed and running on your system.
+A CHORDS portal can now be installed and run on OSX, Windows and Linux, using Docker. The process is 
+laughably simple.
+
+This assumes that you have docker installed and running on your system. I found that [Docker Toolbox](https://www.docker.com/products/docker-toolbox) made this really trivial on OSX. On Windows
+it was a little confusing to install Docker Toolbox, but I finally got it going by manually adding the location
+of the toolbox programs to my PATH. The Linux installation of Docker was even a little more complicated, but 
+detailed instructions are available.
 
 ### Quickstart
 
