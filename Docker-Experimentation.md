@@ -3,7 +3,7 @@ This will change as I figure out the correct way to do it.
 
 ### Quickstart
 To create a portal using the CHORDS image on Docker Hub:
- * Download [docker-compose.yml](https://github.com/NCAR/chords_portal/blob/docker/docker-compose.yml)  
+ * Download [docker-compose.yml](https://raw.github.com/NCAR/chords_portal/blob/docker/docker-compose.yml)  
  * Then:  
 
 > eval $(docker-machine env)  
