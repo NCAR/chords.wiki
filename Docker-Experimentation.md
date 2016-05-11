@@ -18,8 +18,10 @@ To build and run new CHORDS image:
 Then browse to the [CHORDS portal](http://192.168.100.99) (Will take about 20 seconds for the first load.)
 
 ### Details
-Clone the docker branch of _chords_portal_. There will be two small docker related files in the top directory: 
-_Dockerfile_ and _docker-compose.yml_.
+Clone the docker branch of _chords_portal_. There will be three small docker related files in the top directory: 
+_Dockerfile_, _docker-compose.yml_, and _docker-compose-build.yml_. _docker-compose.yml_is for user to run 
+the CHORDS image on Docker Hub. _docker-compose-build.yml_ is for developers to build new versions of the
+CHORDS image.
 
 We are:
 * Using docker-compose to create multiple cooperating containers. The containers are:
@@ -43,10 +45,10 @@ of the Rails server.
 Procedure:
  * Change to the _chords_portal_ directory.
  * Build the images:
->   docker-compose build
+>   docker-compose -f docker-compose-build.yml build
 
  * Create and run the containers:
->   docker-compose up -d
+>   docker-compose -f docker-compose-build.yml up -d
    
    This will create the _mysql_ and _app_ containers. It runs _/chords_startup.sh_ in the _app_ container after it has 
    booted. This script performs various initialization tasks, and then runs the Rails server.
@@ -60,6 +62,9 @@ Procedure:
  * If you want to edit and test the Rails code without re-builing/restarting the container,
    you can add a volume specification pointing to _/app_, in _docker-compose.yml_ This 
    lets you mirror your git working copy of _app_ to the container.
+
+ * Use _docker tag_ to tag a new build prior to pushing it to the repository.
+ * Use _docker push_ to push a new image to the repository.
 
 Monitoring and interacting with the containers:
  * I've found _kitematic_ (installed as part of the Docker Toolbox on OSX) to be very convenient for
