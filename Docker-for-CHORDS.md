@@ -9,14 +9,15 @@ To create a portal using the CHORDS image on Docker Hub:
 > eval $(docker-machine env)  
 > docker-compose up -d  
 
-To build and run a new CHORDS image:
+To build and run a new CHORDS image:  
+
 > git clone -b docker https://github.com/NCAR/chords_portal.git  
 > cd chords_portal  
 > eval $(docker-machine env)  
 > docker-compose -f docker-compose-build.yml build 
 > docker-compose -f docker-compose-build.yml up -d  
 
-Then browse to the [CHORDS portal](http://192.168.100.99) (Will take about 20 seconds for the first load.)
+Now browse to the [CHORDS portal](http://192.168.100.99) (Will take about 20 seconds for the first load.)
 
 ### Details
 Clone the docker branch of _chords_portal_. There will be three small docker related files in the top directory: 
