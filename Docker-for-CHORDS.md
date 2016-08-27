@@ -82,7 +82,7 @@ docker-compose -f docker-compose-build.yml up -d
  * Use _docker tag_ to tag a new build prior to pushing it to the repository.
  * Use _docker push_ to push a new image to the repository.
 
-Monitoring and interacting with the containers:
+### Hints
  * I've found _kitematic_ (installed as part of the Docker Toolbox on OSX) to be very convenient for
    managing the containers. Use it to kill the container by hitting the X button. If a container is 
    running a web server, _kitematic_ even provides a button that you can mash to open a page in your browser,
@@ -97,8 +97,7 @@ Linux d09f2f8cc8c8 GNU/Linux
 Lucy:chords_portal martinc$  
 ````
 
-### Hints
-1. Attach to the dockerized database, using the port number provided by docker:  
+* Attach to the dockerized database, using the port number provided by docker:  
 
 ````
 docker ps -a  
