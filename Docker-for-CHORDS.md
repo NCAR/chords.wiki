@@ -12,16 +12,20 @@ To create a portal using the CHORDS image on Docker Hub:
  * Save [this text](https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml) in _docker-compose.yml_.
  * Then:  
 
-> eval $(docker-machine env)  
-> docker-compose up -d  
+````
+eval $(docker-machine env)  
+docker-compose up -d  
+````
 
 To build and run a new CHORDS image:  
 
-> git clone -b docker https://github.com/NCAR/chords_portal.git  
-> cd chords_portal  
-> eval $(docker-machine env)  
-> docker-compose -f docker-compose-build.yml build 
-> docker-compose -f docker-compose-build.yml up -d  
+````
+git clone -b docker https://github.com/NCAR/chords_portal.git  
+cd chords_portal  
+eval $(docker-machine env)  
+docker-compose -f docker-compose-build.yml build 
+docker-compose -f docker-compose-build.yml up -d  
+````
 
 Now browse to the [CHORDS portal](http://192.168.100.99) (Will take about 20 seconds for the first load.)
 
@@ -55,11 +59,13 @@ of the Rails server.
 Procedure:
  * Change to the _chords_portal_ directory.
  * Build the images:
->   docker-compose -f docker-compose-build.yml build
-
+````
+docker-compose -f docker-compose-build.yml build
+````
  * Create and run the containers:
->   docker-compose -f docker-compose-build.yml up -d
-   
+````
+docker-compose -f docker-compose-build.yml up -d
+````   
    This will create the _mysql_ and _app_ containers. It runs _/chords_startup.sh_ in the _app_ container after it has 
    booted. This script performs various initialization tasks, and then runs the Rails server.
  
@@ -83,18 +89,37 @@ Monitoring and interacting with the containers:
    pointed at the server. It also shows the console output from the containers.
  * It's incredibly useful to be able to run _bash_ in the containers and poke around, for debugging or whatever:
 
->  Lucy:chords_portal martinc$ docker exec -it chordsportal_app_1 /bin/bash  
->  root@d09f2f8cc8c8:/app# uname -a                                                        
->  root@d09f2f8cc8c8:/app# uname -sno  
->  Linux d09f2f8cc8c8 GNU/Linux  
->  Lucy:chords_portal martinc$  
+````
+Lucy:chords_portal martinc$ docker exec -it chordsportal_app_1 /bin/bash  
+root@d09f2f8cc8c8:/app# uname -a                                                        
+root@d09f2f8cc8c8:/app# uname -sno  
+Linux d09f2f8cc8c8 GNU/Linux  
+Lucy:chords_portal martinc$  
+````
 
 ### Hints
 1. Attach to the dockerized database, using the port number provided by docker:  
 
-> docker ps -a  
-> CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                     NAMES  
-> 404b87e9c70d        chordsportal_app    "bundle exec bash -c "   About an hour ago   Up 5 minutes        0.0.0.0:80->80/tcp        chordsportal_app_1  
-> 0ee3323c34a4        mysql               "docker-entrypoint.sh"   About an hour ago   Up About an hour    0.0.0.0:32769->3306/tcp   chordsportal_mysql_1  
+````
+docker ps -a  
+CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                     NAMES  
+404b87e9c70d        chordsportal_app    "bundle exec bash -c "   About an hour ago   Up 5 minutes        0.0.0.0:80->80/tcp        chordsportal_app_1  
+0ee3323c34a4        mysql               "docker-entrypoint.sh"   About an hour ago   Up About an hour    0.0.0.0:32769->3306/tcp   chordsportal_mysql_1  
+
+mysql -u root -P 32769 -h 0.0.0.0 chords_demo_development
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 16
+Server version: 5.7.12 MySQL Community Server (GPL)
+
+Copyright (c) 2000, 2016, Oracle and/or its affiliates. All rights reserved.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> 
+````
 
 
