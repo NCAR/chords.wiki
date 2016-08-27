@@ -92,9 +92,9 @@ Monitoring and interacting with the containers:
 ### Hints
 1. Attach to the dockerized database, using the port number provided by docker:  
 
->  docker ps -a  
->  CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                     NAMES  
->  404b87e9c70d        chordsportal_app    "bundle exec bash -c "   About an hour ago   Up 5 minutes        0.0.0.0:80->80/tcp        chordsportal_app_1  
->  0ee3323c34a4        mysql               "docker-entrypoint.sh"   About an hour ago   Up About an hour    0.0.0.0:32769->3306/tcp   chordsportal_mysql_1  
+> docker ps -a  
+> CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                     NAMES  
+> 404b87e9c70d        chordsportal_app    "bundle exec bash -c "   About an hour ago   Up 5 minutes        0.0.0.0:80->80/tcp        chordsportal_app_1  
+> 0ee3323c34a4        mysql               "docker-entrypoint.sh"   About an hour ago   Up About an hour    0.0.0.0:32769->3306/tcp   chordsportal_mysql_1  
 
 
