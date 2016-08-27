@@ -27,6 +27,7 @@ Now browse to the [CHORDS portal](http://192.168.100.99) (Will take about 20 sec
 
 ### Details
 We discuss here the process for creating the docker image of the chords portal (named app).
+
 Clone the docker branch of _chords_portal_. There will be three small docker related files in the top directory: 
 _Dockerfile_, _docker-compose.yml_, and _docker-compose-build.yml_. _docker-compose.yml_ is for a user to run 
 the CHORDS image from Docker Hub. _docker-compose-build.yml_ is for developers to build new versions of the
