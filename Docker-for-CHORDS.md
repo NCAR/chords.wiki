@@ -97,7 +97,7 @@ Linux d09f2f8cc8c8 GNU/Linux
 Lucy:chords_portal martinc$  
 ````
 
-* Attach to the dockerized database, using the port number provided by docker:  
+* Connect to the dockerized database _from the docker host_, using the port number provided by docker:  
 
 ````
 docker ps -a  
