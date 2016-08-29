@@ -79,8 +79,12 @@ docker-compose -f docker-compose-build.yml up -d
    you can add a volume specification pointing to _/app_, in _docker-compose.yml_ This 
    lets you mirror your git working copy of _app_ to the container.
 
- * Use _docker tag_ to tag a new build prior to pushing it to the repository.
- * Use _docker push_ to push a new image to the repository.
+ * Use _docker tag_ and _docker push_ to tag a new build and push it to the repository. Without explicit versioning, it will be versioned as _:latest_:
+
+````
+docker tag chordsportal_app mistermartin/chordsportal_app
+docker push
+````
 
 ### Hints
  * I've found _kitematic_ (installed as part of the Docker Toolbox on OSX) to be very convenient for
