@@ -26,13 +26,17 @@ local               d04a1634c7106761468fc26f2b26456686f099db1748d00c3e53dc13c406
 .
 local               ffd5e7f36d312b661645ee175ecb6825a927d1b91c6f9661b8b7297a1cccee57
 ````
+````
+$ docker-compose --project-name chords down
+Stopping chords_app ... done
+Stopping chords_mysql ... done
+Removing chords_app ... done
+Removing chords_mysql ... done
+Removing network chords_default
+````
 
 ````
-docker run --rm --volume chordsportal_chords-mysql:/var/lib/mysql alpine du -sh /var/lib/mysql/
-````
-
-````
-docker-compose down
+docker run --rm --volume chords_chords-mysql:/var/lib/mysql alpine du -sh /var/lib/mysql/
 ````
 
 ````
