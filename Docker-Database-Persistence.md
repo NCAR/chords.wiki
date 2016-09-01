@@ -84,7 +84,6 @@ $ docker exec chords_mysql sh -c 'exec mysqldump --all-databases' > chords-datab
 
 #### Bring the CHORDS containers down. 
 
-Note that the database named volume (_chords_mysql-data_) is still available.
 ````
 $ docker-compose --project-name chords down 
 Stopping chords_app ... done
@@ -93,6 +92,7 @@ Removing chords_app ... done
 Removing chords_mysql ... done
 Removing network chords_default
 ````
+Note that the database named volume (_chords_mysql-data_) is still available.
 
 #### Destroy the CHORDS database named volume
 ````
