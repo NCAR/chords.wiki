@@ -6,9 +6,11 @@
   in the volumes section.
 
 ### Procedures
-* Start the CHORDS containers. Assign a project name of _chords_. Otherwise the
-  directory name that we are running from is assigned as the project name, and then all
-  containers and volumes will be prefixed by the directory name.
+#### Start the CHORDS containers. 
+
+Assign a project name of _chords_. Otherwise the
+directory name that we are running from is assigned as the project name, and which case all
+containers and volumes would be prefixed by that directory name.
 ````
 $ docker-compose --project-name chords up -d
 Creating network "chords_default" with the default driver
@@ -17,7 +19,7 @@ Creating chords_mysql
 Creating chords_app
 ````
 
-* List the containers.
+#### List the containers
 ````
 $ docker ps -a
 CONTAINER ID        IMAGE                     COMMAND                  CREATED             STATUS              PORTS                     NAMES
@@ -25,7 +27,9 @@ CONTAINER ID        IMAGE                     COMMAND                  CREATED  
 ed97fcc98926        mysql                     "docker-entrypoint.sh"   57 seconds ago      Up 56 seconds       0.0.0.0:32772->3306/tcp   chords_mysql
 ````
 
-* List the named volumes. It's not clear what all of the anonymous volumes are about.
+#### List the named volumes 
+
+It's not clear what all of the anonymous volumes are about.
 ````
 $ docker volume ls
 DRIVER              VOLUME NAME
@@ -42,7 +46,9 @@ local               d04a1634c7106761468fc26f2b26456686f099db1748d00c3e53dc13c406
 local               ffd5e7f36d312b661645ee175ecb6825a927d1b91c6f9661b8b7297a1cccee57
 ````
 
-* Examine the size of the CHORDS mysql database. Use the _alpine_ base image to execute the
+#### Examine the size of the CHORDS mysql database
+
+Use the _alpine_ base image to execute the
 _du_ command. Note that the _--rm_ switch on the docker _run_ command
 means that the container will be removed after it has run.
 ````
@@ -51,7 +57,7 @@ $ docker run --rm --volume chords_mysql-data:/var/lib/mysql alpine du -sh /var/l
 199.0M	/var/lib/mysql/
 ````
 
-* List the _chords_mysql-data_ volume.
+#### List the _chords_mysql-data_ volume
 ````
 $ docker run --rm --volume chords_mysql-data:/var/lib/mysql alpine ls -an /var/lib/mysql/ 
 total 176176
@@ -70,13 +76,15 @@ drwxr-x---    2 999      999           4096 Sep  1 05:53 performance_schema
 drwxr-x---    2 999      999          12288 Sep  1 05:54 sys
 ````
 
-* Dump the CHORDS database to a backup file on the host system.
+#### Dump the CHORDS database to a backup file on the host system
 ````
 $ docker exec chords_mysql sh -c 'exec mysqldump --all-databases' > chords-database-backup.sql
 
 ````
 
-* Bring the CHORDS containers down. Note that the database named volume (_chords_mysql-data_) is still available.
+#### Bring the CHORDS containers down. 
+
+Note that the database named volume (_chords_mysql-data_) is still available.
 ````
 $ docker-compose --project-name chords down 
 Stopping chords_app ... done
@@ -86,7 +94,7 @@ Removing chords_mysql ... done
 Removing network chords_default
 ````
 
-* Destroy the CHORDS database volume.
+#### Destroy the CHORDS database volume.
 ````
 docker volume rm chords_mysql-data
 ````
