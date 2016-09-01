@@ -24,3 +24,7 @@ docker run --rm --volume chordsportal_chords-mysql:/var/lib/mysql alpine ls -an 
 ````
 docker volume rm chordsportal_mysql-data
 ````
+
+````
+docker exec chordsportal_mysql_1 sh -c 'exec mysqldump --all-databases' > chords-databases.sql
+````
