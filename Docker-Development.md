@@ -5,8 +5,9 @@ docker-compose up -d
 ````
 $ docker ps -a                                                                             
 CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                     NAMES
-bab915fb248f        chordsportal_app    "bundle exec bash -c "   About an hour ago   Up About an hour    0.0.0.0:80->80/tcp        chordsportal_app_1
-9e924af8d3c0        mysql               "docker-entrypoint.sh"   About an hour ago   Up About an hour    0.0.0.0:32779->3306/tcp   chordsportal_mysql_1
+CONTAINER ID        IMAGE                     COMMAND                  CREATED              STATUS              PORTS                     NAMES
+cb2a99919773        mistermartin/chords_app   "bundle exec bash -c "   About a minute ago   Up About a minute   0.0.0.0:80->80/tcp        chords_app
+64fb76fd1529        mysql                     "docker-entrypoint.sh"   About a minute ago   Up About a minute   0.0.0.0:32770->3306/tcp   chords_mysql
 ````
 
 ````
@@ -26,5 +27,5 @@ docker volume rm chordsportal_mysql-data
 ````
 
 ````
-docker exec chordsportal_mysql_1 sh -c 'exec mysqldump --all-databases' > chords-databases.sql
+docker exec chords_mysql_1 sh -c 'exec mysqldump --all-databases' > chords-databases.sql
 ````
