@@ -94,7 +94,7 @@ Removing chords_mysql ... done
 Removing network chords_default
 ````
 
-#### Destroy the CHORDS database volume.
+#### Destroy the CHORDS database named volume
 ````
 docker volume rm chords_mysql-data
 ````
