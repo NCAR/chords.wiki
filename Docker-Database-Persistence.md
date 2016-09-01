@@ -1,9 +1,11 @@
-### Persistent File Stores
+### Intro
 - The original Docker technique used a _Data Only Container_. But introduced in Docker v1.6
   was the _Named Data Volumes_, which apparently are now the preferred technique.
 - _docker-composer_ has a new format, identified by `version: '2'`, which breaks the 
   configuration into three sections: services, volumes, and networks. Named volumes are designated
   in the volumes section.
+
+### Procedures
 * Start the CHORDS containers. Assign a project name of _chords_. Otherwise the
   directory name that we are running from is assigned as the project name, and then all
   containers and volumes will be prefixed by the directory name.
@@ -23,7 +25,7 @@ CONTAINER ID        IMAGE                     COMMAND                  CREATED  
 ed97fcc98926        mysql                     "docker-entrypoint.sh"   57 seconds ago      Up 56 seconds       0.0.0.0:32772->3306/tcp   chords_mysql
 ````
 
-List the named volumes. It's not clear what all of the anonymous volumes are about.
+* List the named volumes. It's not clear what all of the anonymous volumes are about.
 ````
 $ docker volume ls
 DRIVER              VOLUME NAME
@@ -40,7 +42,7 @@ local               d04a1634c7106761468fc26f2b26456686f099db1748d00c3e53dc13c406
 local               ffd5e7f36d312b661645ee175ecb6825a927d1b91c6f9661b8b7297a1cccee57
 ````
 
-Examine the size of the CHORDS mysql database. Use the _alpine_ base image to execute the
+* Examine the size of the CHORDS mysql database. Use the _alpine_ base image to execute the
 _du_ command. Note that the _--rm_ switch on the docker _run_ command
 means that the container will be removed after it has run.
 ````
