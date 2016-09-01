@@ -1,4 +1,6 @@
-* Start the CHORDS containers. Assign a project name of _chords_
+* Start the CHORDS containers. Assign a project name of _chords_. Otherwise the
+  directory name that we are running from is assigned as the project name, and then all
+  containers and volumes will be prefixed by the directory name.
 ````
 $ docker-compose --project-name chords up -d
 Creating network "chords_default" with the default driver
