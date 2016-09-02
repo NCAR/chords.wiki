@@ -1,6 +1,9 @@
 ### Intro
-- The original Docker technique used a _Data Only Container_. But introduced in Docker v1.6
-  was the _Named Data Volumes_, which apparently are now the preferred technique.
+- The original Docker technique used a _Data Only Container_. Docker v1.6 introduced
+  _Named Data Volumes_, which apparently are now the preferred technique. They let you 
+  create a named persistent volume, that can be easily manipulated. Typically you just
+  run an _alpine_ container, to execute commands to access what ever is in the volume.
+  This is demonstrated below.
 - _docker-composer_ has a new format, identified by `version: '2'`, which breaks the 
   configuration into three sections: services, volumes, and networks. Named volumes are designated
   in the volumes section.
