@@ -5,7 +5,7 @@
   create a named persistent volume, that can be easily manipulated. Typically you just
   run an _alpine_ container, to execute commands to access what ever is in the volume.
   This is demonstrated below.
-- _docker-composer_ has a new format, identified by `version: '2'`, which breaks the 
+- _docker-compose.yml_ has a new format, identified by `version: '2'`, which breaks the 
   configuration into three sections: services, volumes, and networks. Named volumes are designated
   in the volumes section.
 
