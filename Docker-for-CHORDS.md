@@ -6,14 +6,14 @@ amazingly simple.
  
 * Copy this [text](https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml) into a file named docker-compose.yml (this file can live anywhere you want it to). 
  
-* Download the CHORDS images:   
+* Download the CHORDS images.
 Open a terminal window (_Docker Quickstart Terminal_ on W7).
 ````
 cd <directory containing docker-compose.yml>  
 docker-compose  pull  
 ````
 
-* Run the CHORDS containers:
+* Run the CHORDS containers.
 ````
 docker-compose  -p chords up -d
 ````
@@ -22,8 +22,7 @@ docker-compose  -p chords up -d
 
 * Sign in with admin@chordsrt.com (realtimedata). Immediately change the account password (under Users).
 
-* To shut down the portal:  
-In the same terminal window
+* Shutting down the portal.
 ````
 docker-compose  -p chords down  
 ````
