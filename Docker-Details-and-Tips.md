@@ -103,3 +103,22 @@ Note that the database named volume (_chords_mysql-data_) is still available.
 docker volume rm chords_mysql-data
 ````
 
+#### Deploying a new version of CHORDS
+Make sure that your local changes have been committed and pushed to github. Now create the
+image and push it to docker hub:
+````
+cd <working directory>
+docker-compose build
+docker push mistermartin/chords_app
+````  
+
+On the systems running the CHORDS server, update your CHORDS _docker-compose.yml_.
+````
+cd <directory containing docker-compose.yml>
+docker-compose -p chords down
+docker-compose pull
+docker-compose -p chords up -d
+````  
+
+
+
