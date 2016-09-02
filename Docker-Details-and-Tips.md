@@ -121,7 +121,4 @@ docker-compose -p chords up -d
 ````  
 The existing database will be retained.
 
-**Important**: This currently only works if a database migration is not needed! The chords_start.sh script needs to be updated to do database migrations.
-
-
 
