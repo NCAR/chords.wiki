@@ -31,5 +31,7 @@ The CHORDS database will persist and be used the next time you run the CHORDS co
 
 The Docker app has a menu entry for installing/running Kitematic(beta), which is a great tool for monitoring and controlling your docker images and containers.
 
+_Note:_: If you find that localhost is not responding, try bringing CHORDS down and back up.
+
 ### More Information  
 * More [CHORDS Docker tips](Docker-Details-and-Tips) are available on the project wiki.
