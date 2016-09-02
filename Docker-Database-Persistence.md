@@ -1,4 +1,5 @@
 ### Intro
+- The _alpine_ image provides a very lightweight image suitable for many basic Linus tasks.
 - The original Docker technique used a _Data Only Container_. Docker v1.6 introduced
   _Named Data Volumes_, which apparently are now the preferred technique. They let you 
   create a named persistent volume, that can be easily manipulated. Typically you just
