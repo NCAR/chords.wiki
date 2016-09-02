@@ -27,6 +27,4 @@ The CHORDS database will persist and be used the next time you run the CHORDS co
 The Docker app has a menu entry for installing/running Kitematic(beta), which is a great tool for monitoring and controlling your docker images and containers.
 
 ### More Information  
-* Find information on CHORDS at the [user site](http://chordsrt.com).  
-* The [project](https://github.com/NCAR/chords_portal) is hosted at GitHub.  
 * More [CHORDS Docker tips](Docker-Details-and-Tips) are available on the project wiki.
