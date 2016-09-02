@@ -31,4 +31,4 @@ The Docker app has a menu entry for installing/running Kitematic(beta), which is
 ### More Information  
 * Find information on CHORDS at the [user site](http://chordsrt.com).  
 * The [project](https://github.com/NCAR/chords_portal) is hosted at GitHub.  
-* More [CHORDS Docker tips]() are available on the project wiki.
+* More [CHORDS Docker tips](Docker-Details-and-Tips) are available on the project wiki.
