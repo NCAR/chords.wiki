@@ -8,7 +8,7 @@ AWS
 
 Docker
 * [[Docker for Chords|Docker-for-CHORDS]]
-* [[Docker Database Persistence|Docker-Database-Persistence]]
+* [[Docker Details and Tips|Docker-Details-and-Tips]]
 
 Ingest Utilities
 * [[PSQL Forwarder|psql_forwarder]]
