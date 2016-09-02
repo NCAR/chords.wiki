@@ -35,20 +35,16 @@ ed97fcc98926        mysql                     "docker-entrypoint.sh"   57 second
 
 #### List the named volumes 
 
-It's not clear what all of the anonymous volumes are about.
+There may be a bunch of anonymous volumes, which seem to be artifacts from the build process.
 ````
 $ docker volume ls
 DRIVER              VOLUME NAME
 local               037c190667ed622b5aa519613a13fa6bbb9877b6001e645e85b50ce0af292b4e
-.
-.
-.
+...
 local               c9446cc3ed8a5c19f54c4b93e66bef52d0cc37143c799d57d6b8020a4655d824
 local               chords_mysql-data
 local               d04a1634c7106761468fc26f2b26456686f099db1748d00c3e53dc13c4068b43
-.
-.
-.
+...
 local               ffd5e7f36d312b661645ee175ecb6825a927d1b91c6f9661b8b7297a1cccee57
 ````
 
@@ -122,5 +118,43 @@ docker-compose pull
 docker-compose -p chords up -d
 ````  
 The existing database will be retained.
+
+#### Examining the Docker image
+The `docker history` command shows the derivation of an image. The size of
+each layer is given, making it easy to track down where the bloat comes from. 
+In the following, everything prior to "MAINTAINER" comes from the ruby:2.2 
+base image.
+````
+docker history ncareol/chords_app
+IMAGE               CREATED             CREATED BY                                      SIZE                COMMENT
+af464699726c        17 minutes ago      /bin/sh -c #(nop)  CMD ["passenger" "start" "   0 B                 
+4429504098e6        17 minutes ago      /bin/sh -c #(nop)  ENTRYPOINT ["bundle" "exec   0 B                 
+198d7d84c462        17 minutes ago      /bin/sh -c #(nop)  EXPOSE 80/tcp                0 B                 
+e29e70cde8a2        17 minutes ago      /bin/sh -c #(nop) COPY dir:6c3374253042935e48   78.69 MB            
+c6efd6da8012        47 hours ago        /bin/sh -c gem install bundler && bundle inst   162.5 MB            
+31764e8a6868        47 hours ago        /bin/sh -c #(nop) COPY multi:cb3cbfd9251dcfad   7.037 kB            
+39f8ae044a6f        47 hours ago        /bin/sh -c #(nop)  WORKDIR /app                 0 B                 
+f54243ba4c9c        47 hours ago        /bin/sh -c mkdir -p /app                        0 B                 
+75614e706b6e        47 hours ago        /bin/sh -c apt-get update && apt-get install    99.98 MB            
+2c5e9174a8c7        47 hours ago        /bin/sh -c #(nop)  MAINTAINER martinc@ucar.ed   0 B                 
+98d746ecf184        4 months ago        /bin/sh -c #(nop) CMD ["irb"]                   0 B                 
+<missing>           4 months ago        /bin/sh -c mkdir -p "$GEM_HOME" "$BUNDLE_BIN"   0 B                 
+<missing>           4 months ago        /bin/sh -c #(nop) ENV PATH=/usr/local/bundle/   0 B                 
+<missing>           4 months ago        /bin/sh -c #(nop) ENV BUNDLE_PATH=/usr/local/   0 B                 
+<missing>           4 months ago        /bin/sh -c #(nop) ENV GEM_HOME=/usr/local/bun   0 B                 
+<missing>           4 months ago        /bin/sh -c gem install bundler --version "$BU   1.182 MB            
+<missing>           4 months ago        /bin/sh -c #(nop) ENV BUNDLER_VERSION=1.11.2    0 B                 
+<missing>           4 months ago        /bin/sh -c set -ex  && buildDeps='   bison      111.9 MB            
+<missing>           4 months ago        /bin/sh -c #(nop) ENV RUBYGEMS_VERSION=2.6.4    0 B                 
+<missing>           4 months ago        /bin/sh -c #(nop) ENV RUBY_DOWNLOAD_SHA256=30   0 B                 
+<missing>           4 months ago        /bin/sh -c #(nop) ENV RUBY_VERSION=2.2.5        0 B                 
+<missing>           4 months ago        /bin/sh -c #(nop) ENV RUBY_MAJOR=2.2            0 B                 
+<missing>           4 months ago        /bin/sh -c mkdir -p /usr/local/etc  && {   ec   45 B                
+<missing>           4 months ago        /bin/sh -c apt-get update && apt-get install    317.8 MB            
+<missing>           5 months ago        /bin/sh -c apt-get update && apt-get install    122.6 MB            
+<missing>           5 months ago        /bin/sh -c apt-get update && apt-get install    44.28 MB            
+<missing>           5 months ago        /bin/sh -c #(nop) CMD ["/bin/bash"]             0 B                 
+<missing>           5 months ago        /bin/sh -c #(nop) ADD file:2ed80fd333c2052add   125.1 MB
+````
 
 
