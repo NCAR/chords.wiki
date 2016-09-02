@@ -10,11 +10,13 @@
   in the volumes section.
 
 ### Procedures
-#### Start the CHORDS containers. 
+We are using docker-compose to orchestrate the interaction of the CHORDS containers and volumes.
 
-Assign a project name of _chords_. Otherwise the
-directory name that we are running from is assigned as the project name, and which case all
-containers and volumes would be prefixed by that directory name.
+Where appropriate, the docker-compose `-p chords` parameter is specified. This causes Docker to use
+_chords_ as the project name, which is used in naming instances and volumes. Otherwise, the working directory
+name is used, and this is clearly lame.
+
+#### Start the CHORDS containers. 
 ````
 $ docker-compose --project-name chords up -d
 Creating network "chords_default" with the default driver
