@@ -16,8 +16,8 @@ docker-compose  -p chords up -d
 ````
 5. Browse to the portal on your [localhost](http://localhost). It may take a couple minutes and several page reloads before the CHORDS server is initially available. (On W7 systems, you may need to run `docker-machine ip`, and use the displayed address as the URL).
 6. Login with admin@chordsrt.com (realtimedata). Immediately change the account password (under Users).
-7. To shut down the portal:
-Open a terminal window.
+7. To shut down the portal:  
+In the same terminal window:
 ````
 docker-compose  -p chords down  
 ````
