@@ -112,7 +112,7 @@ docker-compose build
 docker push mistermartin/chords_app
 ````  
 
-On the systems running the CHORDS server, update your CHORDS _docker-compose.yml_.
+On the systems running the CHORDS server, update your CHORDS _docker-compose.yml_. Then:
 ````
 cd <directory containing docker-compose.yml>
 docker-compose -p chords down
