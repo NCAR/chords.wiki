@@ -14,7 +14,7 @@ We are using docker-compose to orchestrate the interaction of the CHORDS contain
 
 Where appropriate, the docker-compose `-p chords` parameter is specified. This causes Docker to use
 _chords_ as the project name, which is used in naming instances and volumes. Otherwise, the working directory
-name is used, and that is clearly lame.
+name would be used, and that is clearly lame.
 
 #### Start the CHORDS containers. 
 ````
