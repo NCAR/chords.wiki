@@ -9,7 +9,7 @@ AWS
 Docker
 * [[Docker for Chords|Docker-for-CHORDS]]
 * [[Docker Details and Tips|Docker-Details-and-Tips]]
-* [[Docker on QWS|Docker-on-AWS]]
+* [[Docker on AWS|Docker-on-AWS]]
 
 Ingest Utilities
 * [[PSQL Forwarder|psql_forwarder]]
