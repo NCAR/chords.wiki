@@ -5,5 +5,10 @@ Google imposed a key requirement for the maps API on June 22. This is why the ch
 
 [Manage](https://console.developers.google.com/iam-admin/projects) your Google API keys.
 
+Add the key to Google maps javascript load, e.g.:
+````
+//maps.google.com/maps/api/js?v=3.13&key=YOURKEYHERE&...
+````
+
 #### Localhost domain
 https://community.microstrategy.com/t5/Reporting-Dashboards-and/Google-Maps-free-for-testing-on-localhost-as-of-February-2016/td-p/252572
