@@ -9,6 +9,28 @@
   configuration into three sections: services, volumes, and networks. Named volumes are designated
   in the volumes section.
 
+### Workflow
+Here is how you create a new image, and then deploy it. 
+
+Make sure that your local changes have been committed and pushed to github. Now create the
+image and push it to docker hub:
+````
+cd <working directory>
+docker-compose build
+docker push ncareol/chords_app
+````  
+
+On the systems running the CHORDS server, update your CHORDS _docker-compose.yml_. This may be your own development system. Then:
+````
+cd <directory containing docker-compose.yml>
+docker-compose -p chords down
+docker-compose pull
+docker-compose -p chords up -d
+````  
+The existing database will be retained.
+
+Of course for testing, you can iterate over the build, down and up steps without pushing/pulling the image.
+
 ### Procedures
 We are using docker-compose to orchestrate the interaction of the CHORDS containers and volumes.
 
@@ -126,24 +148,6 @@ Note that the database named volume (_chords_mysql-data_) is still available.
 ````
 docker volume rm chords_mysql-data
 ````
-
-#### Deploying a new version of CHORDS
-Make sure that your local changes have been committed and pushed to github. Now create the
-image and push it to docker hub:
-````
-cd <working directory>
-docker-compose build
-docker push mistermartin/chords_app
-````  
-
-On the systems running the CHORDS server, update your CHORDS _docker-compose.yml_. Then:
-````
-cd <directory containing docker-compose.yml>
-docker-compose -p chords down
-docker-compose pull
-docker-compose -p chords up -d
-````  
-The existing database will be retained.
 
 #### Examining the Docker image
 The `docker history` command shows the derivation of an image. The size of
