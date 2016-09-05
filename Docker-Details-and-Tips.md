@@ -48,6 +48,32 @@ local               d04a1634c7106761468fc26f2b26456686f099db1748d00c3e53dc13c406
 local               ffd5e7f36d312b661645ee175ecb6825a927d1b91c6f9661b8b7297a1cccee57
 ````
 
+#### List the chords_app image top directory
+````
+docker run --rm  ncareol/chords_app ls -l                     
+total 88
+-rw-r--r-- 1 root root 1323 Sep  5 03:14 Dockerfile
+-rw-r--r-- 1 root root 1856 Sep  3 16:57 Gemfile
+-rw-r--r-- 1 root root 5181 Sep  3 16:57 Gemfile.lock
+-rw-r--r-- 1 root root 1650 Sep  3 16:57 README.md
+-rw-r--r-- 1 root root  478 Dec 31  2015 README.rdoc
+-rw-r--r-- 1 root root  249 Dec 31  2015 Rakefile
+drwxr-xr-x 9 root root 4096 Nov 25  2015 app
+drwxr-xr-x 8 root root 4096 Sep  3 16:57 bin
+-rwxr-xr-x 1 root root  289 Sep  5 03:15 chords_env.sh
+-rwxr-xr-x 1 root root 1372 Sep  5 02:51 chords_start.sh
+drwxr-xr-x 5 root root 4096 Sep  3 16:57 config
+-rw-r--r-- 1 root root  153 Dec 31  2015 config.ru
+-rwxr-xr-x 1 root root 1049 Sep  5 02:51 create_chords_env_script.sh
+drwxr-xr-x 3 root root 4096 Sep  3 16:57 db
+-rw-r--r-- 1 root root 1209 Sep  3 16:57 docker-compose.yml
+-rw-r--r-- 1 root root 6452 Sep  3 16:57 docker_small_h.png
+drwxr-xr-x 4 root root 4096 Nov 24  2015 lib
+drwxr-xr-x 3 root root 4096 Jun  2 16:36 public
+drwxr-xr-x 8 root root 4096 Dec 31  2015 test
+drwxr-xr-x 5 root root 4096 Sep  3 16:57 vendor
+````
+
 #### Examine the size of the CHORDS mysql database
 
 Use the _alpine_ base image to execute the
