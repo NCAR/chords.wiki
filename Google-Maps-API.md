@@ -3,5 +3,7 @@ Google imposed a key requirement for the maps API on June 22. This is why the ch
 
 [Request](https://console.developers.google.com/flows/enableapi?apiid=maps_backend&keyType=CLIENT_SIDE&reusekey=true) a Google Maps API key.
 
+[Manage](https://console.developers.google.com/iam-admin/projects) your Google API keys.
+
 #### Localhost domain
 https://community.microstrategy.com/t5/Reporting-Dashboards-and/Google-Maps-free-for-testing-on-localhost-as-of-February-2016/td-p/252572
