@@ -46,7 +46,7 @@ name would be used, and that is clearly lame.
 
 #### Start the CHORDS containers. 
 ````
-$ docker-compose --project-name chords up -d
+$ docker-compose -p chords up -d
 Creating network "chords_default" with the default driver
 Creating volume "chords_mysql-data" with default driver
 Creating chords_mysql
@@ -141,7 +141,7 @@ $ docker exec chords_mysql sh -c 'exec mysqldump --all-databases' > chords-datab
 #### Bring the CHORDS containers down. 
 
 ````
-$ docker-compose --project-name chords down 
+$ docker-compose -p chords down 
 Stopping chords_app ... done
 Stopping chords_mysql ... done
 Removing chords_app ... done
