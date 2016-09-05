@@ -31,6 +31,12 @@ The existing database will be retained.
 
 Of course for testing, you can iterate over the build, down and up steps without pushing/pulling the image.
 
+### Setting an environment for CHORDS
+The Dockerfile for chords_app runs the script `create_chords_env_script.sh`. This script in turn creates
+a new script `chords_env.sh`, which gets baked into the image. This second script sets environment variables such as CHORDS_GIT_SHA and CHORDS_GIT_BRANCH. 
+
+When the container is run, the `chords_startup.sh` script will source `chords_env.sh` to set these environment variables, which are then available to the app.
+
 ### Procedures
 We are using docker-compose to orchestrate the interaction of the CHORDS containers and volumes.
 
