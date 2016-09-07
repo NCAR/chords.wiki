@@ -20,6 +20,18 @@ docker volume ls
 #### CloudFormation
 We have a CloudFormation template now, in _bin/docker.template_.
 
+So you can update CHORDS on the AWS instance, by:
+
+````
+ssh -i <key> <instance ip>
+sudo -i
+/usr/local/bin/docker-compose -p chords down
+/usr/local/bin/docker-compose pull 
+/usr/local/bin/docker-compose -p chords up
+````
+
+We will come up with some hooks for backing up the database from the mysql volume.
+
 #### Debugging CloudFormation
 * Select the standard AWS ssh key.
  When creating the stack, specify a reasonably short creation timeout on the configuration screen.
