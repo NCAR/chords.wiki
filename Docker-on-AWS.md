@@ -1,12 +1,7 @@
-#### Debugging CloudFormation
-* Select the standard AWS ssh key.
- When creating the stack, specify a reasonably short creation timeout on the configuration screen.
-* Turn off "rollback on failure". If creation fails. the instance will be left running. You will be able to ssh
-  and look at logs, try running the commands by hand, etc.
-* It's very helpful to look at _/var/log/cfn-init-cmd.log_. There you can examine the creation commands (and output)
-  that were derived from the template.
+#### Quick and Dirty
+Use EC2 to create a bare-bones Linux, Using their standard suggested Linux AMI.
 
-http://www.ybrikman.com/writing/2015/11/11/running-docker-aws-ground-up/
+ssh into the image, then:
 
 ````
 sudo -i
@@ -15,9 +10,22 @@ yum install -y docker
 service start docker
 curl -L https://github.com/docker/compose/releases/download/1.8.0/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose
 chmod a+x /usr/local/bin/docker-compose
-cat > docker-compose.yml
+curl -L https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml > docker-compose.yml
 /usr/local/bin/docker-compose pull
 /usr/local/bin/docker-compose up -d
 docker ps -a
 docker volume ls
 ````
+
+#### CloudFormation
+We have a CloudFormation template now, in _bin/docker.template_.
+
+#### Debugging CloudFormation
+* Select the standard AWS ssh key.
+ When creating the stack, specify a reasonably short creation timeout on the configuration screen.
+* Turn off "rollback on failure". If creation fails. the instance will be left running. You will be able to ssh
+  and look at logs, try running the commands by hand, etc.
+* It's very helpful to look at _/var/log/cfn-init-cmd.log_. There you can examine the creation commands (and output)
+  that were derived from the template.
+
+
