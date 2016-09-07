@@ -2,7 +2,7 @@ A CHORDS portal can now be installed and run on OSX, Windows and Linux, using Do
 amazingly simple.
 
 ### Running a CHORDS Portal  
-* Make sure that your docker is installed and running. 
+* Make sure that your docker engine is installed and running. 
  * OSX: [Docker for Mac](https://docs.docker.com/engine/installation/mac/#/docker-for-mac) is fantastic on the Mac.
  * W10: Untested yet, but [Docker for Windows](https://docs.docker.com/engine/installation/windows/#/docker-for-mac) should be just as great on Windows 10 Pro. 
  * W7: For us hapless Windows 7 users, we have to use the less elegant [Docker Toolbox](https://docs.docker.com/engine/installation/windows/#/docker-toolbox). 
