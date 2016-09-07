@@ -1,5 +1,5 @@
 #### Quick and Dirty
-Use EC2 to create a bare-bones Linux, Using their standard suggested Linux AMI.
+Use EC2 to create a bare-bones Linux, using their standard suggested Linux AMI.
 
 ssh into the image, then:
 
