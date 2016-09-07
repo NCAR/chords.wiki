@@ -42,4 +42,5 @@ We will come up with some hooks for backing up the database from the mysql volum
 * It's very helpful to look at _/var/log/cfn-init-cmd.log_. There you can examine the creation commands (and output)
   that were derived from the template.
 
-
+#### Links
+* A very detailed [tutorial](http://www.ybrikman.com/writing/2015/11/11/running-docker-aws-ground-up/) about running docker on AWS. It touches on several AWS services, including EC2, ECS and ELB.
