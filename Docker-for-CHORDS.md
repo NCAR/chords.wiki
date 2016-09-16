@@ -8,19 +8,21 @@ amazingly simple.
  * W7: For us hapless Windows 7 users, we have to use the less elegant [Docker Toolbox](https://docs.docker.com/engine/installation/windows/#/docker-toolbox). 
  * Linux: See [instructions](https://docs.docker.com/engine/installation/linux/) for various flavors of this OS.
 
-* Fetch the CHORDS docker configuration using either wget or curl. The file can live anywhere.  
-Open a terminal window (_Docker Quickstart Terminal_ on W7) and enter:  
+* Open a terminal window (or _Docker Quickstart Terminal_ on W7), and change 
+to the directory where the configuration file will live.  
 ````
 cd <directory for the configuration file>
+````
+
+* Use either _wget_ or _curl_ to fetch the configuration. The file can live anywhere.  
+````
 wget https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml
 # - or -
 curl https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml > docker-compose.yml
 ````
 
 * Download the CHORDS images.  
-In the same terminal window:  
 ````
-cd <directory containing docker-compose.yml>  
 docker-compose  pull  
 ````
 
