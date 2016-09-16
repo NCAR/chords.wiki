@@ -7,10 +7,18 @@ amazingly simple.
  * W10: Untested yet, but [Docker for Windows](https://docs.docker.com/engine/installation/windows/#/docker-for-mac) should be just as great on Windows 10 Pro. 
  * W7: For us hapless Windows 7 users, we have to use the less elegant [Docker Toolbox](https://docs.docker.com/engine/installation/windows/#/docker-toolbox). 
  * Linux: See [instructions](https://docs.docker.com/engine/installation/linux/) for various flavors of this OS.
-* Copy this [text](https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml) into a file named docker-compose.yml (this file can live anywhere you want it to). 
- 
-* Download the CHORDS images.
-Open a terminal window (_Docker Quickstart Terminal_ on W7).
+
+* Fetch the CHORDS docker configuration using either wget or curl. The file can live anywhere.  
+Open a terminal window (_Docker Quickstart Terminal_ on W7) and enter:  
+````
+cd <directory for the configuration file>
+wget https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml
+# - or -
+curl https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml > docker-compose.yml
+````
+
+* Download the CHORDS images.  
+In the same terminal window:  
 ````
 cd <directory containing docker-compose.yml>  
 docker-compose  pull  
@@ -18,7 +26,7 @@ docker-compose  pull
 
 * Run the CHORDS containers.
 ````
-docker-compose  -p chords up -d
+docker-compose -p chords up -d
 ````
 
 * Browse to the portal on your [localhost](http://localhost). It may take a couple minutes and several page reloads before the CHORDS server is initially available. (On W7 systems, you may need to run `docker-machine ip`, and use the displayed address as the URL).
