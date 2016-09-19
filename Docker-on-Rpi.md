@@ -27,6 +27,37 @@ docker-compose -f docker-compose-rpi.yml -p chords down
 If you watch the chords_app log, you will see that it is spending a long time
 building Phusion Passenger:
 ````
+docker logs -f chords_app
+dos2unix: converting file ./chords_start.sh to Unix format ...
+CHORDS environment settings:
+CHORDS_GIT_SHA=b67ea28ea633cab3a3ca9b9aa640510cf59a7b54
+CHORDS_GIT_BRANCH=docker
+CHORDS_BUILD_TIME=2016-09-19 04:50:55 UTC
+BUNDLER_ORIG_PATH=/usr/local/bundle/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+HOSTNAME=b6fd27655eb4
+GEM_HOME=/usr/local/bundle
+CHORDS_GIT_BRANCH=docker
+LC_ALL=C.UTF-8
+CHORDS_GIT_SHA=b67ea28ea633cab3a3ca9b9aa640510cf59a7b54
+CHORDS_BUILD_TIME=2016-09-19 04:50:55 UTC
+BUNDLE_APP_CONFIG=/usr/local/bundle
+PATH=/usr/local/bundle/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+RUBY_DOWNLOAD_SHA256=5ffc0f317e429e6b29d4a98ac521c3ce65481bfd22a8cf845fa02a7b113d9b44
+PWD=/app
+RUBY_MAJOR=2.2
+HOME=/root
+SHLVL=2
+BUNDLE_GEMFILE=/app/Gemfile
+DEBIAN_FRONTEND=noninteractive
+RUBYOPT=-rbundler/setup
+BUNDLE_BIN_PATH=/usr/local/bundle/gems/bundler-1.13.1/exe/bundle
+RUBY_VERSION=2.2.2
+RUBYLIB=/usr/local/bundle/gems/bundler-1.13.1/lib
+BUNDLER_VERSION=1.13.1
+_=/usr/bin/env
+**** /var/lib/mysql/CHORDS_SEEDED was found. Database will not be created.
+Migrating rails database.
+**** /var/lib/mysql/CHORDS_SEEDED was found. Database will not be seeded.
 Starting passsenger.
  --> Downloading a Phusion Passenger agent binary for your platform
      Could not download https://oss-binaries.phusionpassenger.com/binaries/passenger/by_release/5.0.25/agent-armv7l-linux.tar.gz: The requested URL returned error: 404 Not Found
