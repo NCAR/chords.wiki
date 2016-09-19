@@ -1,6 +1,9 @@
 ### Hypriot
 [[Hypriot|hypriot.com]]
 
+### To Do
+- apt-get _phusion passenger_ and _nginx_. I think there are rpi packages.
+
 ### Flashing the Boot Card
 A complete Docker ready Rpi is available from Hypriot. Follow these 
 [[Instructions|http://blog.hypriot.com/post/releasing-HypriotOS-1-0/]]
