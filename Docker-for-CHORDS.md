@@ -32,7 +32,7 @@ docker-compose  pull
 docker-compose -p chords up -d
 ````
 
-* Browse to the portal on your [localhost](http://localhost). It may take a couple minutes and several page reloads before the CHORDS server is initially available. (On W7 systems, you may need to run `docker-machine ip`, and use the displayed address as the URL).
+* Point your browser at the CHORDS portal by entering the IP address of the system into the address bar.
 
 * Sign in with admin@chordsrt.com (realtimedata). Immediately change the account password (under Users).
 
