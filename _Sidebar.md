@@ -10,7 +10,7 @@ Docker
 * [[Docker for Chords|Docker-for-CHORDS]]
 * [[Docker Details and Tips|Docker-Details-and-Tips]]
 * [[Docker on AWS|Docker-on-AWS]]
-* [[Docker on Rpi|Docker-on-Rpi]]
+* [[Docker on Rpi|Docker-on-Raspberry-Pi]]
 
 Google Maps
 * [[Google Maps API|Google-Maps-API]]
