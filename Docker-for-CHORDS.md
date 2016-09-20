@@ -18,7 +18,7 @@ cd <directory for the configuration file>
 ````
 wget https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml
 # - or -
-curl https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml > docker-compose.yml
+curl -L https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml > docker-compose.yml
 ````
 
 * Download the CHORDS images.  
