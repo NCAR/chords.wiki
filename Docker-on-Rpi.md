@@ -18,6 +18,8 @@ Set the system time (UTC), which is necessary for the repository pulls to pass a
 sudo date -s 20160920T2021
 ````
 
+### Install and run CHORDS
+Follow the standard [CHORDS Docker instructions]().
 ### Tips
 - If you get a complaint about the certificate when pulling docker images, it's probably because the 
   system time is wrong. `date -s 20190919T18:43:21`
