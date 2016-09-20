@@ -11,7 +11,7 @@ amazingly simple.
 * Open a terminal window (or _Docker Quickstart Terminal_ on W7), and change 
 to a convenient directory where the configuration file will live.  
 ````
-cd <directory for the configuration file>
+cd <directory of choice>
 ````
 
 * Use _curl_ to fetch the configuration (_wget_ may be used also).   
