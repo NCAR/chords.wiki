@@ -4,8 +4,8 @@
 ### To Do
 
 ### Flashing the Boot Card
-A complete Docker ready Rpi is available from Hypriot. Follow these 
-[[Instructions|http://blog.hypriot.com/post/releasing-HypriotOS-1-0/]].
+A complete Docker ready Raspberry Pi O/S image is available from Hypriot. Follow these 
+[[Instructions|http://blog.hypriot.com/post/releasing-HypriotOS-1-0/]] to flash the Rpi microSD card. It's very simple.
 * Set the hostname by specifying `-n chords` in the flash command. This will give the system an IP name of chords.local.
 
 ### Boot Up
