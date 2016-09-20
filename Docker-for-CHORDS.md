@@ -32,7 +32,13 @@ docker-compose  pull
 docker-compose -p chords up -d
 ````
 
-* Point your browser at the CHORDS portal by entering the IP address of the system into the address bar.
+* Point your browser at the CHORDS portal by entering the IP address of the system into the address bar.  
+(_TO DO: This section needs to be modified to explain access from external machines._)
+ - On OSX, use `localhost`
+ - On Linux, use ?
+ - On W10, use ?
+ - On W7 machines, get the IP from  the output of:  
+````docker-machine ip````
 
 * Sign in with admin@chordsrt.com (realtimedata). Immediately change the account password (under Users).
 
