@@ -9,16 +9,17 @@ amazingly simple.
  * Linux: See [instructions](https://docs.docker.com/engine/installation/linux/) for various flavors of this OS.
 
 * Open a terminal window (or _Docker Quickstart Terminal_ on W7), and change 
-to the directory where the configuration file will live.  
+to a convenient directory where the configuration file will live.  
 ````
 cd <directory for the configuration file>
 ````
 
-* Use either _wget_ or _curl_ to fetch the configuration. The file can live anywhere.  
+* Use _curl_ to fetch the configuration (_wget_ may be used also).   
 ````
-wget https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml
-# - or -
+### On Intel systems:
 curl -L https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml > docker-compose.yml
+### On Raspberry pi systems:
+curl -L https://github.com/NCAR/chords_portal/raw/docker/rpi-docker-compose.yml > docker-compose.yml
 ````
 
 * Download the CHORDS images.  
