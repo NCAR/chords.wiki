@@ -22,9 +22,9 @@ curl -kL https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml > d
 curl -kL https://github.com/NCAR/chords_portal/raw/docker/rpi-docker-compose.yml > docker-compose.yml
 ````
 
-* Download the CHORDS images.  
+* Download the CHORDS images. You will see many Docker layers being downloaded and extracted.  
 ````
-docker-compose  pull  
+docker-compose pull  
 ````
 
 * Run the CHORDS containers.
