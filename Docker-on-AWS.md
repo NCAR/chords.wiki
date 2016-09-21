@@ -18,7 +18,7 @@ docker volume ls
 ````
 
 ### CloudFormation
-We have a CloudFormation template now, in _bin/docker.template_ (and on Amazon S3). It is much simpler than the 
+We have a CloudFormation template now, in _bin/docker.template_ (and also on Amazon S3). It is much simpler than the 
 original CloudFormationtemplate. Be sure to specify an ssh key, and to set rollback to false. The create timeout
 is a more comfortable 10m.
 
