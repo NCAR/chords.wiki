@@ -18,7 +18,7 @@ image and push it to docker hub:
 ````
 cd <working directory>
 docker-compose build
-docker push ncareol/chords_app
+docker push ncareol/chords
 ````  
 
 On the systems running the CHORDS server, update your CHORDS _docker-compose.yml_. This may be your own development system. Then:
