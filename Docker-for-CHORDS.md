@@ -56,6 +56,10 @@ docker-compose  -p chords down
 #### Updating your portal
 * Update the code, and restart:
 ````
+### On Intel systems:
+curl -kL https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml > docker-compose.yml
+### On Raspberry Pi systems:
+curl -kL https://github.com/NCAR/chords_portal/raw/docker/rpi-docker-compose.yml > docker-compose.yml
 docker-compose pull
 docker-compose -p chords restart
 ````
