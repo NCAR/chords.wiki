@@ -56,9 +56,8 @@ docker-compose  -p chords down
 #### Updating your portal
 * Shutdown the portal, update the code, and restart:
 ````
-docker-compose -p chords down
 docker-compose pull
-docker-compose -p chords up -d
+docker-compose -p chords restart
 ````
 
 ### Tips
