@@ -1,15 +1,16 @@
 ### Hypriot
-[[Hypriot|http://hypriot.com]]
-
-### To Do
+[[Hypriot|http://hypriot.com/about]] is focused on making container technology viable on Arm and IoT devices. They
+have a Raspberry Pi (RPi) operating system _hypriotos_ image with an Arm version of Docker running. Their _flash_ tool 
+makes it trivial to bring up a Raspberry Pi that is running Docker.
 
 ### Flashing the Boot Card
-A complete Docker ready Raspberry Pi O/S image is available from Hypriot. Follow these 
+A complete Docker ready RPi O/S image is available from Hypriot. Follow these 
 [[Instructions|http://blog.hypriot.com/post/releasing-HypriotOS-1-0/]] to flash the Rpi microSD card. It's very simple.
-* Set the hostname by specifying `-n chords` in the flash command. This will give the system an IP name of chords.local.
+* Hint: Change the host name from black-pearl.local to _chords.local_ by specifying `-n chords` 
+to the flash command.
 
-### Boot Up
-Boot up the pi system and login:  
+### Boot Up and Login
+Power up the RPi system and login:  
 ````
 ssh pirate@chords.local # password: hypriot
 ````
@@ -18,9 +19,26 @@ Set the system time (UTC), which is necessary for the repository pulls to pass a
 sudo date -s 20160920T2021
 ````
 
-### Install and run CHORDS
-Follow the standard [CHORDS Docker instructions](Docker-for-CHORDS).
+### Install and Run CHORDS
+An RPi Docker image _ncareol/rpi-chords_ is on Docker Hub. Just follow the standard 
+[CHORDS Docker instructions](Docker-for-CHORDS) to install and run on the RPi.
+
+### Building the CHORDS image for Raspberry Pi
+The Docker image can be built on the RPi. Due to QEMU capability in Docker for OSX, it 
+can also be built on OSX. It's quicker to build and upload on OSX than on the RPi.
+
+There are two configuration files which are specific to the CHORDS RPi image. _rpi-Dockerfile_
+defines the CHORDS Docker image. _rpi-docker-compose.yml_ is the recipe for building and running
+the CHORDS containers.
+
+````
+git clone https://github.com/NCAR/chords_portal.git
+cd chords_portal
+git co docker
+docker-compose -f rpi-docker-compose.yml build
+docker push ncareol/rpi-chords
+````
+
 ### Tips
 - If you get a complaint about the certificate when pulling docker images, it's probably because the 
-  system time is wrong. `date -s 20190919T18:43:21`
-
+  system time is wrong. `date -s 20190919T18:43:21`.
