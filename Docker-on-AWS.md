@@ -1,3 +1,7 @@
+### Introduction
+The CHORDS Docker image can easily be run on AWS. Instructions follow for manually 
+starting a CHORDS server on EC2, as well as an automated procedure using CloudFormation.
+
 ### Manual Method
 Use EC2 to create a bare-bones Linux, using their standard suggested Linux AMI.
 
