@@ -8,7 +8,7 @@
 - _docker-compose.yml_ has a new format, identified by `version: '2'`, which breaks the 
   configuration into three sections: services, volumes, and networks. Named volumes are designated
   in the volumes section.
-- The CHORDS docker image is hosted on [Docker Hub](https://hub.docker.com/r/ncareol/chords_app/).
+- The CHORDS docker image is hosted on [Docker Hub](https://hub.docker.com/r/ncareol/chords/).
 
 ### Workflow
 Here is how you create a new image, and then deploy it. 
