@@ -35,7 +35,9 @@ docker-compose -p chords up -d
 ````
 
 #### Verify that the server is functional
-* Point your browser at the CHORDS portal by entering the IP address of the system into the address bar.  
+* Point your browser at the CHORDS portal by entering the IP address of the system into the address bar.
+It can take quite awhile for the initial page load to succeed, as the server initializes its caches. A
+Raspberry Pi can take up to a couple of minutes.
 (_TO DO: This section needs to be modified to explain access from external machines._)
  - On OSX, use `localhost`
  - On Linux, use ?
