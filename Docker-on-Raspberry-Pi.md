@@ -42,6 +42,9 @@ docker-compose -f rpi-docker-compose.yml build
 docker push ncareol/rpi-chords
 ````
 
+### Enabling Autostart
+
+
 ### Tips
 - If you get a complaint about the certificate when pulling docker images, it's probably because the 
   system time is wrong. `date -s 20190919T18:43:21`.
