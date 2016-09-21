@@ -2,14 +2,15 @@ A CHORDS portal can now be installed and run on OSX, Windows and Linux, using Do
 amazingly simple.
 
 ### Running a CHORDS Portal  
-* Make sure that your docker engine is installed and running. 
+#### Make sure that your docker engine is installed and running 
  * OSX: [Docker for Mac](https://docs.docker.com/engine/installation/mac/#/docker-for-mac) is fantastic on the Mac.
  * W10: Untested yet, but [Docker for Windows](https://docs.docker.com/engine/installation/windows/#/docker-for-mac) should be just as great on Windows 10 Pro. 
  * W7: For us hapless Windows 7 users, we have to use the less elegant [Docker Toolbox](https://docs.docker.com/engine/installation/windows/#/docker-toolbox). 
  * Linux: See [instructions](https://docs.docker.com/engine/installation/linux/) for various flavors of this OS.
 
-* Open a terminal window (or _Docker Quickstart Terminal_ on W7), and change 
-to a convenient directory where the configuration file will live.  
+#### Install the CHORDS Docker recipe
+* Open a terminal window (or _Docker Quickstart Terminal_ on W7)
+* Change to a convenient directory where the configuration file will live.  
 ````
 cd <directory of choice>
 ````
@@ -22,16 +23,18 @@ curl -kL https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml > d
 curl -kL https://github.com/NCAR/chords_portal/raw/docker/rpi-docker-compose.yml > docker-compose.yml
 ````
 
-* Download the CHORDS images. You will see many Docker layers being downloaded and extracted.  
+#### Download the CHORDS images
+* You will see many Docker layers being downloaded and extracted.  
 ````
 docker-compose pull  
 ````
 
-* Run the CHORDS containers.
+#### Run the CHORDS containers
 ````
 docker-compose -p chords up -d
 ````
 
+#### Verify that the server is functional
 * Point your browser at the CHORDS portal by entering the IP address of the system into the address bar.  
 (_TO DO: This section needs to be modified to explain access from external machines._)
  - On OSX, use `localhost`
@@ -42,13 +45,21 @@ docker-compose -p chords up -d
 
 * Sign in with admin@chordsrt.com (realtimedata). Immediately change the account password (under Users).
 
-* Shutting down the portal.
+#### Shutting down the portal
 ````
 docker-compose  -p chords down  
 ````
+* The CHORDS database will persist and be used the next time you run the CHORDS containers.
 
-The CHORDS database will persist and be used the next time you run the CHORDS containers.
+#### Updating your portal
+* Shutdown the portal, update the code, and restart:
+````
+docker-compose -p chords down
+docker-compose pull
+docker-compose -p chords up -d
+````
 
+### Tips
 The Docker app has a menu entry for installing/running Kitematic(beta), which is a great tool for monitoring and controlling your docker images and containers.
 
 _Note:_: If you find that localhost is not responding, try bringing CHORDS down and back up.
