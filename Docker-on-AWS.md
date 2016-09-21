@@ -18,8 +18,8 @@ docker volume ls
 ````
 
 ### CloudFormation
-We have a CloudFormation template now, in _bin/docker.template_. It is much simpler than the 
-original template. Be sure to specify an ssh key, and to set rollback to false. The create timeout
+We have a CloudFormation template now, in _bin/docker.template_ (and on Amazon S3). It is much simpler than the 
+original CloudFormationtemplate. Be sure to specify an ssh key, and to set rollback to false. The create timeout
 is a more comfortable 10m.
 
 With this stack running, you can update CHORDS on the AWS instance by:
