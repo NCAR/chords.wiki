@@ -8,9 +8,9 @@ AWS
 
 Docker
 * [[Docker for Chords|Docker-for-CHORDS]]
-* [[Docker Details and Tips|Docker-Details-and-Tips]]
 * [[Docker on AWS|Docker-on-AWS]]
 * [[Docker on Raspberry Pi|Docker-on-Raspberry-Pi]]
+* [[Docker Details and Tips|Docker-Details-and-Tips]]
 
 Google Maps
 * [[Google Maps API|Google-Maps-API]]
