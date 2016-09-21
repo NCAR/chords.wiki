@@ -54,7 +54,7 @@ docker-compose  -p chords down
 * The CHORDS database will persist and be used the next time you run the CHORDS containers.
 
 #### Updating your portal
-* Shutdown the portal, update the code, and restart:
+* Update the code, and restart:
 ````
 docker-compose pull
 docker-compose -p chords restart
