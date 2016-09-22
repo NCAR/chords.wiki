@@ -62,7 +62,7 @@ fooling around with wlan setup is needed.
 - System time of sort of a bugaboo on the RPi. Ntp is configured and running Hypriotos, but for various
   reasons it may not be setting the clock. This is typically caused by situations where the ntp packets
   cannot get back to the RPi, due to firewall settings. Using _ntpq_, _ntpdate_, _systemctl_ can
-  help diagnose the problem. Eg.:
+  help diagnose the problem. Eg.:  
 ````
 apt-get install ntpdate
 ntpq -p
