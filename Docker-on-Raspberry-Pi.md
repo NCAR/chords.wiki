@@ -50,8 +50,10 @@ docker push ncareol/rpi-chords
 
 ### WiFi
 * Wifi access can also be enabled by specifying the network name and password on the _flash_ command line, or 
-by editing `/boot/device-init.yaml`. Hypriotos will magically connect to the wireless network. No
-fooling around with wlan setup is needed.
+  by editing `/boot/device-init.yaml`. Hypriotos will magically connect to the wireless network. No
+  fooling around with wlan setup is needed.
+* However, it seems that if you plug into an ethernet, and the specified WiFi network is not avaiable, it does not fall
+  back to the ethernet. Just unplug the WiFi dongle in order to restore ethernet access.
 
 ### Enabling Autostart
 
