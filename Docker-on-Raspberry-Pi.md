@@ -1,3 +1,10 @@
+### ToDo
+* NTP: 
+  * Hypriotos seems to be running the ntp service, but the clock is not getting set. This fouls up the dashboard.
+  * We are including ntp in the chords_app image, but it doesn't seem to be doing anything either, and we can probably 
+    remove it. That is assuming that the container gets it's time form the host.
+* Nginx: Need to get this running
+
 ### Hypriot
 [[Hypriot|http://hypriot.com/about]] is focused on making container technology viable on Arm and IoT devices. They
 have a Raspberry Pi (RPi) operating system _hypriotos_ image with an Arm version of Docker running. Their _flash_ tool 
