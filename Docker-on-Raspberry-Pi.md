@@ -8,7 +8,6 @@ A complete Docker ready RPi O/S image is available from Hypriot. Follow these
 [[Instructions|http://blog.hypriot.com/post/releasing-HypriotOS-1-0/]] to flash the Rpi microSD card. It's very simple.
 * Hint: Change the host name from black-pearl.local to _chords.local_ by specifying `-n chords` 
 to the flash command. Alternatively, log in and edit `/boot/device-init.yaml` to change the host name.
-* Hint: Wifi access can also be specified on the _flash_ command, or by editing `/boot/device-init.yaml`.
 * Hint: The lore is that there is a big performance payback if you use a high performance microSD card. In addition,
 it should be at least 16GB. An 8GB card will work, but there is not a lot of spare space.
 
@@ -41,6 +40,11 @@ git co docker
 docker-compose -f rpi-docker-compose.yml build
 docker push ncareol/rpi-chords
 ````
+
+### WiFi
+* Wifi access can also be enabled by specifying the network name and password on the _flash_ command line, or 
+by editing `/boot/device-init.yaml`. Hypriotos will magically connect to the wireless network. No
+fooling around with wlan setup is needed.
 
 ### Enabling Autostart
 
