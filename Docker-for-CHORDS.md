@@ -70,5 +70,5 @@ The Docker app has a menu entry for installing/running Kitematic(beta), which is
 _Note:_: If you find that localhost is not responding, try bringing CHORDS down and back up.
 
 ### More Information  
-* More [CHORDS Docker tips](Docker-Details-and-Tips) are available on the project wiki.
+* More [[CHORDS Docker tips|Docker-Details-and-Tips] are available on the project wiki.
 * The CHORDS docker image is served from a Docker Hub [repository](https://hub.docker.com/r/ncareol/chords_app/).
