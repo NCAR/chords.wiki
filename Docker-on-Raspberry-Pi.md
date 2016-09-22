@@ -64,7 +64,7 @@ docker push ncareol/rpi-chords
 - System time is sort of a bugaboo on the RPi. Ntp is configured and running Hypriotos, but for various
   reasons it may not be setting the clock. This is typically caused by situations where the ntp packets
   cannot get back to the RPi, due to firewall settings. Using _ntpq_ and _ntpdate-debian_ can
-  help diagnose the problem. It can't hurt to add a known accessible server to _/etc/ntp.conf.  
+  help diagnose the problem. It can't hurt to add a known accessible server to _/etc/ntp.conf_.  
 ````
 ntpq -p
 systemctl status ntp
