@@ -63,13 +63,13 @@ docker push ncareol/rpi-chords
   system time is wrong. `date -s 20190919T18:43:21`.
 - System time is sort of a bugaboo on the RPi. Ntp is configured and running Hypriotos, but for various
   reasons it may not be setting the clock. This is typically caused by situations where the ntp packets
-  cannot get back to the RPi, due to firewall settings. Using _ntpq_, _ntpdate-debian_, _systemctl_ can
+  cannot get back to the RPi, due to firewall settings. Using _ntpq_ and _ntpdate-debian_ can
   help diagnose the problem. Eg.:  
 ````
 ntpq -p
 systemctl status ntp
 systemctl stop ntp
-ntpdate-debian time.apple.com
+ntpdate-debian time.nist.gov
 systemctl start ntp
 ntpq -p
 ````
