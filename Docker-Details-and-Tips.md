@@ -1,3 +1,9 @@
+*One of the most useful debugging techniques is to monitor the docker container logs. Eg.:*
+````
+docker logs -f chords_app
+docker logs -f chords_mysql
+````
+
 ### Intro
 - The _alpine_ image provides a very lightweight image suitable for many basic Linus tasks.
 - The original Docker technique used a _Data Only Container_. Docker v1.6 introduced
