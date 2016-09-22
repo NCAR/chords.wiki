@@ -59,3 +59,17 @@ fooling around with wlan setup is needed.
 ### Tips
 - If you get a complaint about the certificate when pulling docker images, it's probably because the 
   system time is wrong. `date -s 20190919T18:43:21`.
+- System time of sort of a bugaboo on the RPi. Ntp is configured and running Hypriotos, but for various
+  reasons it may not be setting the clock. This is typically caused by situations where the ntp packets
+  cannot get back to the RPi, due to firewall settings. Using _ntpq_, _ntpdate_, _systemctl_ can
+  help diagnose the problem. Eg.:
+````
+apt-get install ntpdate
+ntpq -p
+systemctl status ntp
+systemctl stop ntp
+ntpdate time.apple.com
+systemctl start ntp
+ntpq -p
+````
+
