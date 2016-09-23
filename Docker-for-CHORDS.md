@@ -54,14 +54,18 @@ docker-compose  -p chords down
 * The CHORDS database will persist and be used the next time you run the CHORDS containers.
 
 #### Updating your portal
-* Update the code, and restart:
+* Update the container definitions:
 ````
 ### On Intel systems:
 curl -kL https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml > docker-compose.yml
 ### On Raspberry Pi systems:
 curl -kL https://github.com/NCAR/chords_portal/raw/docker/rpi-docker-compose.yml > docker-compose.yml
+````
+* Update the images and resart:
+````
 docker-compose pull
-docker-compose -p chords restart
+docker-compose -p chords down
+docker-compose -p chords up -d
 ````
 
 ### Tips
