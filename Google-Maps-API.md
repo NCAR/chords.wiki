@@ -1,7 +1,7 @@
 #### Google Maps API Key
 Google imposed a key requirement for the maps API on June 22. This is why the chords map is broken.   https://developers.google.com/maps/pricing-and-plans/standard-plan-2016-update
 
-[Request](https://console.developers.google.com/flows/enableapi?apiid=maps_backend&keyType=CLIENT_SIDE&reusekey=true) a Google Maps API key.
+[Request](https://console.developers.google.com/flows/enableapi?apiid=maps_backend&keyType=CLIENT_SIDE&reusekey=true) a Google Maps API key. This is quick and easy, as long as you have a google account.
 
 [Manage](https://console.developers.google.com/iam-admin/projects) your Google API keys.
 
