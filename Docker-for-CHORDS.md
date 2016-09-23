@@ -8,7 +8,7 @@ amazingly simple.
  * W7: For us hapless Windows 7 users, we have to use the less elegant [Docker Toolbox](https://docs.docker.com/engine/installation/windows/#/docker-toolbox). 
  * Linux: See [instructions](https://docs.docker.com/engine/installation/linux/) for various flavors of this OS.
 
-#### Install the CHORDS Docker recipe
+#### Install the Docker recipe
 * Open a terminal window (or _Docker Quickstart Terminal_ on W7)
 * Change to a convenient directory where the configuration file will live.  
 ````
@@ -54,7 +54,7 @@ docker-compose  -p chords down
 * The CHORDS database will persist and be used the next time you run the CHORDS containers.
 
 #### Updating your portal
-* Update the container definitions:
+* Update the Docker recipe:
 ````
 ### On Intel systems:
 curl -kL https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml > docker-compose.yml
