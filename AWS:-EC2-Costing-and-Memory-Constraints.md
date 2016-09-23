@@ -5,6 +5,7 @@ For their cheapest Linux instance, some costs are:
 | Type    |Processors|Memory (GiB)|Per Hour|Per Day|
 |---------|:--------:|:----------:|:------:|:-----:|
 |t2.micro |    1     |      1     |$0.013  | $0.31 |
+|t2.small |    1     |      2     |$0.026  | $0.62 |
 |t2.medium|    2     |      4     |$0.052  | $1.25 |
 |t2.large |    2     |      8     |$0.104  | $2.50 |
 
