@@ -5,7 +5,9 @@ Google imposed a key requirement for the maps API on June 22. This is why the ch
 
 [Manage](https://console.developers.google.com/iam-admin/projects) your Google API keys.
 
-Add the key to Google maps javascript load, e.g.:
+CHORDS now has an entry in the configuration for this key.
+
+CHORDS adds the key to Google maps javascript load, e.g.:
 ````
 //maps.google.com/maps/api/js?v=3.13&key=YOURKEYHERE&...
 ````
