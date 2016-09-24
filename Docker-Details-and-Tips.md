@@ -35,10 +35,10 @@ cd <working directory>
 docker-compose build
 docker push ncareol/chords
 ````  
-
-On the systems running the CHORDS server, update your CHORDS _docker-compose.yml_. This may be your own development system. Then:
+To deploy a new server, or update a running one, first ssh into your server. Then:
 ````
 cd <directory containing docker-compose.yml>
+curl -kL https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml > docker-compose.yml
 docker-compose -p chords down
 docker-compose pull
 docker-compose -p chords up -d
@@ -49,7 +49,7 @@ Of course for testing, you can iterate over the build, down and up steps without
 
 ### Developing without rebuilding the image
 A special docker-composer configuration exists which simply mounts the working
-directory on the host. You can edit the Rails app and the changes will be seen 
+directory on the host. You can edit the Rails code and the changes will be seen 
 in the chords_app container:
 ````
 cd <working directory>
