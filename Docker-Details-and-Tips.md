@@ -47,6 +47,15 @@ The existing database will be retained.
 
 Of course for testing, you can iterate over the build, down and up steps without pushing/pulling the image.
 
+### Developing without rebuilding the image
+A special docker-composer configuration exists which simply mounts the working
+directory on the host. You can edit the Rails app and the changes will be seen 
+in the chords_app container:
+````
+cd <working directory>
+docker-compose -p chords -f docker-compose-dev.yml up -d
+````
+
 ### Setting an environment for CHORDS
 The Dockerfile for chords_app runs the script `create_chords_env_script.sh`. This script in turn creates
 a new script `chords_env.sh`, which gets baked into the image. This second script sets environment variables such as CHORDS_GIT_SHA and CHORDS_GIT_BRANCH. 
