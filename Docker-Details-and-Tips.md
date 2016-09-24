@@ -1,7 +1,16 @@
-*One of the most useful debugging techniques is to monitor the docker container logs. Eg.:*
+*One of the most useful debugging techniques is to monitor the docker container logs:*
 ````
 docker logs -f chords_app
 docker logs -f chords_mysql
+````
+*Also useful is to open a shell in the running container for diagnostic purposes:*
+````
+docker exec -it chords_app /bin/bash
+root@1c6154c909d7:/app# cd log                                                        
+root@1c6154c909d7:/app/log# ls -l
+total 3636
+-rw-r--r-- 1 root root 3719618 Sep 24 16:29 development.log
+root@1c6154c909d7:/app/log#
 ````
 
 ### Intro
