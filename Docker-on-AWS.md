@@ -29,7 +29,7 @@ is a more comfortable 10m.
 With this stack running, you can update CHORDS on the AWS instance by:
 
 ````
-ssh -i <key> <instance ip>
+ssh -i <key> <EC2 instance ip>
 sudo -i
 /usr/local/bin/docker-compose pull 
 /usr/local/bin/docker-compose -p chords restart
