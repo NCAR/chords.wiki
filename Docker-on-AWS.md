@@ -1,3 +1,8 @@
+### To Do
+* _(cloud formation template)_ Set ec2-user as the user for starting the docker containers. This eliminates the
+  sudo -i command (which is easy to forget)
+* _(cloud formation template)_ Add /usr/local/bin to the path. 
+
 ### Introduction
 The CHORDS Docker image can easily be run on AWS. Instructions follow for manually 
 starting a CHORDS server on EC2, as well as an automated procedure using CloudFormation.
