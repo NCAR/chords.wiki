@@ -32,7 +32,8 @@ With this stack running, you can update CHORDS on the AWS instance by:
 ssh -i <key> <EC2 instance ip>
 sudo -i
 /usr/local/bin/docker-compose pull 
-/usr/local/bin/docker-compose -p chords restart
+/usr/local/bin/docker-compose -p chords down
+/usr/local/bin/docker-compose -p chords up -d
 ````
 
 We will come up with some hooks for backing up the database from the mysql volume.
