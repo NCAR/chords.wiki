@@ -12,4 +12,6 @@ As a scientist, I want to focus on analysis tasks rather than data handling tech
 
 As a science team, we want to be able to set up a CHORDS portal instance completely by ourselves (without help)
 
+As a science team, we want to be able to continue supporting their existing connections to their current user community while at the same time taking advantage of the CHORDS framework.
+
 As an end-user, I want to use the CHORDS portal template to create a new server, login, define what instruments will be streaming in data and where those instruments are located, configures what variables are being measured, and write a few lines of code to send data points via URLs
