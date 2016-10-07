@@ -35,6 +35,7 @@ Miscellaneous
 
 Project Management
 * [[Stakeholders|Stakeholders]]
+* [[User Stories|User Stories]]
 * [[Requirements|Requirements]]
 * [[Deliverables|Deliverables]]
 * [[Milestones|Milestones]]
