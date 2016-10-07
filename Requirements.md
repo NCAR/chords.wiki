@@ -13,18 +13,11 @@
      * test on other providers (NSF’s XSEDE/Jetstream, etc)
 * Use transactions built on RESTful protocols (i.e. via URLs) for data ingest and retrieval.
   * provide simple RESTful implementations of a subset of SWE services
+  * support interactive/manual use of the services as well as programmatic or scripting use
 * Connect to existing and developing EarthCube Building Blocks, community archives, registries
 and complex scientific workflows as driven by research needs.
 
-### Standards
-* Employ common data and metadata formats that adhere to standards, to simplify the user experience and
-leverage broader use of the observations.
-* Standard interfaces to sensor data to minimize custom software
-* employ additional community-accepted standard services for data
-* investigate existing ontologies and standards for parameter names
-  * devise and implement a more standard URL syntax
-* investigate the export of data in additional standard formats such as CF-compliant netCDF and WaterML
-* develop standard mechanisms to handle higher volume binary or spatial data by scaling it back to the most-used derived components and/or by handling binary data through web services conventions
+* providing cataloging, short-term storage and real-time processing of data 
 
 * Provide a system to archive, navigate and distribute non real-time data streams via the internet
   * Efficient discovery, access and processing of observations
@@ -49,7 +42,18 @@ leverage broader use of the observations.
 * re-usable
 * overcome slow down by offload older data and flush the database periodically so that the system can provide quick and responsive access to the most current real-time data
 
+### Standards
+* Employ common data and metadata formats that adhere to standards, to simplify the user experience and
+leverage broader use of the observations.
+  * insulate users from the inherent complexities of the standards
+* Standard interfaces to sensor data to minimize custom software
+* employ additional community-accepted standard services for data
+* investigate existing ontologies and standards for parameter names
+  * devise and implement a more standard URL syntax
+* investigate the export of data in additional standard formats such as CF-compliant netCDF and WaterML
+* develop standard mechanisms to handle higher volume binary or spatial data by scaling it back to the most-used derived components and/or by handling binary data through web services conventions
 
-(continue from 3.4)
+
+(continue from 3.5)
 
 
