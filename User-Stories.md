@@ -1,0 +1,9 @@
+As a researcher, I want to create a real-time networked data distribution system, without writing complex software, purchasing any hardware, downloading and installing software, or employing specialized software engineering and IT staff.
+
+As a CZO scientist, I want to assimilate real-time data into spatially distributed models and visualizations.
+
+As a shipboard scientist, I want early career scientists to be able to participate remotely in my research to collect data samples so that the expedition is more efficient and to lower the barrier for early career scientists to undertake sea-going research by allowing for smaller projects to be funded and completed prior to pursuing larger expedition funding.
+
+As a geoscience educator, I want access to real-time data in the classroom in order to enable the next generation of interactive educational and outreach activities.
+
+As a structural geologist, I want real-time access to field data in order to enable the seamless interaction with existing workflows and data sources.
