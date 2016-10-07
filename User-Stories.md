@@ -9,3 +9,5 @@ As a geoscience educator, I want access to real-time data in the classroom in or
 As a structural geologist, I want real-time access to field data in order to enable the seamless interaction with existing workflows and data sources.
 
 As a scientist, I want to focus on analysis tasks rather than data handling technology.
+
+As a science team, we want to be able to set up a CHORDS portal instance completely by ourselves (without help)
