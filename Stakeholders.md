@@ -1,7 +1,10 @@
-Name (Affiliation) | Role 
------ | -----
-Michael D. Daniels (NCAR/EOL) | PI
-V. Chandrasekar (CSU) | Co-PI
-Branko Kerkez (UM) | Co-PI
-Sara Graves (UAH) | Co-PI
-Sarah Stamps (VT) | Co-PI
+Name | Affiliation | Role 
+----- | ----- | -----
+Michael D. Daniels | National Center for Atmospheric Research / Earth Observing Laboratory (NCAR/EOL) | PI
+V. Chandrasekar | Colorado State University (CSU) | Co-PI
+Branko Kerkez | (UM) | Co-PI
+Sara Graves | University of Alabama - Huntsville (UAH) | Co-PI
+Sarah Stamps | Virginia Tech (VT) | Co-PI
+Charlie Martin | National Center for Atmospheric Research / Earth Observing Laboratory (NCAR/EOL) | Software Engineer
+Mike Dye | National Center for Atmospheric Research / Earth Observing Laboratory (NCAR/EOL) | Software Engineer
+Janine Aquino | National Center for Atmospheric Research / Earth Observing Laboratory (NCAR/EOL) | Project Manager
