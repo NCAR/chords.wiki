@@ -7,9 +7,14 @@
 * Be easily configured, deployed and accessed by small geosciences research teams from a diverse array of sensor systems.
   * configured via a web interface
   * configurable structured database
-• Be free, open source and easily deployable on cloud infrastructure.
-• Use transactions built on RESTful protocols (i.e. via URLs) for data ingest and retrieval.
-• Connect to existing and developing EarthCube Building Blocks, community archives, registries
+* Be free, open source and easily deployable on cloud infrastructure.
+* Use transactions built on RESTful protocols (i.e. via URLs) for data ingest and retrieval.
+* Connect to existing and developing EarthCube Building Blocks, community archives, registries
 and complex scientific workflows as driven by research needs.
-• Employ data and metadata formats that adhere to standards, to simplify the user experience and
+* Employ data and metadata formats that adhere to standards, to simplify the user experience and
 leverage broader use of the observations.
+* Provide a system to archive, navigate and distribute non real-time data streams via the internet
+  * Efficient discovery, access and processing of observations
+* Standard interfaces to sensor data to minimize custom software
+* Adhere to common data and metadata formats that adhere to standards
+
