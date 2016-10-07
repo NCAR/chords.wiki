@@ -7,3 +7,5 @@ As a shipboard scientist, I want early career scientists to be able to participa
 As a geoscience educator, I want access to real-time data in the classroom in order to enable the next generation of interactive educational and outreach activities.
 
 As a structural geologist, I want real-time access to field data in order to enable the seamless interaction with existing workflows and data sources.
+
+As a scientist, I want to focus on analysis tasks rather than data handling technology.
