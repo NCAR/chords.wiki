@@ -13,6 +13,3 @@
 and complex scientific workflows as driven by research needs.
 • Employ data and metadata formats that adhere to standards, to simplify the user experience and
 leverage broader use of the observations.
-
-
-The researcher will create a real-time networked data distribution system, without writing complex software, purchasing any hardware, downloading and installing software, or employing specialized software engineering and IT staff.
