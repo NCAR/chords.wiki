@@ -15,17 +15,23 @@
   * provide simple RESTful implementations of a subset of SWE services
 * Connect to existing and developing EarthCube Building Blocks, community archives, registries
 and complex scientific workflows as driven by research needs.
-* Employ data and metadata formats that adhere to standards, to simplify the user experience and
+
+### Standards
+* Employ common data and metadata formats that adhere to standards, to simplify the user experience and
 leverage broader use of the observations.
+* Standard interfaces to sensor data to minimize custom software
+* employ additional community-accepted standard services for data
+* investigate existing ontologies and standards for parameter names
+  * devise and implement a more standard URL syntax
+* investigate the export of data in additional standard formats such as CF-compliant netCDF and WaterML
+* develop standard mechanisms to handle higher volume binary or spatial data by scaling it back to the most-used derived components and/or by handling binary data through web services conventions
+
 * Provide a system to archive, navigate and distribute non real-time data streams via the internet
   * Efficient discovery, access and processing of observations
-* Standard interfaces to sensor data to minimize custom software
-* Adhere to common data and metadata formats that adhere to standards
-* employ additional community-accepted standard services for data
+
 * allow users to communicate data specifications between system components
 * register data products with EarthCube community data catalogs such as CINERGI
 * facilitate interoperability with other community resources
-
 * dynamically create a SensorML description for each instrument
   * which describes the instrument
 * data instantly available for download and distribution in a variety of formats - XML, JSON and Comma Separated Value (CSV)
@@ -37,16 +43,12 @@ leverage broader use of the observations.
   * easy to tell if data not coming in
   * Detect faulty sensors via realtime alerts
 * viewable on a variety of mobile devices and screen geometries 
-* collect, manage, and disseminate real-time sensor data and metadata to users and applications in community-accepted standards
+* collect, manage, and disseminate real-time sensor data and metadata to users and applications
 * portable
 * flexible
 * re-usable
-* standards-compliant
 * overcome slow down by offload older data and flush the database periodically so that the system can provide quick and responsive access to the most current real-time data
-* investigate existing ontologies and standards for parameter names
-  * devise and implement a more standard URL syntax
-* investigate the export of data in additional standard formats such as CF-compliant netCDF and WaterML
-* develop standard mechanisms to handle higher volume binary or spatial data by scaling it back to the most-used derived components and/or by handling binary data through web services conventions
+
 
 (continue from 3.4)
 
