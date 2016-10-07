@@ -11,3 +11,5 @@ As a structural geologist, I want real-time access to field data in order to ena
 As a scientist, I want to focus on analysis tasks rather than data handling technology.
 
 As a science team, we want to be able to set up a CHORDS portal instance completely by ourselves (without help)
+
+As an end-user, I want to use the CHORDS portal template to create a new server, login, define what instruments will be streaming in data and where those instruments are located, configures what variables are being measured, and write a few lines of code to send data points via URLs
