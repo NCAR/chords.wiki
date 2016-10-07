@@ -9,6 +9,7 @@
   * configurable structured database
 * Be free, open source and easily deployable on cloud infrastructure.
 * Use transactions built on RESTful protocols (i.e. via URLs) for data ingest and retrieval.
+  * provide simple RESTful implementations of a subset of SWE services
 * Connect to existing and developing EarthCube Building Blocks, community archives, registries
 and complex scientific workflows as driven by research needs.
 * Employ data and metadata formats that adhere to standards, to simplify the user experience and
