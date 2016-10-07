@@ -32,3 +32,7 @@ Miscellaneous
 * [[Postgres Testing|Postgres-Testing]]
 * [[Rails Tips|Rails-Tips]]
 * [[Ruby and Rails Resources|Ruby-and-Rails-Resources]]
+
+Project Management
+* [[Stakeholders|Stakeholders]]
+* [[Deliverables|Deliverables]]
