@@ -8,6 +8,7 @@
   * configured via a web interface
   * configurable structured database
 * Be free, open source and easily deployable on cloud infrastructure.
+  * deploy on an Amazon Web Services Micro Instance
 * Use transactions built on RESTful protocols (i.e. via URLs) for data ingest and retrieval.
   * provide simple RESTful implementations of a subset of SWE services
 * Connect to existing and developing EarthCube Building Blocks, community archives, registries
