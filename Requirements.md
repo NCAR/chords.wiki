@@ -18,4 +18,9 @@ leverage broader use of the observations.
   * Efficient discovery, access and processing of observations
 * Standard interfaces to sensor data to minimize custom software
 * Adhere to common data and metadata formats that adhere to standards
+* employ additional community-accepted standard services for data
+* allow users to communicate data specifications between system components
+* register data products with EarthCube community data catalogs such as CINERGI
+* facilitate interoperability with other community resources
+
 
