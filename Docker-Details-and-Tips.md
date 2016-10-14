@@ -71,7 +71,7 @@ SECRET_KEY_BASE=aaaaaaaaaaa RAILS_ENV=production CHORDS_DB_PW=chords_ec_demo  do
 | RAILS_ENV     |The Rails mode. Defaults to _PRODUCTION_. Allowed values are _PRODUCTION_ or _DEVELOPMENT_|
 | CHORDS_DB_PW  |The database password (of your choosing). It is required on the `docker-compose up` command.|
 
-### Setting an environment for the CHORDS application
+### Establishind an environment for the CHORDS application (in the chords_app container)
 The Dockerfile for chords_app runs the script `create_chords_env_script.sh`. This script in turn creates
 a new script `chords_env.sh`, which gets baked into the image. This second script sets environment variables such as CHORDS_GIT_SHA and CHORDS_GIT_BRANCH. 
 
