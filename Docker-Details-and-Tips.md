@@ -68,7 +68,7 @@ SECRET_KEY_BASE=aaaaaaaaaaa RAILS_ENV=production CHORDS_DB_PW=chords_ec_demo  do
 | Variable | Meaning |
 | -------------- |:----------- |
 |SECRET_KEY_BASE|The Rails secret key. It defaults to _aaaaaaaaaaa_, but should be set to a long random number for real deployments.|
-| RAILS_ENV     |The Rails mode. Defaults to _PRODUCTION_. Allowed values are _PRODUCTION_ or _DEVELOPMENT_|
+| RAILS_ENV     |The Rails mode. Defaults to _production_. Allowed values are _production_ or _development_|
 | CHORDS_DB_PW  |The database password (of your choosing). It is required on the `docker-compose up` command.|
 
 ###  The environment for the CHORDS application (in the chords_app container)
