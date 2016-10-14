@@ -33,7 +33,7 @@ docker-compose pull
 
 #### Run the CHORDS containers
 ````
-docker-compose -p chords up -d
+CHORDS_DB_PW=chords_ec_demo docker-compose -p chords up -d
 ````
 
 #### Verify that the server is functional
@@ -67,10 +67,15 @@ curl -kL https://github.com/NCAR/chords_portal/raw/docker/rpi-docker-compose.yml
 ````
 docker-compose pull
 docker-compose -p chords down
-docker-compose -p chords up -d
+CHORDS_DB_PW=chords_ec_demo docker-compose -p chords up -d
 ````
 
 ### Tips
+The CHORDS server has several security keys, including `SECRET_KEY_BASE` and `CHORDS_DB_PW`. These can be specified via environment variables, on the docker-compose command. `CHORDS_DB_PW` must be provided, as shown in the preceding 
+instructions. `SECRET_KEY_BASE` will default to standard value, but it is highly recommended that you change this to a
+random sting of your choosing. Be sure to remember both values, as they will be needed for system restarts. We plan
+to devise a more straightforward method for managing security keys.
+
 The Docker app has a menu entry for installing/running Kitematic(beta), which is a great tool for monitoring and controlling your docker images and containers.
 
 _Note:_: If you find that localhost is not responding, try bringing CHORDS down and back up.
