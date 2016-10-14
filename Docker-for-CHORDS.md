@@ -36,6 +36,14 @@ docker-compose pull
 CHORDS_DB_PW=chords_ec_demo docker-compose -p chords up -d
 ````
 
+#### Monitor the CHORDS appllication startup (optional)
+You can watch the startup log for the chords application. It's not critical,
+but can be useful for diagnosing problems, and for monitoring the tedious
+asset compilation process, which takes several minutes on the Raspberry Pi:  
+````
+docker logs -f chords_app
+````
+
 #### Verify that the server is functional
 * Point your browser at the CHORDS portal by entering the IP address of the system into the address bar.
 It can take quite awhile for the initial page load to succeed, as the server initializes its caches. A
