@@ -7,6 +7,8 @@ amazingly simple.
  * W10: Untested yet, but [Docker for Windows](https://docs.docker.com/engine/installation/windows/#/docker-for-mac) should be just as great on Windows 10 Pro. 
  * W7: For us hapless Windows 7 users, we have to use the less elegant [Docker Toolbox](https://docs.docker.com/engine/installation/windows/#/docker-toolbox). 
  * Linux: See [instructions](https://docs.docker.com/engine/installation/linux/) for various flavors of this OS.
+ * Raspberry Pi: See the easy to follow [[instructions|Docker-on-Raspberry-Pi]] for bringing up a Docker enabled
+   Raspberry Pi.
 
 #### Install the Docker recipe
 * Open a terminal window (or _Docker Quickstart Terminal_ on W7)
