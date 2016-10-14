@@ -24,6 +24,9 @@ root@1c6154c909d7:/app/log#
   configuration into three sections: services, volumes, and networks. Named volumes are designated
   in the volumes section.
 - The CHORDS docker image is hosted on [Docker Hub](https://hub.docker.com/r/ncareol/chords/).
+- _docker-compose_ is used in two modes. The default method is used to build, start and stop the 
+  the CHORDS containers. The second mode, which utilizes an extra configuration file, allows development
+  testing to occur without rebuilding the CHORDS image.
 
 ### Workflow
 Here is how you create a new image, and then deploy it. 
@@ -41,7 +44,7 @@ cd <directory containing docker-compose.yml>
 curl -kL https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml > docker-compose.yml
 docker-compose -p chords down
 docker-compose pull
-docker-compose -p chords up -d
+CHORDS_DB_PW=<db pw> docker-compose -p chords up -d
 ````  
 The existing database will be retained.
 
@@ -53,10 +56,22 @@ directory on the host. You can edit the Rails code and the changes will be seen
 in the chords_app container:
 ````
 cd <working directory>
-docker-compose -p chords -f docker-compose-dev.yml up -d
+CHORDS_DB_PW=<db pw> docker-compose -p chords -f docker-compose.yml -f docker-compose-dev.yml up -d
 ````
 
-### Setting an environment for CHORDS
+### Docker-compose environment variables
+These environment variables can be set and exported, or specified on the _docker-compose_ command. E.g.:  
+````
+SECRET_KEY_BASE=aaaaaaaaaaa RAILS_ENV=production CHORDS_DB_PW=chords_ec_demo  docker-compose -p chords up -d
+````
+
+| Variable | Meaning |
+| -------------- |:----------- |
+|SECRET_KEY_BASE|The Rails secret key. It defaults to _aaaaaaaaaaa_, but should be set to a long random number for real deployments.|
+| RAILS_ENV     |The Rails mode. Defaults to _PRODUCTION_. Allowed values are _PRODUCTION_ or _DEVELOPMENT_|
+| CHORDS_DB_PW  |The database password (of your choosing). It is required on the `docker-compose up` command.|
+
+### Setting an environment for the CHORDS application
 The Dockerfile for chords_app runs the script `create_chords_env_script.sh`. This script in turn creates
 a new script `chords_env.sh`, which gets baked into the image. This second script sets environment variables such as CHORDS_GIT_SHA and CHORDS_GIT_BRANCH. 
 
