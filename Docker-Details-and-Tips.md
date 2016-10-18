@@ -247,4 +247,16 @@ f54243ba4c9c        47 hours ago        /bin/sh -c mkdir -p /app                
 <missing>           5 months ago        /bin/sh -c #(nop) ADD file:2ed80fd333c2052add   125.1 MB
 ````
 
+#### Docker for Mac memory problem  
+There is a [known issue](https://github.com/docker/for-mac/issues/371)
+with the Docker data space growing up to 64GB, even if all images and containers are destroyed. It has to do with 
+Docker for Mac's usage of a block device which doesn't reclaim deleted space. To see how much space is
+being used: 
+````
+$ du -s -h ~/Library/Containers/com.docker.docker
+````
+
+Until the problem is resolved, the workaround is to dump the CHORDs database, and re-install Docker for Mac. 
+There is a button for this in the application badge. Not that this will wipe out all containers and images, not
+just the ones being used for CHORDS. So be careful and save anything you need.
 
