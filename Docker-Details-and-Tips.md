@@ -86,7 +86,7 @@ name would be used, and that is clearly lame.
 
 #### Start the CHORDS containers. 
 ````
-$ docker-compose -p chords up -d
+$ CHORDS_DB_PW=<db pwd> docker-compose -p chords up -d
 Creating network "chords_default" with the default driver
 Creating volume "chords_mysql-data" with default driver
 Creating chords_mysql
@@ -175,7 +175,21 @@ drwxr-x---    2 999      999          12288 Sep  1 05:54 sys
 #### Dump the CHORDS database to a backup file on the host system
 ````
 $ docker exec chords_mysql sh -c 'exec mysqldump --all-databases' > chords-database-backup.sql
+````
 
+#### Restore a CHORDS database backup  
+If this is not a fresh chords instance, you may need to get rid of the current database 
+by stopping CHORDS, removing the database, and restarting:
+````
+docker-compose -p chords down
+docker volume rm chords_mysql-data
+CHORDS_DB_PW=<db pw> docker-compose -p chords up -d
+````
+
+Then you can restore the backup:
+````
+$ docker cp chords-database-backup.sql chords_mysql:/tmp/chords-database-backup.sql
+$ docker exec chords_mysql sh -c 'exec mysql < /tmp/chords-database-backup.sql'
 ````
 
 #### Bring the CHORDS containers down. 
