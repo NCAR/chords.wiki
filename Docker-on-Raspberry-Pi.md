@@ -1,6 +1,6 @@
 ### ToDo
 * NTP: 
-  * Hypriotos seems to be running the ntp service, but the clock is not getting set. This fouls up the dashboard.
+  * Hypriotos seems to be running the ntp service, but the clock is not getting set. This fouls up the dashboard. (N.B. This turned out to be due to the NCAR network not allowing NTP messages to come into the network. In this case, set the time manually.)
   * We are including ntp in the chords_app image, but it doesn't seem to be doing anything either, and we can probably 
     remove it. That is assuming that the container gets it's time form the host.
 * Nginx: Need to get this running
