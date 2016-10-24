@@ -19,3 +19,6 @@ As an end-user, I want to use the CHORDS portal template to create a new server,
 As an emergency manager, I want real-time data aggregation, visualization and download functionality to integrate radar data (time series and scan data) and derived products, coupled in real-time, to enable the creation of a holistic water instrument and real-time warning and support tool that assimilates the data into actionable models to provide real-time rainfall rate and accumulation, detection of tornadoes, and location of hail, as well as short-term forecasting of these phenomena so that I can effectively respond to hazardous weather phenomena including flash floods, high winds, tornados, and hail.
 
 As a techtonophysics researcher, I want real-time access to geodesy, seismic and atmospheric sensors deployed near a volcano in Tanzania, so that I can detect transient events and disseminate warnings through a hazard alert system to the local community.
+
+As a researcher deploying cheap ($200-$300), disposable 3-D printed surface-met weather stations across the globe (so far in Colorado, Maryland, Zambia, Kenya) run with Raspberry Pi’s, I want to communicate with my weather stations and visualize the data so I can remotely monitor the stations are respond to problems detected. (Paul Cassera? [RAL])
+
