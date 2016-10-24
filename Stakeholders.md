@@ -5,7 +5,7 @@ Michael D. Daniels | National Center for Atmospheric Research / Earth Observing 
 V. Chandrasekar | Colorado State University (CSU) CHILL Radar | Co-PI
 Branko Kerkez | University of Michigan (UM) / Real-time water systems lab (CEE) | Co-PI
 Sara Graves | University of Alabama - Huntsville (UAH) / (GHRC) | Co-PI
-Sarah Stamps | Virginia Tech (VT) | Co-PI
+Sarah Stamps | Virginia Tech (VT) Geodesy and Techtonophysics Lab| Co-PI
 
 ### Software engineers from NCAR and CSU: provide software development, testing, and interfacing of instrument data streams. 
 Name | Affiliation | Role 
