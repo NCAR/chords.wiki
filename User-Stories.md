@@ -15,3 +15,7 @@ As a science team, we want to be able to set up a CHORDS portal instance complet
 As a science team, we want to be able to continue supporting their existing connections to their current user community while at the same time taking advantage of the CHORDS framework.
 
 As an end-user, I want to use the CHORDS portal template to create a new server, login, define what instruments will be streaming in data and where those instruments are located, configures what variables are being measured, and write a few lines of code to send data points via URLs
+
+As an emergency manager, I want real-time data aggregation, visualization and download functionality to integrate radar data (time series and scan data) and derived products, coupled in real-time, to enable the creation of a holistic water instrument and real-time warning and support tool that assimilates the data into actionable models to provide real-time rainfall rate and accumulation, detection of tornadoes, and location of hail, as well as short-term forecasting of these phenomena so that I can effectively respond to hazardous weather phenomena including flash floods, high winds, tornados, and hail.
+
+As a techtonophysics researcher, I want real-time access to geodesy, seismic and atmospheric sensors deployed near a volcano in Tanzania, so that I can detect transient events and disseminate warnings through a hazard alert system to the local community.
