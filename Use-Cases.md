@@ -30,7 +30,7 @@ As a techtonophysics researcher, I want real-time access to geodesy, seismic and
 
 As a researcher deploying cheap ($200-$300), disposable 3-D printed surface-met weather stations across the globe (so far in Colorado, Maryland, Zambia, Kenya) run with Raspberry Pi’s, I want to communicate with my weather stations and visualize the data so I can remotely monitor the stations are respond to problems detected, and handle queued data when my remote network connectivity goes down. (Paul Cassera? [RAL])
 
-
+Push data
 
 Atmospheric sensors in Italy
 Weather stations in Colorado and Wyoming 
