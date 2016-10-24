@@ -3,7 +3,7 @@ Name | Affiliation | Role
 ----- | ----- | -----
 Michael D. Daniels | National Center for Atmospheric Research / Earth Observing Laboratory (NCAR/EOL) | PI
 V. Chandrasekar | Colorado State University (CSU) | Co-PI
-Branko Kerkez | University of Michigan (UM) | Co-PI
+Branko Kerkez | Real-time water systems lab (CEE), University of Michigan (UM) | Co-PI
 Sara Graves | University of Alabama - Huntsville (UAH) | Co-PI
 Sarah Stamps | Virginia Tech (VT) | Co-PI
 
