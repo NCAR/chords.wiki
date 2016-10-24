@@ -27,7 +27,7 @@ Janine Aquino | National Center for Atmospheric Research / Earth Observing Labor
 * Deep Seafloor processes and dynamics
 * Geoscience Education
 * Structural geology and tectonics
-* SVVSD
+* St. Vrain Valley School District (SVVSD)
 * Acquired new users - ongoing throughout project
     * Place special attention on projects that integrate data from multiple geoscience disciplines 
 
