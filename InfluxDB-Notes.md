@@ -21,7 +21,7 @@ very helpful.
 * The measurement table contains the points, which are keyed by _time_, _tags_ and _fields_. Time and tags are
   indexed, making it very efficient in search queries. Fields are not indexed. The collection of measurements, 
   tags and fields could be considered the schema for your database.
-* A unique combination of the tag values is known as a _series_, and the number of unique series is the cardinality of the
+* A combination of the tag values is known as a _series_, and the number of unique series is the cardinality of the
   measurement. (Again, series seems like an odd identifier for this concept.)
 * The cardinality determines the database performances, and thus it pays to tailor this appropriately for the
   application. According to the 
@@ -30,7 +30,14 @@ very helpful.
   of three tags, each with 464 distinct values (464^3 == 100k).
 
 ### A Schema for CHORDS
-| 
+| Tag           | Field | Generous # of Unique Values | CHORDS Active Record |
+|---------------|-------|-----------------------------|----------------------|
+| site          |       |            10               | site_id              |
+| instrument    |       |            20               | instrument.instrument_id    |
+| var           |       |            10               | Var.shortname        |
+| test          |       |             2               | Var.test             |
+|               | value |            N/A              | Measurement.value    |
+
 
 ### Performance
 
