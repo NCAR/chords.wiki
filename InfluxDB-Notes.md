@@ -30,14 +30,19 @@ very helpful.
   of three tags, each with 464 distinct values (464^3 == 100k).
 
 ### A Schema for CHORDS
-| Tag           | Field | Generous # of Unique Values | CHORDS Active Record |
-|---------------|-------|-----------------------------|----------------------|
-| site          |       |            10               | site_id              |
-| instrument    |       |            20               | instrument.instrument_id    |
-| var           |       |            10               | Var.shortname        |
-| test          |       |             2               | Var.test             |
-|               | value |            N/A              | Measurement.value    |
+| Tag           | Field |   # of Unique    | CHORDS Active Record |                             |
+|---------------|-------|------------------|----------------------|-----------------------------|
+| site          |       |          10      | Site.id              |                             |
+| instrument    |       |          20      | Instrument.id        |                             |
+| var           |       |         200      | Var.id               | 10 variables per instrument |
+| test          |       |           2      | Measurement.test     |                             |
+|               | value |          N/A     | Measurement.value    |                             |
 
+This schema, with a generous number of unique values, results in a cardinality of 10x20x200 = 40,000. 
+
+The cardinality could be reduce by a factor of the number of instruments, if the variable id was repeated 
+between instruments. Should we add an "inst_var_id" id to the rails schema? It would be an integer
+which runs from 1 to the number of variables for a given instrument.
 
 ### Performance
 
