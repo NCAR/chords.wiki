@@ -30,6 +30,11 @@ very helpful.
   of three tags, each with 464 distinct values (464^3 == 100k).
 
 ### A Schema for CHORDS
+
+Retain and use the ActiveRecord schema for all models except Measurement.
+
+Create an influxdb schema as:
+
 | Tag           | Field |   # of Unique    | CHORDS Active Record |                             |
 |---------------|-------|------------------|----------------------|-----------------------------|
 | site          |       |          10      | Site.id              |                             |
@@ -42,7 +47,10 @@ This schema, with a generous number of unique values, results in a cardinality o
 
 The cardinality could be reduce by a factor of the number of instruments, if the variable id was repeated 
 between instruments. Should we add an "inst_var_id" id to the rails schema? It would be an integer
-which runs from 1 to the number of variables for a given instrument.
+which runs from 1 to the number of variables for a given instrument. Then the number of unique var tags would be 
+equal to the maximum number of variables for all instruments.
+
+
 
 ### Performance
 
