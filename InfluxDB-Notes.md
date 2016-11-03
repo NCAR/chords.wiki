@@ -1,0 +1,36 @@
+[InfluxDB](https://docs.influxdata.com/influxdb/v1.0/) is a DBMS optimized for time series applications. It is part of a suite of tools from [influxdata](https://docs.influxdata.com/). In their words, it is "...built from the ground up to handle high write and query loads."
+
+### Concepts
+Carefully read the [influxdb key concepts](https://docs.influxdata.com/influxdb/v1.0/concepts/key_concepts/). It's 
+very helpful.
+
+* Performance is achieved by implementing influxdb on a non-relational database. However, 
+  it has a [query language](https://docs.influxdata.com/influxdb/v1.0/query_language/) that is very
+  much in the flavor of SQL. They also provide a [command interface](https://docs.influxdata.com/influxdb/v1.0/tools/shell/)
+  that is useful for experimentation and administration.
+* Many of the administrative features of standard RDMS are included, such as user accounts, multiple databases, etc. 
+  If you find you need a certain administrative capability, it is probably there.
+* By design, the system is *not* efficient for arbitrary data updates and deletes. This is in keeping with its target
+  as a time series application. 
+* [Retention policy](https://docs.influxdata.com/influxdb/v1.0/concepts/key_concepts/#retention-policy) is a 
+  key capability. Data older than the retention period will be automatically aged off. This is in keeping with 
+  the CHORDS philosophy, and should be very handy.
+* Data points are saved in a structure called a _measurement_, which feels very similar to an SQL table. (Comment: the
+  similarity is stated by influxdb. Measurement does not seem to be a very appropriate name; it implies an
+  individual observation rather than a table, But that's the way it is).
+* The measurement table contains the points, which are keyed by _time_, _tags_ and _fields_. Time and tags are
+  indexed, making it very efficient in search queries. Fields are not indexed. The collection of measurements, 
+  tags and fields could be considered the schema for your database.
+* A unique combination of the tag values is known as a _series_, and the number of unique series is the cardinality of the
+  measurement. (Again, series seems like an odd identifier for this concept.)
+* The cardinality determines the database performances, and thus it pays to tailor this appropriately for the
+  application. According to the 
+  [docs](https://docs.influxdata.com/influxdb/v1.0/guides/hardware_sizing/#general-hardware-guidelines-for-a-single-node),
+  cardinalities of less than 100k are quite manageable on low end servers. For instance, this would support a schema 
+  of three tags, each with 464 distinct values (464^3 == 100k).
+
+### A Schema for CHORDS
+| 
+
+### Performance
+
