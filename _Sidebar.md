@@ -1,5 +1,13 @@
 [[Home|Home]]
 
+Project Management
+* [[Stakeholders|Stakeholders]]
+* [[Communication|https://docs.google.com/document/d/1lhB-DPTHMNItzEEh2E_bOG4z7HtsNDVICRhdyFVsyAw/edit]]
+* [[Use Cases|Use Cases]]
+* [[Requirements|Requirements]]
+* [[Deliverables|Deliverables]]
+* [[Milestones|Milestones]]
+
 AWS
 * [[Overview|AWS:-Overview]]
 * [[Bringing up a new CHORDS Portal|AWS:-Bringing-up-a-new-CHORDS-Portal]]
@@ -11,6 +19,9 @@ Docker
 * [[Docker on AWS|Docker-on-AWS]]
 * [[Docker on Raspberry Pi|Docker-on-Raspberry-Pi]]
 * [[Docker Details and Tips|Docker-Details-and-Tips]]
+
+Influxdb
+ * [[InfluxDB Notes|InfluxDB-Notes]]
 
 Google Maps
 * [[Google Maps API|Google-Maps-API]]
@@ -33,10 +44,4 @@ Miscellaneous
 * [[Rails Tips|Rails-Tips]]
 * [[Ruby and Rails Resources|Ruby-and-Rails-Resources]]
 
-Project Management
-* [[Stakeholders|Stakeholders]]
-* [[Communication|https://docs.google.com/document/d/1lhB-DPTHMNItzEEh2E_bOG4z7HtsNDVICRhdyFVsyAw/edit]]
-* [[Use Cases|Use Cases]]
-* [[Requirements|Requirements]]
-* [[Deliverables|Deliverables]]
-* [[Milestones|Milestones]]
+
