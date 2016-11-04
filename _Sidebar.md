@@ -2,7 +2,7 @@
 
 Project Management
 * [[Stakeholders|Stakeholders]]
-* [[Communication|https://docs.google.com/document/d/1lhB-DPTHMNItzEEh2E_bOG4z7HtsNDVICRhdyFVsyAw/edit]]
+* [[Communication|Communication]]
 * [[Use Cases|Use Cases]]
 * [[Requirements|Requirements]]
 * [[Deliverables|Deliverables]]
