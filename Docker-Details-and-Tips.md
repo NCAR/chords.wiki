@@ -53,7 +53,8 @@ Of course for testing, you can iterate over the build, down and up steps without
 ### Developing without rebuilding the image
 A special docker-composer configuration exists which simply mounts the working
 directory on the host. You can edit the Rails code and the changes will be seen 
-in the chords_app container:
+in the chords_app container. This approache uses the docker-compose facility for 
+combining multiple configurations:
 ````
 cd <working directory>
 CHORDS_DB_PW=<db pw> docker-compose -p chords -f docker-compose.yml -f docker-compose-dev.yml up -d
