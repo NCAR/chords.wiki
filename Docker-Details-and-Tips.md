@@ -86,11 +86,38 @@ name would be used, and that is clearly lame.
 
 #### Start the CHORDS containers. 
 ````
-$ CHORDS_DB_PW=<db pwd> docker-compose -p chords up -d
+# Except for CHORDS_DB_PW, the environment variables default to the shown values, 
+# so they can be left off. CHORDS_DB_PW must be provided.
+$ SECRET_KEY_BASE=aaaaaaaaaaa RAILS_ENV=production CHORDS_DB_PW=chords_ec_demo  docker-compose -p chords up -d
 Creating network "chords_default" with the default driver
 Creating volume "chords_mysql-data" with default driver
 Creating chords_mysql
 Creating chords_app
+````
+
+#### Diagnose one container.
+Sometimes, a container (service) will not start properly. You can start a service,
+running e.g. bash, in order to diagnose startup problems. In this case, you
+could also mount the local CHORDS app directory by adding the -dev configuration.
+````
+# app is the name of the rails application in docker-compose.yml
+$ SECRET_KEY_BASE=aaaaaaaaaaa RAILS_ENV=production CHORDS_DB_PW=chords_ec_demo  docker-compose \
+  -f docker-compose.yml -f docker-compose-dev.yml -p chords run app /bin/bash 
+root@dca18687f0fd:/app# ./chords_start.sh
+[ ok ] Restarting nginx: nginx.
+**** /var/lib/mysql/CHORDS_SEEDED_production was found. Database will not be created.
+Migrating rails database.
+**** /var/lib/mysql/CHORDS_SEEDED_production was found. Database will not be seeded.
+**** Starting web server.
+I, [2016-11-07T18:40:10.399741 #63]  INFO -- : Refreshing Gem list
+I, [2016-11-07T18:40:13.870411 #63]  INFO -- : unlinking existing socket=/app/tmp/unicorn.chords.sock
+I, [2016-11-07T18:40:13.873650 #63]  INFO -- : listening on addr=/app/tmp/unicorn.chords.sock fd=9
+I, [2016-11-07T18:40:13.874113 #63]  INFO -- : listening on addr=0.0.0.0:8080 fd=11
+I, [2016-11-07T18:40:13.891696 #66]  INFO -- : worker=0 ready
+I, [2016-11-07T18:40:13.895016 #69]  INFO -- : worker=1 ready
+I, [2016-11-07T18:40:13.898092 #72]  INFO -- : worker=2 ready
+I, [2016-11-07T18:40:13.899797 #63]  INFO -- : master process ready
+I, [2016-11-07T18:40:13.900779 #75]  INFO -- : worker=3 ready
 ````
 
 #### List the containers
