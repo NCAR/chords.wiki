@@ -66,3 +66,32 @@ a collection of points. Convert it to an array (.to_a) in order to iterate throu
 
 ### Performance
 
+### Development Status
+Reported in an email 22 Nov 2016:
+
+````
+I've got the CHORDS influxdb prototype to the point where we can do some side by side 
+performance testing. Most CHORDS features are available, but the following are 
+notably absent:
+
+- table relationships, I.e if you change an instrument, variable or site identifier, 
+  these changes are not propagated to the time series database.
+- "data trimming" is not implemented.
+- the dashboard storage summary is not implemented.
+- the json download format needs to be updated.
+
+We now have docker hub images tagged as :mysql and :influxdb, reflecting the 
+docker and influxdb branches in github.
+
+I updated the cloud formation template so that you can select either branch when 
+bringing up an AWS CHORDS system. 
+
+I have two t2.micro instances running on Amazon:
+Docker image: http://<redacted>.compute.amazonaws.com
+InfluxDB image: http://<redacted>.us-west-2.compute.amazonaws.com
+
+I'm running the simulator to add measurements to the databases. We can compare 
+performance and usability as the databases grow. My impression during development 
+is that the dashboard generation and data download creation are significantly faster, 
+but we need a true dual test to validate this.
+````
