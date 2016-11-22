@@ -87,7 +87,7 @@ I updated the cloud formation template so that you can select either branch when
 bringing up an AWS CHORDS system. 
 
 I have two t2.micro instances running on Amazon:
-Docker image: http://<redacted>.compute.amazonaws.com
+MySQL image: http://<redacted>.compute.amazonaws.com
 InfluxDB image: http://<redacted>.us-west-2.compute.amazonaws.com
 
 I'm running the simulator to add measurements to the databases. We can compare 
