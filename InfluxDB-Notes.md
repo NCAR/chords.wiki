@@ -64,6 +64,14 @@ built on influxdb-ruby. A gem is provided.
 Queries return an *Influxer::Relation* object, which seems to be similar to ActiveRecord query results. It holds
 a collection of points. Convert it to an array (.to_a) in order to iterate through the points.
 
+### Administration
+The database server provides a web interface that is great for database maintenance and query testing. It 
+is available on port 8083. The CHORDS docker-compose exports this port from the chords_influxdb container.
+However, it is not currently it is not exported by the AWS CloudFormation template (*bin/cloudformation/docker.template*).
+
+We are not currently making use of the authentication mechanisms that are supported. This will need to be
+implemented.
+
 ### Performance
 
 ### Development Status
