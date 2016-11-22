@@ -1,5 +1,8 @@
 [InfluxDB](https://docs.influxdata.com/influxdb/v1.0/) is a DBMS optimized for time series applications. It is part of a suite of tools from [influxdata](https://docs.influxdata.com/). In their words, it is "...built from the ground up to handle high write and query loads."
 
+Baron Schwartz has a good [blog entry](http://www.xaprb.com/blog/2014/03/02/time-series-databases-influxdb/) which
+discusses time-series database offerings, with a focus on InfluxDB.
+
 ### Concepts
 Carefully read the [influxdb key concepts](https://docs.influxdata.com/influxdb/v1.0/concepts/key_concepts/). It's 
 very helpful.
