@@ -50,7 +50,19 @@ between instruments. Should we add an "inst_var_id" id to the rails schema? It w
 which runs from 1 to the number of variables for a given instrument. Then the number of unique var tags would be 
 equal to the maximum number of variables for all instruments.
 
+### influxdb-ruby
 
+[influxdata/influxdb-ruby](https://github.com/influxdata/influxdb-ruby) provides a ruby binding for InfluxDB.
+The *InfluxDB::Client* is the way that you access the database. A significant number of hashed values
+are provided to the constructor in order to establish the database configuration. These are described
+mostly in the *InfluxDB::Config* class.
+
+### influxer
+[palkan/influxer](https://github.com/palkan/influxer) provides an ActiveRecord style interface to InfluxDB. It is
+built on influxdb-ruby. A gem is provided.
+
+Queries return an *Influxer::Relation* object, which seems to be similar to ActiveRecord query results. It holds
+a collection of points. Convert it to an array (.to_a) in order to iterate through the points.
 
 ### Performance
 
