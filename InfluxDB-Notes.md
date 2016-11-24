@@ -78,10 +78,12 @@ implemented.
 ### Performance
 
 
-|Date| System | Branch | N Vars | N Timetags |               Request Completion          |
-|----|--------|--------|--------|------------|-------------------------------------------|
-|11/24/2016|AWS t2.small| influx |   5    |    23967   | Completed 200 OK in 3172ms (Views: 1.4ms) |
-|11/24/2016|AWS t2.small| docker |   5    |    23757   | Completed 200 OK in 9192ms (Views: 3.2ms) |
+|Date| System | Branch | N Vars | N Timetags |Database Samples|        Request Completion          |
+|----|--------|--------|--------|------------|----------------|------------------------------------|
+| Serve one day CSV file |
+|11/24/2016|AWS t2.small|influx|5|   23967   | 1.06M          |Completed 200 OK in 3172ms (Views: 1.4ms) |
+|11/24/2016|AWS t2.small|docker|5|   23757   | 1.15M          |Completed 200 OK in 9192ms (Views: 3.2ms) |
+|11/24/2016|OSX         |influx|5|   23323   | 5.50M          |Completed 200 OK in 2501ms (Views: 0.5ms) |
 
 ### Development Status
 Reported in an email 22 Nov 2016:
