@@ -53,6 +53,13 @@ between instruments. Should we add an "inst_var_id" id to the rails schema? It w
 which runs from 1 to the number of variables for a given instrument. Then the number of unique var tags would be 
 equal to the maximum number of variables for all instruments.
 
+In the current Active Record implementation, the variable id is unique across all instruments and sites. This might 
+be taken advantage of in order to reduce the cardinality.
+
+Influxdata provides guidance for [hardware sizing](https://docs.influxdata.com/influxdb/v1.1/guides/hardware_sizing/).
+Note that their minimum recommendation calls for at least 2 GB ram / 2 cpu cores. AWS t2.micro only provides 
+1GB/1core, and AWS t2.small provides 2GB/1core.
+
 ### influxdb-ruby
 
 [influxdata/influxdb-ruby](https://github.com/influxdata/influxdb-ruby) provides a ruby binding for InfluxDB.
