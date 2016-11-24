@@ -77,6 +77,12 @@ implemented.
 
 ### Performance
 
+
+|Date| System | Branch | N Vars | N Timetags |               Request Completion          |
+|----|--------|--------|--------|------------|-------------------------------------------|
+|11/24/2016|AWS t2.small| influx |   5    |    23967   | Completed 200 OK in 3172ms (Views: 1.4ms) |
+|11/24/2016|AWS t2.small| docker |   5    |    23757   | Completed 200 OK in 9192ms (Views: 3.2ms) |
+
 ### Development Status
 Reported in an email 22 Nov 2016:
 
