@@ -91,7 +91,7 @@ I, [2016-11-25T23:29:44.694482 #48]  INFO -- : Completed 200 OK in 4573ms (Views
 
 |System | Branch | N Vars | N Timetags |Database Samples|        Time(s)         |
 |----|--------|--------|--------|------------|----------|------------------------------------|
-|**11/24/2016 Create and seerve one day CSV file**|
+|**11/24/2016 Create and serve one day CSV file**|
 |AWS t2.small|influx|5|   23967   | 1.06M               |3.172|
 |AWS t2.small|docker|5|   23757   | 1.15M               |9.192|
 |OSX         |influx|5|   23323   | 5.50M               |2.501|
