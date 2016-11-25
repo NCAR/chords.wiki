@@ -83,18 +83,22 @@ We are not currently making use of the authentication mechanisms that are suppor
 implemented.
 
 ### Performance
+Times are determined from the total time reported in the Rails log:
+````
+ tail -f log/production.log | grep Completed
+I, [2016-11-25T23:29:44.694482 #48]  INFO -- : Completed 200 OK in 4573ms (Views: 11.7ms | ActiveRecord: 4535.9ms)
+````
 
-
-|Date| System | Branch | N Vars | N Timetags |Database Samples|        Request Completion          |
-|----|--------|--------|--------|------------|----------------|------------------------------------|
-|11/24/2016 Serve one day CSV file |
-|AWS t2.small|influx|5|   23967   | 1.06M          |Completed 200 OK in 3172ms (Views: 1.4ms) |
-|AWS t2.small|docker|5|   23757   | 1.15M          |Completed 200 OK in 9192ms (Views: 3.2ms) |
-|OSX         |influx|5|   23323   | 5.50M          |Completed 200 OK in 2501ms (Views: 0.5ms) |
-|11/25/2016 Dashboard Refresh|
-|AWS t2.small|influx|5|     | 1.49M          |Completed 200 OK in 1225ms (Views: 25.3ms) |
-|AWS t2.small|docker|5|     | 1.57M          |Completed 200 OK in 4573ms (Views: 11.7ms) |
-|OSX         |influx|5|     | 5.93M          |Completed 200 OK in 4624ms (Views: 32.2ms) |
+|System | Branch | N Vars | N Timetags |Database Samples|        Time(s)         |
+|----|--------|--------|--------|------------|----------|------------------------------------|
+|**11/24/2016 Create and seerve one day CSV file**|
+|AWS t2.small|influx|5|   23967   | 1.06M               |3.172|
+|AWS t2.small|docker|5|   23757   | 1.15M               |9.192|
+|OSX         |influx|5|   23323   | 5.50M               |2.501|
+|**11/25/2016 Dashboard Refresh**|
+|AWS t2.small|influx|5|     | 1.49M                     |1.225|
+|AWS t2.small|docker|5|     | 1.57M                     |4.573|
+|OSX         |influx|5|     | 5.93M                     |4.624|
 
 
 
