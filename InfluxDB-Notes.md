@@ -87,10 +87,16 @@ implemented.
 
 |Date| System | Branch | N Vars | N Timetags |Database Samples|        Request Completion          |
 |----|--------|--------|--------|------------|----------------|------------------------------------|
-| Serve one day CSV file |
-|11/24/2016|AWS t2.small|influx|5|   23967   | 1.06M          |Completed 200 OK in 3172ms (Views: 1.4ms) |
-|11/24/2016|AWS t2.small|docker|5|   23757   | 1.15M          |Completed 200 OK in 9192ms (Views: 3.2ms) |
-|11/24/2016|OSX         |influx|5|   23323   | 5.50M          |Completed 200 OK in 2501ms (Views: 0.5ms) |
+|11/24/2016 Serve one day CSV file |
+|AWS t2.small|influx|5|   23967   | 1.06M          |Completed 200 OK in 3172ms (Views: 1.4ms) |
+|AWS t2.small|docker|5|   23757   | 1.15M          |Completed 200 OK in 9192ms (Views: 3.2ms) |
+|OSX         |influx|5|   23323   | 5.50M          |Completed 200 OK in 2501ms (Views: 0.5ms) |
+|11/25/2016 Dashboard Refresh|
+|AWS t2.small|influx|5|     | 1.49M          |Completed 200 OK in 1225ms (Views: 25.3ms) |
+|AWS t2.small|docker|5|     | 1.57M          |Completed 200 OK in 4573ms (Views: 11.7ms) |
+|OSX         |influx|5|     | 5.93M          |Completed 200 OK in 4624ms (Views: 32.2ms) |
+
+
 
 ### Development Status
 Reported in an email 22 Nov 2016:
