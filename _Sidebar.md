@@ -22,7 +22,7 @@ Docker
 
 Influxdb
  * [[InfluxDB Notes|InfluxDB-Notes]]
- * [[InfluxDB Notes|InfluxDB-Performance]]
+ * [[InfluxDB Performance|InfluxDB-Performance]]
 
 Google Maps
 * [[Google Maps API|Google-Maps-API]]
