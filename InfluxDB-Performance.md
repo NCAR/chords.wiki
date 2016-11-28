@@ -23,5 +23,14 @@ I, [2016-11-25T23:29:44.694482 #48]  INFO -- : Completed 200 OK in 4573ms (Views
 |AWS t2.small|influx|5|     | 2.77M               |3.211|
 |AWS t2.small|docker|5|     | 2.87M               |failed|
 |OSX         |influx|5|     | 7.15M               |2.516|
+|**11/28/2016 InfluxDB V1.1**|
+|**11/28/2016 Dashboard Refresh**|
+|AWS t2.small|influx|5|     | 2.77M                     |4.971|
+|AWS t2.small|docker|5|     | 2.87M                     |8.597|
+|OSX         |influx|5|     | 7.15M                     |4.676|
+|**11/28/2016 Create and serve one day CSV file**|
+|AWS t2.small|influx|5|     | 2.77M               |3.065|
+|AWS t2.small|docker|5|     | 2.87M               |failed, > 25|
+|OSX         |influx|5|     | 7.15M               |1.968|
 
 
