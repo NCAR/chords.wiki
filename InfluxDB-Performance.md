@@ -19,7 +19,7 @@ I, [2016-11-25T23:29:44.694482 #48]  INFO -- : Completed 200 OK in 4573ms (Views
 |AWS t2.small|influx|5|     | 2.77M                     |5.499|
 |AWS t2.small|docker|5|     | 2.87M                     |8.692|
 |OSX         |influx|5|     | 7.15M                     |5.735|
-|**11/24/2016 Create and serve one day CSV file**|
+|**11/28/2016 Create and serve one day CSV file**|
 |AWS t2.small|influx|5|     | 2.77M               |3.211|
 |AWS t2.small|docker|5|     | 2.87M               |failed|
 |OSX         |influx|5|     | 7.15M               |2.516|
