@@ -29,7 +29,10 @@ I, [2016-11-25T23:29:44.694482 #48]  INFO -- : Completed 200 OK in 4573ms (Views
 |**12/05/2016**|
 |AWS t2.medium|influx |4       | 5.28M   | 9.521    |
 |AWS t2.medium|docker |4       | 5.72M   |16.660    |
-|OSX         |influx  |4       |10.00M   | 6.972    |
+|OSX          |influx |4       |10.00M   | 6.972    |
+|**12/10/2016**|
+|AWS t2.medium|influx |4       | 6.83M   | 6.515    |
+|AWS t2.medium|docker |4       | 6.98M   |15.085    |
 
 #### Package and Download One CSV File
 
@@ -56,5 +59,8 @@ I, [2016-11-25T23:29:44.694482 #48]  INFO -- : Completed 200 OK in 4573ms (Views
 |AWS t2.medium|influx |5     |4     | 5.28M               |2.737|
 |AWS t2.medium|docker |5     |4     | 5.72M               |failed, > 52|
 |OSX          |influx |5     |4     |10.00M               |2.525|
+|**12/05/2016**|
+|AWS t2.medium|influx |5     |4     | 6.83M               |1.887|
+|AWS t2.medium|docker |5     |4     | 6.98M               |failed, > 52|
 
 
