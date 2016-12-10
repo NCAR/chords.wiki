@@ -59,7 +59,7 @@ I, [2016-11-25T23:29:44.694482 #48]  INFO -- : Completed 200 OK in 4573ms (Views
 |AWS t2.medium|influx |5     |4     | 5.28M               |2.737|
 |AWS t2.medium|docker |5     |4     | 5.72M               |failed, > 52|
 |OSX          |influx |5     |4     |10.00M               |2.525|
-|**12/05/2016**|
+|**12/10/2016**|
 |AWS t2.medium|influx |5     |4     | 6.83M               |1.887|
 |AWS t2.medium|docker |5     |4     | 6.98M               |failed, > 52|
 
