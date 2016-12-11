@@ -86,7 +86,7 @@ to devise a more straightforward method for managing security keys.
 
 * The Docker app has a menu entry for installing/running Kitematic(beta), which is a great tool for monitoring and controlling your docker images and containers.
 
-* If your machine that is running docker sleeps, the docker engine time can be wrong when the machine resumes. The observable symptom is that the dashboard will not display correctly, since the data queries  are made relative to the current system time. The only fix is to restart the docker engine. The clock sync problem is mentioned on the forums, with the claim that they are working on the issue.
+* If you sleep the machine that is running docker, the docker engine time can be wrong when the machine resumes, and so the container times will be wrong. The observable symptom is that the dashboard will not display correctly, since the data queries  are made relative to the current system time. The only fix is to restart the docker engine. The clock sync problem is mentioned on the forums, with the claim that they are working on the issue.
 
 * _Note:_: If you find that localhost is not responding, try bringing CHORDS down and back up.
 
