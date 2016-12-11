@@ -79,14 +79,16 @@ CHORDS_DB_PW=chords_ec_demo docker-compose -p chords up -d
 ````
 
 ### Tips
-The CHORDS server has several security keys, including `SECRET_KEY_BASE` and `CHORDS_DB_PW`. These can be specified via environment variables, on the docker-compose command. `CHORDS_DB_PW` must be provided, as shown in the preceding 
+* The CHORDS server has several security keys, including `SECRET_KEY_BASE` and `CHORDS_DB_PW`. These can be specified via environment variables, on the docker-compose command. `CHORDS_DB_PW` must be provided, as shown in the preceding 
 instructions. `SECRET_KEY_BASE` will default to standard value, but it is highly recommended that you change this to a
 random sting of your choosing. Be sure to remember both values, as they will be needed for system restarts. We plan
 to devise a more straightforward method for managing security keys.
 
-The Docker app has a menu entry for installing/running Kitematic(beta), which is a great tool for monitoring and controlling your docker images and containers.
+* The Docker app has a menu entry for installing/running Kitematic(beta), which is a great tool for monitoring and controlling your docker images and containers.
 
-_Note:_: If you find that localhost is not responding, try bringing CHORDS down and back up.
+* If your machine that is running docker sleeps, the docker engine time can be wrong when the machine resumes. The observable symptom is that the dashboard will not display correctly, since the data queries  are made relative to the current system time. The only fix is to restart the docker engine. The clock sync problem is mentioned on the forums, with the claim that they are working on the issue.
+
+* _Note:_: If you find that localhost is not responding, try bringing CHORDS down and back up.
 
 ### More Information  
 * More [[CHORDS Docker tips|Docker-Details-and-Tips]] are available on the project wiki.
