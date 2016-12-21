@@ -33,6 +33,9 @@ I, [2016-11-25T23:29:44.694482 #48]  INFO -- : Completed 200 OK in 4573ms (Views
 |**12/10/2016**|
 |AWS t2.medium|influx |4       | 6.83M   | 6.515    |
 |AWS t2.medium|docker |4       | 6.98M   |15.085    |
+|**12/21/2016**|
+|AWS t2.small |influx |4       |11.14M   | 9.468    |
+|AWS t2.small |docker |4       |10.75M   |22.266    |
 
 #### Package and Download One CSV File
 
