@@ -50,3 +50,4 @@ Historical Archive
 * [[Developer-Telecon-12-12-2014|Developer-Telecon-12-12-2014]]
 * [[CHORDS-User-Experience|CHORDS-User-Experience]]
 * [[Developer-Telecon #01-July-09-2015|Developer-Telecon-#01-July-09-2015]]
+* [[Developer-Telecon #02-August-06-2015|Developer-Telecon-#02-August-06-2015]]
