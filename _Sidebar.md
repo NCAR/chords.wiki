@@ -45,4 +45,7 @@ Miscellaneous
 * [[Rails Tips|Rails-Tips]]
 * [[Ruby and Rails Resources|Ruby-and-Rails-Resources]]
 
+Historical Archive
+* [[Amazon Appliance Workflow|Amazon-Appliance-Workflow]]
+
 
