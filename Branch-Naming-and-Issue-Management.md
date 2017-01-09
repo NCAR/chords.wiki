@@ -15,35 +15,35 @@ Working Branch -> development/test -> (via pull request) master
 
 
 
-Tags/Labels
+####Tags/Labels
 
 
-Type of issue
-bug
-documentation
-enhancement
-feature
-fix
-QA
-question
-reports
-security
+* Type of issue
+* bug
+* documentation
+* enhancement
+* feature
+* fix
+* QA
+* question
+* reports
+* security
 
 
-Issue Category
-user interface
-Database
-Configuration
-Ops
-mobile
-Theming
+* Issue Category
+* user interface
+* Database
+* Configuration
+* Ops
+* mobile
+* Theming
 
-Priority
-HIGH PRIORITY
-wontfix
+* Priority
+* HIGH PRIORITY
+* wontfix
 
-Issue State
-CHECKED OUT
+* Issue State
+* CHECKED OUT
 
 
 Checking out and issue
