@@ -1,15 +1,16 @@
-Issue Naming
+
+##Issue Naming
+Issues should have a brief by descriptive name, and need to be tagged with a relevant 
 
 
-
-Branch Naming
+##Branch Naming
 Branches should be named according to the following pattern:
 {issue-type}-{issue-number}-{issue-descriptor}
 NO WORK SHOULD EVER BE DONE DIRECTLY ON MASTER
 
 Committing to a branch should always include the #issue_id so that github can automatically link the commit to the related issue
 
-Merge workflow
+####Merge workflow
 Working Branch -> development/test -> (via pull request) master
 
 
