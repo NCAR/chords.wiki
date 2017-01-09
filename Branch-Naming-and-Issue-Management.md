@@ -67,7 +67,7 @@ https://github.com/tiimgreen/github-cheat-sheet
 https://help.github.com/articles/github-flavored-markdown/
 
 
-####[Github style Guide|https://github.com/agis-/git-style-guide]
+####[Github style Guide](https://github.com/agis-/git-style-guide)
 
 
 
