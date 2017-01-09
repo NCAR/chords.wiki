@@ -56,30 +56,21 @@ Include the #issue-number in the message for each commit
 
 
 
-Github Best Practices and Resources
+****Github Best Practices and Resources****
 https://blog.bloc.io/github-best-practices/
 https://github.com/tiimgreen/github-cheat-sheet
 
 
-
-Learning Markdown
+## Potentially Useful References
+####Learning Markdown
 https://help.github.com/articles/github-flavored-markdown/
 
 
-
-Get DOI for CHORDS
-
-https://guides.github.com/activities/citable-code/
-
-
-
-
-Github style Guide
+####Github style Guide
 https://github.com/agis-/git-style-guide
 
 
-
-Git man pages
+####Git man pages
 https://git-scm.com/doc
 
 
