@@ -63,15 +63,9 @@ https://github.com/tiimgreen/github-cheat-sheet
 
 
 ## Potentially Useful References
-####Learning Markdown
-https://help.github.com/articles/github-flavored-markdown/
-
-
+####[Learning Markdown](https://help.github.com/articles/github-flavored-markdown/)
 ####[Github style Guide](https://github.com/agis-/git-style-guide)
+####[Git man pages](https://git-scm.com/doc)
 
-
-
-####Git man pages
-https://git-scm.com/doc
 
 
