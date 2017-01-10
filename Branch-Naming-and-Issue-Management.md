@@ -71,6 +71,6 @@ Include the #issue-number in the message for each commit
 ####[Learning markdown](https://help.github.com/articles/github-flavored-markdown/)
 ####[Github style guide](https://github.com/agis-/git-style-guide)
 ####[Git man pages](https://git-scm.com/doc)
-
+####(https://help.github.com/)
 
 
