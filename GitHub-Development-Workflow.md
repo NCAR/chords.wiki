@@ -1,17 +1,6 @@
 
-##Issue Naming
-Issues should have a brief by descriptive name, and need to be tagged with a relevant 
 
-
-##Branch Naming
-Branches should be named according to the following pattern:  
-**{issue-type}-{issue-number}-{issue-descriptor}**
-
-NO WORK SHOULD EVER BE DONE DIRECTLY ON MASTER
-
-Committing to a branch should always include the #issue_id so that github can automatically link the commit to the related issue
-
-####Development workflow
+##Development Workflow Overview
 * Create issue in github, making sure to add labels!
 * Create new working branch from the  **development** branch 
   * Branch naming scheme: {issue-type}-{issue-number}-{issue-descriptor}
@@ -47,6 +36,21 @@ Committing to a branch should always include the #issue_id so that github can au
 **Workflow status**
 * CHECKED OUT
 
+
+
+
+##Issue Naming
+Issues should have a brief by descriptive name, and need to be tagged with a relevant 
+
+
+
+##Branch Naming
+Branches should be named according to the following pattern:  
+**{issue-type}-{issue-number}-{issue-descriptor}**
+
+NO WORK SHOULD EVER BE DONE DIRECTLY ON MASTER
+
+Committing to a branch should always include the #issue_id so that github can automatically link the commit to the related issue
 
 Checking out and issue
 
