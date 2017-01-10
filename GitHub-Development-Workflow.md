@@ -13,27 +13,15 @@
 ##Labels
 
 ####**Issue Type**
-* feature
-* bug
-* fix
-* security
-* documentation
-* question
-* report
+* feature, bug, fix, security, documentation, question, report
 
+####**Issue Category**
+* UI, Theming, Database, Configuration, Ops
 
-**Issue Category**
-* UI
-* Theming
-* Database
-* Configuration
-* Ops
+####**Priority**
+* HIGH PRIORITY, won't fix
 
-**Priority**
-* HIGH PRIORITY
-* won't fix
-
-**Workflow status**
+####**Workflow status**
 * CHECKED OUT
 
 
