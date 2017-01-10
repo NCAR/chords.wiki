@@ -28,7 +28,7 @@ Committing to a branch should always include the #issue_id so that github can au
 ####Tags/Labels
 
 
-* **Type of issue**
+**Type of issue**
 * bug
 * documentation
 * enhancement
@@ -40,14 +40,14 @@ Committing to a branch should always include the #issue_id so that github can au
 * security
 
 
-* **Issue Category**
+**Issue Category**
 * User Interface
 * Theming
 * Database
 * Configuration
 * Ops
 
-* **Priority**
+**Priority**
 * HIGH PRIORITY
 * wontfix
 
