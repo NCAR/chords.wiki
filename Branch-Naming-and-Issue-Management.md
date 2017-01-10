@@ -19,10 +19,7 @@ Committing to a branch should always include the #issue_id so that github can au
 * **TEST**
 * Merge working branch back in to development
 * Submit pull request to merge development in to master
-
-
-
-####[Remove merged branch](http://gitready.com/beginner/2009/02/02/push-and-delete-branches.html)
+* [Remove merged branch](http://gitready.com/beginner/2009/02/02/push-and-delete-branches.html)
 
 
 
