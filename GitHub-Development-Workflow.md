@@ -13,7 +13,8 @@
 ##Labels
 
 ####**Issue Type**
-* feature, bug, fix, security, documentation, question, report
+* feature, bug, fix, security, documentation, question, report  
+The issue type selected should correspond to the branch name
 
 ####**Issue Category**
 * UI, Theming, Database, Configuration, Ops
