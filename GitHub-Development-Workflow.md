@@ -13,11 +13,12 @@
 ##Labels
 
 ####**Issue Type**
-* feature, bug, fix, security, documentation, question, report  
+* feature,  fix, security, documentation, question, report  
 The issue type selected should correspond to the branch name
 
 ####**Issue Category**
-* UI, Theming, Database, Configuration, Ops
+* Bug, UI, Theming, Database, Configuration, Ops  
+The category is to provide some context for the issue and to make it possible to sort and generate basic metrics is necessary
 
 ####**Priority**
 * HIGH PRIORITY, won't fix
