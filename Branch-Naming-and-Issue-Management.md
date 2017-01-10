@@ -11,7 +11,7 @@ NO WORK SHOULD EVER BE DONE DIRECTLY ON MASTER
 Committing to a branch should always include the #issue_id so that github can automatically link the commit to the related issue
 
 ####Development workflow
-* Create issue in github
+* Create issue in github, making sure to add labels!
 * Create new working branch from the  **development** branch 
   * Branch naming scheme: {issue-type}-{issue-number}-{issue-descriptor}
 * Perform work
