@@ -39,7 +39,7 @@ Committing to a branch should always include the #issue_id so that github can au
 
 
 **Issue Category**
-* User Interface
+* UI
 * Theming
 * Database
 * Configuration
@@ -47,7 +47,7 @@ Committing to a branch should always include the #issue_id so that github can au
 
 **Priority**
 * HIGH PRIORITY
-* wontfix
+* won't fix
 
 **Workflow status**
 * CHECKED OUT
