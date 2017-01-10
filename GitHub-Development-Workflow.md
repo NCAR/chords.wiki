@@ -23,10 +23,10 @@ Committing to a branch should always include the #issue_id so that github can au
 
 
 
-####Labels
+##Labels
 
 
-**Type of issue**
+####**Type of issue**
 * feature
 * bug
 * fix
