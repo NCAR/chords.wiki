@@ -5,7 +5,7 @@ Issues should have a brief by descriptive name, and need to be tagged with a rel
 
 ##Branch Naming
 Branches should be named according to the following pattern:  
-{issue-type}-{issue-number}-{issue-descriptor}
+**{issue-type}-{issue-number}-{issue-descriptor}**
 
 NO WORK SHOULD EVER BE DONE DIRECTLY ON MASTER
 
