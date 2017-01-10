@@ -29,15 +29,15 @@ Committing to a branch should always include the #issue_id so that github can au
 
 
 **Type of issue**
-* bug
-* documentation
-* enhancement
 * feature
+* bug
 * fix
+* documentation
 * QA
 * question
 * reports
 * security
+* information
 
 
 **Issue Category**
