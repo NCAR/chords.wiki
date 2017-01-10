@@ -51,7 +51,7 @@ Committing to a branch should always include the #issue_id so that github can au
 * HIGH PRIORITY
 * wontfix
 
-* **Workflow status**
+**Workflow status**
 * CHECKED OUT
 
 
