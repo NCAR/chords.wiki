@@ -10,8 +10,15 @@ NO WORK SHOULD EVER BE DONE DIRECTLY ON MASTER
 
 Committing to a branch should always include the #issue_id so that github can automatically link the commit to the related issue
 
-####Merge workflow
-Working Branch -> development/test -> (via pull request) master
+####Development workflow
+* Create issue in github
+* Create new working branch from the  **development** branch 
+  * Branch naming scheme: {issue-type}-{issue-number}-{issue-descriptor}
+* Perform work
+* **TEST**
+* Merge working branch back in to development
+* Submit pull request to merge development in to master
+
 
 
 ####[Remove merged branch](http://gitready.com/beginner/2009/02/02/push-and-delete-branches.html)
