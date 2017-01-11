@@ -54,7 +54,9 @@ Include the #issue-number in the message for each commit
 
 
 
-
+  
+  
+  
 
 
 
@@ -65,5 +67,3 @@ Include the #issue-number in the message for each commit
 ####[Github style guide](https://github.com/agis-/git-style-guide)
 ####[Git man pages](https://git-scm.com/doc)
 ####(https://help.github.com/)
-
-
