@@ -1,11 +1,12 @@
 
 
 ##Development Workflow Overview
-* Create issue in github, making sure to add labels!
+* Create issue in github if it doens't already esist
+* Add a "Issue Type" label to the issue
 * Create new working branch from the  **development** branch 
   * Branch naming scheme: {issue-type}-{issue-number}-{issue-descriptor}
 * Perform work
-* **TEST**
+* **TEST** and ensure your code is in a working state before pushing to origin!
 * Merge working branch back in to development
 * Submit pull request to merge development in to master
 * [Remove merged branch](http://gitready.com/beginner/2009/02/02/push-and-delete-branches.html)
