@@ -9,7 +9,7 @@ Project Management
 * [[Milestones|Milestones]]
 
 AWS
-* [[Amazon Apliance Workflow|Amazon-Appliance-Workflow]]
+* [[Amazon Appliance Workflow|Amazon-Appliance-Workflow]]
 * [[Overview|AWS:-Overview]]
 * [[Bringing up a new CHORDS Portal|AWS:-Bringing-up-a-new-CHORDS-Portal]]
 * [[Cloud Formation|AWS:-CloudFormation]]
