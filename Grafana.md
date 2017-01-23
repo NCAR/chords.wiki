@@ -26,10 +26,10 @@ deployments it also had to be exposed in the AWS template (_bin/cloud_formation/
 
 Steps:
 
-* Navigate the same IP as the CHORDS server, but with port 3000 specified. E.g ````http://localhost:3000```` 
-or ````http://ec2-29-11-207-71.us-west-2.compute.amazonaws.com:3000````
+* Navigate to the Grafana server, which is the same IP as the CHORDS server, but with port 3000 specified. 
+  E.g ````http://localhost:3000```` or ````http://ec2-29-11-207-71.us-west-2.compute.amazonaws.com:3000````
 * Login to the Grafana server.
-* Create the data source. Set the following:
+* Use the dropdown to create a data source. Set the following:
   * Name: Choose an appropriate name.
   * Type: InfluxDB
   * Url: The same IP as the CHORDS portal + :8086 (e.g. 
