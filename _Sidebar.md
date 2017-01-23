@@ -21,6 +21,7 @@ Docker
 * [[Docker on AWS|Docker-on-AWS]]
 * [[Docker on Raspberry Pi|Docker-on-Raspberry-Pi]]
 * [[Docker Details and Tips|Docker-Details-and-Tips]]
+* [[Running CHORDS on Windows 10|Running-CHORDS-on-Windows-10]]
 
 Influxdb
  * [[InfluxDB Notes|InfluxDB-Notes]]
