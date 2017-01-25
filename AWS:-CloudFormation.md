@@ -89,5 +89,20 @@ are the following sections:
   The Secret Key is only available once, when you create an Access Key. Save both in a secure location.
 
 ## Standalone AWS CLI
+The AWS command line program can be used to interact with stacks. It must be 
+installed, and then configured with the secret key id and the secret key. These are created 
+on the security tab for a user. If you loose the key, you can delete an existing key
+and create a new id/key pair. _Note:_ these credentials are not the same as the RSA ssh key 
+found in the .pem file.
+
 [Install the AWS CLI](http://docs.aws.amazon.com/cli/latest/userguide/installing.html).  
 [Configure AWS CLI](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html).  
+
+However you really can't seem to do much more with these than what you can get through the
+cloudformation web interface. 
+
+There are instruction in the AWS documentation for having the cfn logs saved to S3,
+so that they can be viewed if a cloudformation stack creation fails. The whole
+procedure is arcane and complicated. I never tried to get it to work.
+
+
