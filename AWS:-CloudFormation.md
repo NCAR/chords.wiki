@@ -101,7 +101,8 @@ found in the .pem file.
 However you really can't seem to do much more with these than what you can get through the
 cloudformation web interface. 
 
-There are instruction in the AWS documentation for having the cfn logs saved to S3,
+There are [instructions](https://aws.amazon.com/blogs/devops/view-cloudformation-logs-in-the-console/) 
+in the AWS documentation for having the cfn logs saved to S3,
 so that they can be viewed if a cloudformation stack creation fails. The whole
 procedure is arcane and complicated. I never tried to get it to work.
 
