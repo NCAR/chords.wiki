@@ -90,3 +90,4 @@ are the following sections:
 
 ## AWS CLI
 [Install the AWS CLI](http://docs.aws.amazon.com/cli/latest/userguide/installing.html).
+[Configure AWS CLI](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html)
