@@ -88,6 +88,6 @@ are the following sections:
   are part of the AWS IAM system. You can go to that page, select the user, and see a list of Access Key ID. 
   The Secret Key is only available once, when you create an Access Key. Save both in a secure location.
 
-## AWS CLI
-[Install the AWS CLI](http://docs.aws.amazon.com/cli/latest/userguide/installing.html).
-[Configure AWS CLI](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html)
+## Standalone AWS CLI
+[Install the AWS CLI](http://docs.aws.amazon.com/cli/latest/userguide/installing.html).  
+[Configure AWS CLI](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html).  
