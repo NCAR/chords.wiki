@@ -1,3 +1,6 @@
+**Note: the Raspberry Pi Docker configuration does not include influxdb and grafana yet. So consider it broken for the**
+**time being.**
+
 ### ToDo
 * NTP: 
   * Hypriotos seems to be running the ntp service, but the clock is not getting set. This fouls up the dashboard. (N.B. This turned out to be due to the NCAR network not allowing NTP messages to come into the network. In this case, set the time manually.)
