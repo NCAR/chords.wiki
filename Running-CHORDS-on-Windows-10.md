@@ -19,7 +19,7 @@ If you have not used Docker before here are a few things you should know.
  * [version 1.13.0-rc6](https://github.com/docker/toolbox/releases)
  * [version 1.10.0-rc2](https://github.com/docker/compose/releases)
 
-Once you have everything installed and set up open up powershell.
+Once you have everything installed and set up, open up powershell.
 
 **Powershell does not support the Linux style of environment.**
 
