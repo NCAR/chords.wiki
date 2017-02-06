@@ -31,9 +31,15 @@ ports:
 ````
  - Put the environment specs as an ".env" file (ex. Environment.env) in the same directory as the docker-compose.yml  
  - When you create the ".env" file make sure it contains "CHORDS_DB_PW=chords_ec_demo" in the text editor of your choice (ex. sublime) and **SAVE IT**
+
+**Note** Make sure to change these passwords. (Ones labeled PW)
 ````
-CHORDS_DB_PW=chords_ec_demo
+CHORDS_ADMIN_PW=chords_ec_demo
+CHORDS_GUEST_PW=guest
+DOCKER_TAG=development
+RAILS_ENV=production
 ````
+
 
 #### Install The Docker recipe
  * Open a terminal window
