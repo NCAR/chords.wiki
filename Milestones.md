@@ -14,7 +14,7 @@ Release 0.9, targeted for March 15, 2017
 - Project tracking & reporting
 - Update user documentation
 
-Release 1.0, targeted for September 20, 2017
+Release 1.0, targeted for September 30, 2017
 
 - Implement advanced graphing capabilities (using Grafana)
 - Define and implement the CHORDS portal API based on GeoWS
