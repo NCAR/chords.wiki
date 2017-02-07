@@ -12,7 +12,6 @@ Name | Affiliation | Role
 ----- | ----- | -----
 Charlie Martin | National Center for Atmospheric Research / Earth Observing Laboratory (NCAR/EOL) | Software Engineer
 Mike Dye | National Center for Atmospheric Research / Earth Observing Laboratory (NCAR/EOL) | Software Engineer
-Janine Aquino | National Center for Atmospheric Research / Earth Observing Laboratory (NCAR/EOL) | Project Manager
 
 ### Graduate student teams at CSU, UAH, UoM and Virginia Tech: provide interfaces to specific instrument streams, testing and assistance with small research team implementation and testing.
 
