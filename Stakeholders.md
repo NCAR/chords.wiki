@@ -7,15 +7,22 @@ Branko Kerkez | University of Michigan (UM) / Real-time water systems lab (CEE) 
 Sara Graves | University of Alabama - Huntsville (UAH) / (GHRC) | Co-PI
 Sarah Stamps | Virginia Tech (VT) Geodesy and Techtonophysics Lab| Co-PI
 
-### Software engineers from NCAR and CSU: provide software development, testing, and interfacing of instrument data streams. 
+### Software engineers from NCAR and UAH: provide software development, testing, and interfacing of instrument data streams. 
 Name | Affiliation | Role 
 ----- | ----- | -----
 Charlie Martin | National Center for Atmospheric Research / Earth Observing Laboratory (NCAR/EOL) | Software Engineer
 Mike Dye | National Center for Atmospheric Research / Earth Observing Laboratory (NCAR/EOL) | Software Engineer
+Ken Keiser | University of Alabama - Huntsville | Software Engineer
 
 ### Graduate student teams at CSU, UAH, UoM and Virginia Tech: provide interfaces to specific instrument streams, testing and assistance with small research team implementation and testing.
+Name | Affiliation | Role 
+----- | ----- | -----
+Ryan Gooch | Colorado State University | Research Assistant
+Matt Bartos | University of Michigan | Research Assistant
+Casey Calamaio | University of Alabama - Huntsville | Research Assistant
+Josh Jones | Virginia Tech | Research Assistant
 
-### Partners within the EarthCube community: UNAVCO (Geodesy), IRIS (Seismic, Oceans), CUAHSI (Hydrology), University of San Diego (Computer Science) ,University of Texas at Arlington (Urban Water).  
+### Partners within the EarthCube community: UNAVCO (Geodesy), IRIS (Seismic, Oceans), CUAHSI (Hydrology), University of San Diego (Computer Science), University of Texas at Arlington (Urban Water).  
 * UNAVCO, CUAHSI and IRIS: connect CHORDS streams to large and established archive systems and to disseminate new real-time data streams among their broad community of users 
 * University of San Diego: register the new real-time data streams and sensors among the broader EarthCube community. 
 * University of Texas at Arlington: provide critical scientific guidance as to the enhancements to CHORDS as well as in defining hydrology sensor needs and the most critical products from the voluminous data streams supplied by the CASA radar network. 
