@@ -21,9 +21,9 @@ cd <directory of choice>
 * Use _curl_ to fetch the configuration (_wget_ may be used also).   
 ````
 ### On Intel systems:
-curl -kL https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml > docker-compose.yml
+curl -kL https://github.com/NCAR/chords_portal/raw/development/docker-compose.yml > docker-compose.yml
 ### On Raspberry pi systems:
-curl -kL https://github.com/NCAR/chords_portal/raw/docker/rpi-docker-compose.yml > docker-compose.yml
+curl -kL https://github.com/NCAR/chords_portal/raw/development/rpi-docker-compose.yml > docker-compose.yml
 ````
 
 #### Download the CHORDS images
