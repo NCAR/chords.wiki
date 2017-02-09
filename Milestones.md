@@ -25,7 +25,7 @@ Release 1.0, targeted for October 1, 2017
 - Improve ontology handling
 - Preliminary support for radar imagery
 - Automate data aging
-- Address requirements and outcomes of the Summer 2017 CUAHSI workshop: “Sensor Network Bootcamp in an Urban Environment”, August 14-18, 2017
+- Address requirements and outcomes of the Summer 2017 CUAHSI workshop: “Sensor Network Bootcamp in an Urban Environment”, August 20-24, 2017
 - Version 1.0 release
 - Development testing
 - Improve the dashboard user interface
