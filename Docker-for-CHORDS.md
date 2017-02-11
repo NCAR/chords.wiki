@@ -20,18 +20,18 @@ cd <directory of choice>
 * Use _curl_ to fetch the configuration (_wget_ may be used also).   
 ````
 #### On Intel systems:
-curl -kL https://github.com/NCAR/chords_portal/raw/development/docker-compose.yml > docker-compose.yml
+curl -kL https://github.com/NCAR/chords/raw/development/docker-compose.yml > docker-compose.yml
 #### On Raspberry pi systems:
-curl -kL https://github.com/NCAR/chords_portal/raw/development/rpi-docker-compose.yml > docker-compose.yml
+curl -kL https://github.com/NCAR/chords/raw/development/rpi-docker-compose.yml > docker-compose.yml
 ````
 
 #### Create a configuration file
- * Fetch a configuration template, and save in a file named ````.env````:
+ * Fetch a configuration template, and save in a file named `.env`:
 
 ````
-curl -kL https://github.com/NCAR/chords_portal/raw/development/env-template > .env
+curl -kL https://github.com/NCAR/chords/raw/development/env-template > .env
 ````
- * Edit ````.env````, and change the password fields to secure values of your choice.
+ * Edit `.env`, and change the password fields to secure values of your choice.
 
 #### Download the CHORDS images
 * You will see many Docker layers being downloaded and extracted.  
