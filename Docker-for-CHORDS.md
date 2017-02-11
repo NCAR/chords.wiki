@@ -3,8 +3,8 @@ amazingly simple.
 
 ### Running a CHORDS Portal  
 #### Make sure that your docker engine is installed and running.
- * OSX: [Docker for Mac](https://docs.docker.com/engine/installation/mac/#/docker-for-mac) is fantastic on the Mac. (Tested to be working on Version 1.13.0-rc6-beta36 and docker-compose version 1.10.0-rc1)
- * W10: Untested yet, but [Docker for Windows](https://docs.docker.com/engine/installation/windows/#/docker-for-mac) should be just as great on Windows 10 Pro. 
+ * OSX: [Docker for Mac](https://docs.docker.com/engine/installation/mac/#/docker-for-mac) is fantastic on the Mac.
+ * W10 Pro: [Docker for Windows](https://docs.docker.com/engine/installation/windows/#/docker-for-mac)
  * W7: For us hapless Windows 7 users, we have to use the less elegant [Docker Toolbox](https://docs.docker.com/engine/installation/windows/#/docker-toolbox). 
  * Linux: See [instructions](https://docs.docker.com/engine/installation/linux/) for various flavors of this OS.
  * Raspberry Pi: See the easy to follow [[instructions|Docker-on-Raspberry-Pi]] for bringing up a Docker enabled
@@ -19,11 +19,19 @@ cd <directory of choice>
 
 * Use _curl_ to fetch the configuration (_wget_ may be used also).   
 ````
-### On Intel systems:
+#### On Intel systems:
 curl -kL https://github.com/NCAR/chords_portal/raw/development/docker-compose.yml > docker-compose.yml
-### On Raspberry pi systems:
+#### On Raspberry pi systems:
 curl -kL https://github.com/NCAR/chords_portal/raw/development/rpi-docker-compose.yml > docker-compose.yml
 ````
+
+#### Create a configuration file
+ * Fetch a configuration template, and save in a file named ````.env````
+
+````
+curl -kL https://github.com/NCAR/chords_portal/raw/development/chords > .env
+````
+ * Edit ````.env````, and change the password fields to secure values of your choice.
 
 #### Download the CHORDS images
 * You will see many Docker layers being downloaded and extracted.  
