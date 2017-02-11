@@ -26,10 +26,10 @@ curl -kL https://github.com/NCAR/chords_portal/raw/development/rpi-docker-compos
 ````
 
 #### Create a configuration file
- * Fetch a configuration template, and save in a file named ````.env````
+ * Fetch a configuration template, and save in a file named ````.env````:
 
 ````
-curl -kL https://github.com/NCAR/chords_portal/raw/development/chords > .env
+curl -kL https://github.com/NCAR/chords_portal/raw/development/env-template > .env
 ````
  * Edit ````.env````, and change the password fields to secure values of your choice.
 
@@ -41,7 +41,7 @@ docker-compose pull
 
 #### Run the CHORDS containers
 ````
-CHORDS_DB_PW=chords_ec_demo docker-compose -p chords up -d
+docker-compose -p chords up -d
 ````
 
 #### Monitor the CHORDS application startup (optional)
@@ -67,7 +67,7 @@ Raspberry Pi can take up to a couple of minutes.
 
 #### Shutting down the portal
 ````
-docker-compose  -p chords down  
+docker-compose -p chords down  
 ````
 * The CHORDS database will persist and be used the next time you run the CHORDS containers.
 
@@ -83,12 +83,11 @@ curl -kL https://github.com/NCAR/chords_portal/raw/docker/rpi-docker-compose.yml
 ````
 docker-compose pull
 docker-compose -p chords down
-CHORDS_DB_PW=chords_ec_demo docker-compose -p chords up -d
+docker-compose -p chords up -d
 ````
 
 ### Tips
-* The CHORDS server has several security keys, including `SECRET_KEY_BASE` and `CHORDS_DB_PW`. These can be specified via environment variables, on the docker-compose command. `CHORDS_DB_PW` must be provided, as shown in the preceding 
-instructions. `SECRET_KEY_BASE` will default to standard value, but it is highly recommended that you change this to a
+* The CHORDS server has several security keys, including `SECRET_KEY_BASE` and `CHORDS_ADMIN_PW`. These can be specified via environment variables in the ````.env```` File. `SECRET_KEY_BASE` will default to standard value, but it is highly recommended that you change this to a
 random sting of your choosing. Be sure to remember both values, as they will be needed for system restarts. We plan
 to devise a more straightforward method for managing security keys.
 
