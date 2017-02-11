@@ -19,7 +19,7 @@ yum install -y docker
 service start docker
 curl -L https://github.com/docker/compose/releases/download/1.8.0/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose
 chmod a+x /usr/local/bin/docker-compose
-curl -kL https://github.com/NCAR/chords_portal/raw/docker/docker-compose.yml > docker-compose.yml
+curl https://github.com/NCAR/chords_portal/raw/development/docker-compose.yml > docker-compose.yml
 /usr/local/bin/docker-compose pull
 /usr/local/bin/docker-compose -p chords up -d
 docker ps -a
