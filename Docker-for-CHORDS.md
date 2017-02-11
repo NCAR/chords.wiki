@@ -3,7 +3,6 @@ amazingly simple.
 
 ### Running a CHORDS Portal  
 #### Make sure that your docker engine is installed and running.
-**Note:** be sure to use the *beta* version of docker on your preferred system.
  * OSX: [Docker for Mac](https://docs.docker.com/engine/installation/mac/#/docker-for-mac) is fantastic on the Mac. (Tested to be working on Version 1.13.0-rc6-beta36 and docker-compose version 1.10.0-rc1)
  * W10: Untested yet, but [Docker for Windows](https://docs.docker.com/engine/installation/windows/#/docker-for-mac) should be just as great on Windows 10 Pro. 
  * W7: For us hapless Windows 7 users, we have to use the less elegant [Docker Toolbox](https://docs.docker.com/engine/installation/windows/#/docker-toolbox). 
