@@ -20,16 +20,16 @@ cd <directory of choice>
 * Use _curl_ to fetch the configuration (_wget_ may be used also).   
 ````
 #### On Intel systems:
-curl -kL https://github.com/NCAR/chords/raw/development/docker-compose.yml > docker-compose.yml
+curl -L https://github.com/NCAR/chords/raw/development/docker-compose.yml > docker-compose.yml
 #### On Raspberry pi systems:
-curl -kL https://github.com/NCAR/chords/raw/development/rpi-docker-compose.yml > docker-compose.yml
+curl -L https://github.com/NCAR/chords/raw/development/rpi-docker-compose.yml > docker-compose.yml
 ````
 
 #### Create a configuration file
  * Fetch a configuration template, and save in a file named `.env`:
 
 ````
-curl -kL https://github.com/NCAR/chords/raw/development/env-template > .env
+curl -L https://github.com/NCAR/chords/raw/development/env-template > .env
 ````
  * Edit `.env`, and change the password fields to secure values of your choice.
 
