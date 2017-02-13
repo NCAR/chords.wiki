@@ -86,6 +86,13 @@ docker-compose -p chords down
 docker-compose -p chords up -d
 ````
 
+#### Viz
+Hit the _Viz_ button to open a tab pointing to the builtin Grafana server.
+
+Login with admin/admin to begin configuring Grafana (login on the Raspbery Pi is admin/changeme). Change the admin password immediately. 
+
+_Add link to a CHORDS/Grafana tutorial here._
+
 ### Tips
 * The CHORDS server has several security keys, including `SECRET_KEY_BASE` and `CHORDS_ADMIN_PW`. These can be specified via environment variables in the ````.env```` File. `SECRET_KEY_BASE` will default to standard value, but it is highly recommended that you change this to a
 random sting of your choosing. Be sure to remember both values, as they will be needed for system restarts. We plan
