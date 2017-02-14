@@ -31,6 +31,7 @@ very helpful.
   [docs](https://docs.influxdata.com/influxdb/v1.0/guides/hardware_sizing/#general-hardware-guidelines-for-a-single-node),
   cardinalities of less than 100k are quite manageable on low end servers. For instance, this would support a schema 
   of three tags, each with 464 distinct values (464^3 == 100k).
+ * The `influx` program provides a command-line interface to the database server.
 
 ### Shards and Retention Policies
 A database is broken into storage chunks called _shards_. A shard is assigned a data retention policy (age), 
@@ -60,6 +61,28 @@ is a rational approach for enabling auto-pruning of the database.
 
 Database maintenance occurs approximately every 10 minutes. If you decrease the retention period, overage shards
 will be dropped at the next maintenance interval.
+
+There are many useful commands available with `influx` for examining the retention and shard characteristics, e.g.:
+```
+Connected to http://localhost:8086 version 1.2.0
+InfluxDB shell version: v1.1.1
+> show shard groups
+name: shard groups
+id	database		retention_policy	start_time		end_time		expiry_time
+--	--------		----------------	----------		--------		-----------
+1	_internal		monitor			2017-02-07T00:00:00Z	2017-02-08T00:00:00Z	2017-02-15T00:00:00Z
+...
+20	chords_ts_production	autogen			2016-07-18T00:00:00Z	2016-07-25T00:00:00Z	2017-02-20T00:00:00Z
+21	chords_ts_production	autogen			2016-07-25T00:00:00Z	2016-08-01T00:00:00Z	2017-02-27T00:00:00Z
+...
+60	chords_ts_production	autogen			2017-02-13T00:00:00Z	2017-02-20T00:00:00Z	2017-09-18T00:00:00Z
+
+> show retention policies
+name		duration	shardGroupDuration	replicaN	default
+----		--------	------------------	--------	-------
+autogen		5040h0m0s	168h0m0s		1		true
+50_weeks	8400h0m0s	168h0m0s		1		false
+```
 
 ### A Schema for CHORDS
 
