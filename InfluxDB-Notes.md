@@ -31,7 +31,7 @@ very helpful.
   [docs](https://docs.influxdata.com/influxdb/v1.0/guides/hardware_sizing/#general-hardware-guidelines-for-a-single-node),
   cardinalities of less than 100k are quite manageable on low end servers. For instance, this would support a schema 
   of three tags, each with 464 distinct values (464^3 == 100k).
- * The `influx` program provides a command-line interface to the database server.
+* The `influx` program provides a command-line interface to the database server.
 
 ### Shards and Retention Policies
 A database is broken into storage chunks called _shards_. A shard is assigned a data retention policy (age), 
