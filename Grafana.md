@@ -1,3 +1,5 @@
+_There is a very useful [introduction to Grafana with InfluxDB](http://docs.grafana.org/features/datasources/influxdb) on the Grafana site._
+
 [Grafana](http://grafana.org/) is a package that allows users to build real-time graphical dashboards that connect to
 various flavors of databases. InfluxDB is one of the supported databases, although there are a number of well know
 alternatives.
