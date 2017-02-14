@@ -32,6 +32,35 @@ very helpful.
   cardinalities of less than 100k are quite manageable on low end servers. For instance, this would support a schema 
   of three tags, each with 464 distinct values (464^3 == 100k).
 
+### Shards and Retention Policies
+A database is broken into storage chunks called _shards_. A shard is assigned a data retention policy (age), 
+and once a shard is older than that period, it is dropped. A shard also has an assigned time period, which defaults
+to 7 days.
+
+If not specified at database creation, a retention policy named _autogen_ is created and assigned. autogen has an 
+infinite duration. Databases can have multiple retention policies, with one of them tagged as the default. 
+
+When data is inserted, you can specify which retention policy to apply. If none is specified, the default policy is used.
+The chosen policy defines which shard the sample will go to. Likewise, when selecting data, if you don't specify
+a retention policy, data is fetched from the default one. 
+
+_Data that are in a non-default policy can only be retrieved by specifying the policy name in the select statement._
+
+Use the `CREATE RETENTION POLICY` statement to create a new retention policy.
+Use `ALTER RETENTION POLICY "policy_name" DURATION <time>` to change the length of an existing policy.
+Use `ALTER RETENTION POLICY "policy_name" DEFAULT` to select which policy is the default.
+
+It seems that multiple retention policies for a single database could lead to huge confusion. For example, 
+creating a new default policy will instantly make your existing data invisible to default queries. (Just
+use the `ALTER RETENTION POLICY "old_policy_name" DEFAULT` statement to return to the old policy, and your data will magically
+reappear.
+
+If you start out with the infinite autogen policy, it seems that simply changing its retention period (with ALTER)
+is a rational approach for enabling auto-pruning of the database.
+
+Database maintenance occurs approximately every 10 minutes. If you decrease the retention period, overage shards
+will be dropped at the next maintenance interval.
+
 ### A Schema for CHORDS
 
 Retain and use the ActiveRecord schema for all models except Measurement.
