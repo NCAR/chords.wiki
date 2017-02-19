@@ -4,6 +4,7 @@ Release 0.9, targeted for March 15, 2017
 - Configuration of github as the primary CHORDS Project management Tool
 - Tasks for CHORDS Version 0.9, to be completed March 15, 2017
 - Make InfluxDB the core time series database
+- Add Grafana visualization
 - Add GeoCSV and GeoJSON export
 - Improve code robustness
 - Implement flexible graphing capabilities (basic, for the Portal only)
