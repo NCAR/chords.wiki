@@ -1,0 +1,1 @@
+- Fix dashboard display to normalize the site histogram based on the sample rate
