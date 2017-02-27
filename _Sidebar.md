@@ -6,7 +6,7 @@ Project Management
 * [[Use Cases|Use Cases]]
 * [[Requirements|Requirements]]
 * [[Deliverables|Deliverables]]
-* [[Milestones|Milestones]]
+* [[Milestones Associated with a Release|Milestones]]
 * [["Sandbox" Milestones|CHORDS-"sandbox"-milestones]]
 * [[Github Workflow|GitHub-Development-Workflow]]
 
