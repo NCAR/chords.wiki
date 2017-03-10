@@ -37,7 +37,8 @@ ports:
 CHORDS_ADMIN_PW=chords_ec_demo
 CHORDS_GUEST_PW=guest
 DOCKER_TAG=development
-RAILS_ENV=production
+RAILS_ENV=development
+DB_RETENTION=52W
 ````
 
 
