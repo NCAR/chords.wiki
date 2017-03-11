@@ -29,9 +29,9 @@ curl -L https://github.com/NCAR/chords/raw/development/rpi-docker-compose.yml > 
  * Fetch a configuration template, and save in a file named `.env`:
 
 ````
-curl -L https://github.com/NCAR/chords/raw/development/env-template > .env
+curl -L https://github.com/NCAR/chords/raw/development/chords_env_template > .env
 ````
- * Edit `.env`, and change the password fields to secure values of your choice.
+ * Edit `.env`, change the password fields to secure values of your choice, and set other parameters.
 
 #### Download the CHORDS images
 * You will see many Docker layers being downloaded and extracted.  
