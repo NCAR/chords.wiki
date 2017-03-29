@@ -44,6 +44,7 @@ Miscellaneous
 * [[Development Notes|Development-Notes]]
 * [[Heroku|Heroku]]
 * [[Meteobridge|Meteobridge]]
+* [Migrating from mysql to mysql/influxdb portals](https://github.com/NCAR/chords/issues/171)
 * [[NCAR Wx Stations into CHORDS|NCAR-Wx-Stations-Into-CHORDS]]
 * [[PAWS to CHORDS|Paws_to_chords]]
 * [[Post Get Query Syntax|Post-Get-Query-Syntax]]
