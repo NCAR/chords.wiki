@@ -1,5 +1,5 @@
 * Is the main web site for CHORDS Portal description and help materials.
-* Is hosted on github.io: http://ncar.github.io/chords_portal/.
+* Is hosted on github.io: http://ncar.github.io/chords/.
 * Uses the static site builder Jekyll.
 * The document materials are in the _gh-pages_ branch (disconnected) of chords_portal. By virtue
 of being in this branch, github will render and serve the material on github.io. Github.io is Jekyll
