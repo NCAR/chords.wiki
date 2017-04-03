@@ -1,0 +1,34 @@
+This document is meant to serve as an overview of the tagging procedure and process we will follow during the course of the CHORDS 2016 development.
+
+## Github Tagging and Versioning
+Tagging
+master
+This is the main release branch, and will be tied to the docker image with the “latest” label
+All release versions will be on this branch, and will be designated with annotated tags (E.g. this is what live CHORDS portals will ALWAYS be running)
+development
+The main development branch into which each working branch will be merged when the related issue is complete
+working branches
+These branches are where ALL the actual work should be done. The CHORDS project follows a naming convention for branches. (Please read)
+
+## Versioning and Releases
+
+There will be three tiers of versioning following the format
+
+MAJOR_VERSION.minor_version.patch_number (E.g: 1.0.1)
+
+Major Version
+	These represent significant milestones, and do not occur frequently. 
+Minor Versions
+	Minor versions will be shipped after each sprint cycle. They represent incremental change when a smaller piece of functionality is ready to be deployed.
+Patch Number
+	Patches would include urgent bug fixes and security patches.  With any luck patches and bug fixes will be infrequent.
+
+
+Useful links:
+Git tagging
+Creating release with github
+Docker Tagging
+Latest
+The most recent version for the master branch on github
+Development
+The most recent version for the development branch on github
