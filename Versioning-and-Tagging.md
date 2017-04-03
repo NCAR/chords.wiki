@@ -25,8 +25,8 @@ Patch Number
 
 
 ### Useful links:
-* Git tagging
-* Creating release with github
+* [Git tagging](https://git-scm.com/book/en/v2/Git-Basics-Tagging)
+* [Creating release with github](https://help.github.com/articles/creating-releases/)
 
 ## Docker Tagging
 * Latest
