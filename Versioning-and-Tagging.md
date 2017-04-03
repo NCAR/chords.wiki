@@ -24,11 +24,12 @@ Patch Number
 	Patches would include urgent bug fixes and security patches.  With any luck patches and bug fixes will be infrequent.
 
 
-Useful links:
-Git tagging
-Creating release with github
-Docker Tagging
-Latest
-The most recent version for the master branch on github
-Development
-The most recent version for the development branch on github
+### Useful links:
+* Git tagging
+* Creating release with github
+
+## Docker Tagging
+* Latest
+** The most recent version for the master branch on github
+* Development
+** The most recent version for the development branch on github
