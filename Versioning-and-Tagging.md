@@ -1,14 +1,14 @@
 This document is meant to serve as an overview of the tagging procedure and process we will follow during the course of the CHORDS 2016 development.
 
 ## Github Tagging and Versioning
-Tagging
-master
-This is the main release branch, and will be tied to the docker image with the “latest” label
-All release versions will be on this branch, and will be designated with annotated tags (E.g. this is what live CHORDS portals will ALWAYS be running)
-development
-The main development branch into which each working branch will be merged when the related issue is complete
+### Tagging
+* master
+  * This is the main release branch, and will be tied to the docker image with the “latest” label
+  * All release versions will be on this branch, and will be designated with annotated tags (E.g. this is what live CHORDS portals will ALWAYS be running)
+* development
+  * The main development branch into which each working branch will be merged when the related issue is complete
 working branches
-These branches are where ALL the actual work should be done. The CHORDS project follows a naming convention for branches. (Please read)
+* These branches are where ALL the actual work should be done. The CHORDS project follows a [naming convention for branches](https://docs.google.com/document/d/1U7P8jxyW-7Hg5B6soWw92tD2ZA9sO2rdvw35xMyuwvs/edit). (Please read)
 
 ## Versioning and Releases
 
