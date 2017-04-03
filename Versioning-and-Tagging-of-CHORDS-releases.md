@@ -2,13 +2,13 @@ This document is meant to serve as an overview of the tagging procedure and proc
 
 ## Github Tagging and Versioning
 ### Tagging
-* master
+* **master**
   * This is the main release branch, and will be tied to the docker image with the “latest” label
   * All release versions will be on this branch, and will be designated with [annotated tags](https://git-scm.com/book/en/v2/Git-Basics-Tagging) (E.g. this is what live CHORDS portals will ALWAYS be running)
-* development
+* **development**
   * The main development branch into which each working branch will be merged when the related issue is complete
-working branches
-* These branches are where ALL the actual work should be done. The CHORDS project follows a [naming convention for branches](https://docs.google.com/document/d/1U7P8jxyW-7Hg5B6soWw92tD2ZA9sO2rdvw35xMyuwvs/edit). (Please read)
+* **working branches**
+  * These branches are where ALL the actual work should be done. The CHORDS project follows a [naming convention for branches](https://docs.google.com/document/d/1U7P8jxyW-7Hg5B6soWw92tD2ZA9sO2rdvw35xMyuwvs/edit). (Please read)
 
 ## Versioning and Releases
 
@@ -16,11 +16,11 @@ There will be three tiers of versioning following the format
 
 MAJOR_VERSION.minor_version.patch_number (E.g: 1.0.1)
 
-* Major Version
+* **Major Version**
   * These represent significant milestones, and do not occur frequently. 
-* Minor Versions
+* **Minor Versions**
   * Minor versions will be shipped after each sprint cycle. They represent incremental change when a smaller piece of functionality is ready to be deployed.
-* Patch Number
+* **Patch Number**
   * Patches would include urgent bug fixes and security patches.  With any luck patches and bug fixes will be infrequent.
 
 
@@ -29,7 +29,7 @@ MAJOR_VERSION.minor_version.patch_number (E.g: 1.0.1)
 * [Creating release with github](https://help.github.com/articles/creating-releases/)
 
 ## Docker Tagging
-* Latest
+* **Latest**
   * The most recent version for the master branch on github
-* Development
+* **Development**
   * The most recent version for the development branch on github
