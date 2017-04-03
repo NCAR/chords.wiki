@@ -4,7 +4,7 @@ This document is meant to serve as an overview of the tagging procedure and proc
 ### Tagging
 * master
   * This is the main release branch, and will be tied to the docker image with the “latest” label
-  * All release versions will be on this branch, and will be designated with annotated tags (E.g. this is what live CHORDS portals will ALWAYS be running)
+  * All release versions will be on this branch, and will be designated with [annotated tags](https://git-scm.com/book/en/v2/Git-Basics-Tagging) (E.g. this is what live CHORDS portals will ALWAYS be running)
 * development
   * The main development branch into which each working branch will be merged when the related issue is complete
 working branches
