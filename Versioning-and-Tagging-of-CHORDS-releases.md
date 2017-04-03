@@ -16,12 +16,12 @@ There will be three tiers of versioning following the format
 
 MAJOR_VERSION.minor_version.patch_number (E.g: 1.0.1)
 
-Major Version
-	These represent significant milestones, and do not occur frequently. 
-Minor Versions
-	Minor versions will be shipped after each sprint cycle. They represent incremental change when a smaller piece of functionality is ready to be deployed.
-Patch Number
-	Patches would include urgent bug fixes and security patches.  With any luck patches and bug fixes will be infrequent.
+* Major Version
+  * These represent significant milestones, and do not occur frequently. 
+* Minor Versions
+  * Minor versions will be shipped after each sprint cycle. They represent incremental change when a smaller piece of functionality is ready to be deployed.
+* Patch Number
+  * Patches would include urgent bug fixes and security patches.  With any luck patches and bug fixes will be infrequent.
 
 
 ### Useful links:
