@@ -30,6 +30,6 @@ Patch Number
 
 ## Docker Tagging
 * Latest
-** The most recent version for the master branch on github
+  * The most recent version for the master branch on github
 * Development
-** The most recent version for the development branch on github
+  * The most recent version for the development branch on github
