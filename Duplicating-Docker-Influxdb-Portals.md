@@ -39,6 +39,15 @@ writing out wal file data for chords_ts_production/autogen...complete.
 > docker cp chords-influxdb.line chords_influxdb:/
 > docker exec -it chords_influxdb influx -username admin -password <very_secret> -database chords_ts_production \
   -import -path=/chords-influxdb.line -compressed -precision=ns
+2017/04/19 15:58:16 Processed 100000 lines.  Time elapsed: 1.062434386s.  Points per second (PPS): 94123
+2017/04/19 15:58:17 Processed 200000 lines.  Time elapsed: 2.145215863s.  Points per second (PPS): 93230
+2017/04/19 15:58:18 Processed 300000 lines.  Time elapsed: 3.18700255s.  Points per second (PPS): 94132
+2017/04/19 15:58:19 Processed 400000 lines.  Time elapsed: 4.250657365s.  Points per second (PPS): 94103
+2017/04/19 15:58:20 Processed 500000 lines.  Time elapsed: 5.28452076s.  Points per second (PPS): 94615
+2017/04/19 15:58:21 Processed 600000 lines.  Time elapsed: 6.353640307s.  Points per second (PPS): 94434
+2017/04/19 15:58:22 Processed 1 commands
+2017/04/19 15:58:22 Processed 691524 inserts
+2017/04/19 15:58:22 Failed 0 inserts
 > docker exec -it chords_influxdb rm /chords-influxdb.line
 > docker exec -it chords_influxdb rm chords-influxdb.line  # remove the dump file from the container
 ```
