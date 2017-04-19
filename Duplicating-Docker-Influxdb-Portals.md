@@ -26,7 +26,7 @@ and copy it from the container to the host:
   -datadir /var/lib/influxdb/data -waldir /var/lib/influxdb/wal -compress -out chords-influxdb.line
 writing out tsm file data for chords_ts_production/autogen...complete.
 writing out wal file data for chords_ts_production/autogen...complete.
-> docker cp chords_influxdb:chords-influxdb.line
+> docker cp chords_influxdb:chords-influxdb.line .
 > ls -lh chords-influxdb.line 
 -rw-r--r-- 1 root root 2.9M Apr 19 15:26 chords-influxdb.line
 > docker exec -it chords_influxdb rm chords-influxdb.line  # remove the dump file from the container
