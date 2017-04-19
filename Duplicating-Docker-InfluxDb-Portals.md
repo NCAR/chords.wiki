@@ -8,6 +8,11 @@ want to copy only the data in the database, rather than the complete database co
 its metadata, shards, etc.
 3. Duplicate the Grafana dashboards.
 
+_One of the cool things about this procedure is that you can can keep repeating the influxdb transfer from the
+old portal to the new one. The existing data will just be replaced in the new portal, and any newer data added.
+It's very useful if you want to test a new portal with existing data, and when you are satisfied that it is 
+working, just do a final transfer before switching to the new portal._
+
 ## CHORDS Portal Configuration Migration
 * Export the configuration from the old portal (via the configuration page).
 * Import the configuration into the new portal.
@@ -27,13 +32,18 @@ writing out wal file data for chords_ts_production/autogen...complete.
 > docker exec -it chords_influxdb rm chords-influxdb.line  # remove the dump file from the container
 ```
 
-* Copy _chords-influxdb.line_ to the new portal host.
+* Copy _chords-influxdb.line_ to the new portal.
 
 * Copy the line data file to the influxdb container on the new portal, and run the ```influxdb``` command to populate influxdb:
 ```
 > docker cp chords-influxdb.line chords_influxdb:/
-> docker exec -it chords_influxdb 
+> docker exec -it chords_influxdb influx -username admin -password <very_secret> -database chords_ts_production \
+  -import -path=/chords-influxdb.line -compressed -precision=ns
 > docker exec -it chords_influxdb rm /chords-influxdb.line
+> docker exec -it chords_influxdb rm chords-influxdb.line  # remove the dump file from the container
 ```
 
 ## Grafana Dashboard Migrations
+* Save the configuration for each dashboard in Grafana on the old portal,  via _Share Dashboard->Export->Save to File_
+* Log in as admin on the new portal's Grafana.
+* Import each saved dashboard json file via _Dashboards->Import->Upload .json file_
