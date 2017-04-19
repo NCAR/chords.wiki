@@ -47,3 +47,7 @@ writing out wal file data for chords_ts_production/autogen...complete.
 * Save the configuration for each dashboard in Grafana on the old portal,  via _Share Dashboard->Export->Save to File_
 * Log in as admin on the new portal's Grafana.
 * Import each saved dashboard json file via _Dashboards->Import->Upload .json file_
+
+## Other
+* The influxdb dump is _fast_ and efficient. On tzvolcano with 18M samples, it took about 20s to create the compressed line file, which was only 58M.
+
