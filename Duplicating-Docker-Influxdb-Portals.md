@@ -48,7 +48,6 @@ writing out wal file data for chords_ts_production/autogen...complete.
 2017/04/19 15:58:22 Processed 1 commands
 2017/04/19 15:58:22 Processed 691524 inserts
 2017/04/19 15:58:22 Failed 0 inserts
-> docker exec -it chords_influxdb rm /chords-influxdb.line
 > docker exec -it chords_influxdb rm chords-influxdb.line  # remove the dump file from the container
 ```
 
