@@ -38,6 +38,7 @@ Ingest Utilities
 * [[UDP Forwarding|udp_forwarder]]
 
 Miscellaneous
+* [[Github/Dockerhub release scheme|Versioning-and-Tagging-of-CHORDS-releases]]
 * [[CHORDS gh-pages and jeykll|CHORDS-Portal-Web-Site]]
 * [[Bootstrap|Bootstrap]]
 * [[CHORDS Portal Web Site|CHORDS-Portal-Web-Site]]
