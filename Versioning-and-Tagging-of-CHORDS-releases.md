@@ -10,7 +10,7 @@ Example|Docker Tag|Git Release <br/>(annotated tag)  | Git Branch | Use
 **development**|development |_none_ |development |A docker image created for development testing.
 **pg_test**    |_custom_    |_none_ |_any_       |Any custom image that a developer wants distribute for testing.
 
-* The **latest** Docker image will be a copy of the most current git release or the master branch, and is the recommended stable distribution.
+* The **latest** Docker image will be a copy of the most current git release of the master branch, and is the recommended stable distribution.
 * The **development** images are for development testing and will be pushed to Dockerhub on an ad-hoc basis. 
 * The **custom** images are for special situations and developer testing.
 
