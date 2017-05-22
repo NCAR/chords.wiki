@@ -1,6 +1,22 @@
 This document is meant to serve as an overview of the tagging procedure and process we will follow during the course of the CHORDS 2016 development.
 
-## Github Tagging and Versioning
+Github release tagging, branch naming, and Docker image tagging will follow a defined protocol.
+
+## Summary of Docker Tags
+Example|Docker Tag|Git Release <br/>(annotated tag)  | Git Branch | Use
+---------------|------------------|------------------|------------|------------
+**latest**     |latest            |major.minor.patch |master      |The current head of the git master branch. Every merge to master will have an annotated git tag.
+**0.9.4**      |major.minor.patch |major.minor.patch |master      |Historic releases will be available as tagged Docker images.  
+**development**|development       |_none_            |development |A docker image created for development testing.
+**pg_test**    |_custom_          | _none_           |_any_       |Any custom image that a developer wants distribute for testing.
+
+* The **latest** Docker image will be a copy of the most current git release, and is the recommended stable distribution.
+* The **development** images are for development testing and will be pushed to Dockerhub on an ad-hoc basis. 
+* The **custom** images are for special situations and developer testing.
+
+## Tagging and Versioning
+
+
 ### Tagging
 * **master**
   * This is the main release branch, and will be tied to the docker image with the “latest” label
