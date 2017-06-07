@@ -74,9 +74,9 @@ The [Getting Started Guide](http://docs.grafana.org/guides/getting_started/) is 
 learning about Grafana.
 
 ### Tips
-* You can reconfigure the portal using ```python chords_control --config```. Backup copies of the configuration
+* You reconfigure the portal using ```python chords_control --config```. Backup copies of the configuration
 files are created in case you need to go back. Once you have set the CHORDS admin password and the secret key base,
-you should not change them. Otherwise, the Rails application ill not be able to access the CHORDS databases.
+you should not change them. Otherwise, the Rails application will not be able to access the CHORDS databases.
 
 * If you sleep the machine that is running docker, the docker engine time can be wrong when the machine resumes, and so the container times will be wrong. The observable symptom is that the dashboard will not display correctly, since the data queries  are made relative to the current system time. The only fix is to restart the docker engine. The clock sync problem is mentioned on the forums, with the claim that they are working on the issue.
 
