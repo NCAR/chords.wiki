@@ -5,6 +5,7 @@ _Note: On systems where docker requires root, you may need to use sudo to run th
 
 #### Requirements:
  * python (Linux and MacOS have this by default)
+ * curl (Linux and MacOS have this by default)
  * A running docker system
    * OSX: [Docker for Mac](https://docs.docker.com/engine/installation/mac/#/docker-for-mac) is fantastic on the Mac.
    * W10 Pro: [Docker for Windows](https://docs.docker.com/engine/installation/windows/#/docker-for-mac)
