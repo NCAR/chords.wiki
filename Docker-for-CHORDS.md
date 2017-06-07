@@ -34,9 +34,8 @@ python chords_control --run
 
 #### Verify that the server is functional:
 * Point your browser at the CHORDS portal by entering the IP address of the system into the address bar.
-It can take quite awhile for the initial page load to finish, as the server initializes its caches. A
+It can take quite a while for the initial page load to finish, as the server initializes its caches. A
 Raspberry Pi can take up to a couple of minutes.
-(_TO DO: This section needs to be modified to explain access from external machines._)
  - On OSX, use `localhost`
  - On Linux, use ?
  - On W10, use ?
@@ -70,11 +69,12 @@ docker logs -f chords_app
 ````
 
 #### Viz
-Hit the _Viz_ button to open a tab pointing to the builtin Grafana server.
+Hit the _Visualization_ button to open a tab pointing to the builtin Grafana server.
 
 Login with admin/admin to begin configuring Grafana (login on the Raspbery Pi is admin/changeme). Change the admin password immediately. 
 
-_Add link to a CHORDS/Grafana tutorial here._
+The [Getting Started Guide](http://docs.grafana.org/guides/getting_started/) is a good place to begin
+learning about Grafana.
 
 ### Tips
 * You can reconfigure the portal using ```python chords_control --config```. Backup copies of the configuration
