@@ -34,15 +34,11 @@ python chords_control --run
 ````
 
 #### Verifying:
-* Point your browser at the CHORDS portal by entering the IP address of the system into the address bar.
-It can take quite a while for the initial page load to finish, as the server initializes its caches. A
-Raspberry Pi can take up to a couple of minutes.
- - On OSX, use `localhost`
- - On Linux, use ?
- - On W10, use ?
- - On W7 machines, get the IP from  the output of:  
+* Point your browser at the CHORDS portal by entering the IP address of the system into the address bar. This may be
+_localhost_ if CHORDS is on the same machine as you browser. On W7 machines, get the IP from  the output of: 
 ````docker-machine ip````
-
+* It can take quite a while for the initial page load to finish, as the server initializes its caches. A
+Raspberry Pi can take up to a couple of minutes. 
 * Sign in with admin@chordsrt.com (realtimedata). Immediately change the account password (under Users).
 
 #### Shutting down:
@@ -69,7 +65,7 @@ python chords_control --run
 docker logs -f chords_app
 ````
 
-#### Viz
+#### Visualization
 Hit the _Visualization_ button to open a tab pointing to the builtin Grafana server.
 
 Login with admin/admin to begin configuring Grafana (login on the Raspbery Pi is admin/changeme). Change the admin password immediately. 
