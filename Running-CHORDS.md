@@ -23,13 +23,10 @@ cd <configuration directory>
 # Fetch the CHORDS management script
 curl -O  https://raw.githubusercontent.com/NCAR/chords/master/chords_control
 
-# Update the CHORDS software
-python chords_control --update
-
 # Create configuration files (_chords.yml_ and _.env_ will be created)
 python chords_control --config
 
-# Update the CHORDS software again
+# Update the CHORDS software
 python chords_control --update
 ````
 
