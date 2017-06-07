@@ -18,7 +18,7 @@ AWS
 * [[EC2 Costing and Memory Constraints|AWS:-EC2-Costing-and-Memory-Constraints]]
 
 Docker
-* [[Docker for Chords|Docker-for-CHORDS]]
+* [[Running CHORDs|Running-CHORDS]]
 * [[Docker on AWS|Docker-on-AWS]]
 * [[Duplicating Docker/Influxdb portals|Duplicating-Docker-Influxdb-Portals]]
 * [[Docker on Raspberry Pi|Docker-on-Raspberry-Pi]]
