@@ -13,7 +13,7 @@ _Note: On systems where docker requires root, you may need to use sudo to run th
    * Raspberry Pi: See the easy to follow [[instructions|Docker-on-Raspberry-Pi]] for bringing up a Docker enabled
    Raspberry Pi.
 
-#### Installation and Running:
+#### Installation:
 ````
 # Select the configuration directory
 cd <configuration directory>
@@ -26,12 +26,14 @@ python chords_control --config
 
 # Update the CHORDS software
 python chords_control --update
+````
 
-# Run CHORDS
+#### Running:
+````
 python chords_control --run
 ````
 
-#### Verify that the server is functional:
+#### Verifying:
 * Point your browser at the CHORDS portal by entering the IP address of the system into the address bar.
 It can take quite a while for the initial page load to finish, as the server initializes its caches. A
 Raspberry Pi can take up to a couple of minutes.
@@ -43,14 +45,14 @@ Raspberry Pi can take up to a couple of minutes.
 
 * Sign in with admin@chordsrt.com (realtimedata). Immediately change the account password (under Users).
 
-#### Shutting down the portal:
+#### Shutting down:
 ````
 python chords_control --stop  
 ````
 * The CHORDS database will persist and be used the next time you run the CHORDS containers.
 
 
-#### Updating your portal:
+###:
 ````
 curl -O  https://raw.githubusercontent.com/NCAR/chords/master/chords_control
 python chords_control --config
@@ -59,7 +61,7 @@ python chords_control --stop
 python chords_control --run
 ````
 
-#### Monitoring the CHORDS application startup (optional):
+#### Monitoring startup (optional):
 * You can watch the startup log for the chords application. It's not critical,
   but can be useful for diagnosing problems, and for monitoring the tedious
   asset compilation process, which takes several minutes on the Raspberry Pi:  
