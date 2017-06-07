@@ -52,7 +52,7 @@ python chords_control --stop
 * The CHORDS database will persist and be used the next time you run the CHORDS containers.
 
 
-###:
+#### Updating:
 ````
 curl -O  https://raw.githubusercontent.com/NCAR/chords/master/chords_control
 python chords_control --config
