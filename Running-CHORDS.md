@@ -13,7 +13,7 @@ _Note: On systems where docker requires root, you may need to use sudo to run th
    * Raspberry Pi: See the easy to follow [[instructions|Docker-on-Raspberry-Pi]] for bringing up a Docker enabled
    Raspberry Pi.
 
-#### Installation:
+#### Installation and Running:
 ````
 # Select the configuration directory
 cd <configuration directory>
