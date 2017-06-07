@@ -1,8 +1,7 @@
 CHORDS configuration and control are performed by running a python management script from the
 directory containing the configuration files.
 
-_Note: On some systems, you may need to use _sudo_ when you run these commands, if your docker
-requires admin access._
+_Note: On systems where docker requires root, you may need to use sudo to run these commands._
 
 #### Requirements:
  * python (Linux and MacOS have this by default)
