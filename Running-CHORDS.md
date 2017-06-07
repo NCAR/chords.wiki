@@ -41,7 +41,8 @@ _localhost_ if CHORDS is on the same machine as you browser. On W7 machines, get
 ````docker-machine ip````
 * It can take quite a while for the initial page load to finish, as the server initializes its caches. A
 Raspberry Pi can take up to a couple of minutes. 
-* Sign in with admin@chordsrt.com (realtimedata). Immediately change the account password (under Users).
+* Sign in with admin@chordsrt.com (realtimedata). Immediately change the account password (under Users). You will
+  probably also want to uncheck "Restrict viewing of data" (under Configure).
 
 #### Shutting down:
 ````
