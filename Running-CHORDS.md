@@ -25,6 +25,7 @@ cd <configuration directory>
 curl -O  https://raw.githubusercontent.com/NCAR/chords/master/chords_control
 
 # Create configuration files (_chords.yml_ and _.env_ will be created)
+# (Be prepared to enter an admin password of your choosing.)
 python chords_control --config
 
 # Update the CHORDS software
