@@ -72,7 +72,7 @@ docker logs -f chords_app
 #### Visualization
 Hit the _Visualization_ button to open a tab pointing to the builtin Grafana server.
 
-Login with admin/admin to begin configuring Grafana (login on the Raspbery Pi is admin/changeme). Change the admin password immediately. 
+Login with admin/<CHORDS_ADMIN_PW> to begin configuring Grafana (login on the Raspbery Pi is admin/changeme).
 
 The [Getting Started Guide](http://docs.grafana.org/guides/getting_started/) is a good place to begin
 learning about Grafana.
