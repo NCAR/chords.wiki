@@ -35,7 +35,7 @@ sudo date -s 20160920T2021
 
 ### Install and Run CHORDS
 An RPi Docker image _ncareol/rpi-chords_ is on Docker Hub. Just follow the standard 
-[[CHORDS Docker instructions|Docker-for-CHORDS]] to install and run on the RPi.
+[[CHORDS Docker instructions|running-CHORDS]] to install and run on the RPi.
 
 ### Building the CHORDS image for Raspberry Pi
 The Docker image can be built on the RPi. Due to QEMU capability in Docker for OSX, it 
