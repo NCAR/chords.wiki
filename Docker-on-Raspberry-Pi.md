@@ -26,7 +26,7 @@ Power up the RPi system and login:
 ````
 # If chords.local is not found, you will have to discover the IP 
 # address that has been assigned by DNS, and use that instead.
-ssh pirate@chords.local # password: hypriot
+ssh pirate@chords-pi.local # password: hypriot
 ````
 Set the system time (UTC), which is necessary for the repository pulls to pass authentication:  
 ````
