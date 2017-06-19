@@ -64,10 +64,10 @@ python chords_control --stop
 python chords_control --run
 ````
 
-#### Monitoring startup (optional):
-* You can watch the startup log for the chords application. It's not critical,
+#### Monitoring:
+* You can watch the log for the chords application. It's not critical,
   but can be useful for diagnosing problems, and for monitoring the tedious
-  asset compilation process, which takes several minutes on the Raspberry Pi:  
+  startup procedure, which takes several minutes on the Raspberry Pi:  
 ````
 docker logs -f chords_app
 ````
