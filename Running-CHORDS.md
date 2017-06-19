@@ -75,10 +75,20 @@ docker logs -f chords_app
 #### Visualization
 Hit the _Visualization_ button to open a tab pointing to the builtin Grafana server.
 
-Login with admin/<CHORDS_ADMIN_PW> to begin configuring Grafana (login on the Raspbery Pi is admin/changeme).
+Login with admin/admin to begin configuring Grafana (login on the Raspbery Pi is admin/changeme). You
+will want to change this password.
 
 The [Getting Started Guide](http://docs.grafana.org/guides/getting_started/) is a good place to begin
-learning about Grafana.
+learning about Grafana. Data Source parameters are:
+
+|Parameter|Value|
+|---------|-----|
+|Name|CHORDS|
+|Type|InfluxDB
+|URL|http://localhost:8086|
+|Access|direct|
+|Database|chords_ts_production|
+|User|guest:guest|
 
 ### Tips
 * You reconfigure the portal using ```python chords_control --config```. Backup copies of the configuration
