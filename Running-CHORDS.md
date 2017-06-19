@@ -41,7 +41,7 @@ python chords_control --run
 
 #### Verifying:
 * Point your browser at the CHORDS portal by entering the IP address of the system into the address bar. This may be
-_localhost_ if CHORDS is on the same machine as you browser. On W7 machines, get the IP from the output of: 
+_localhost_ if CHORDS is on the same machine as your browser. On W7 machines, get the IP from the output of: 
 ````docker-machine ip````
 * It can take quite a while for the initial page load to finish, as the server initializes its caches. A
 Raspberry Pi can take up to a couple of minutes. 
