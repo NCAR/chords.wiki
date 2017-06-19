@@ -1,6 +1,7 @@
 CHORDS is packaged as a collection of [Docker containers](https://hub.docker.com/r/ncareol/chords/). 
 Configuration and control of these containers are performed by running a python management script. The script
-shares the directory containing CHORDS configuration files.
+shares the directory containing CHORDS configuration files. ```python chords_control --help```
+explains the script options.
 
 _Note: On systems where docker requires root, you may need to use sudo to run these commands._
 
@@ -25,7 +26,7 @@ cd <configuration directory>
 # Fetch the CHORDS management script
 curl -O  https://raw.githubusercontent.com/NCAR/chords/master/chords_control
 
-# Create configuration files (_chords.yml_ and _.env_ will be created)
+# Create configuration files (chords.yml and .env will be created)
 # (Be prepared to enter an admin password of your choosing.)
 python chords_control --config
 
