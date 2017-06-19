@@ -1,5 +1,4 @@
-**Note: the Raspberry Pi Docker configuration does not include influxdb and grafana yet. So consider it broken for the**
-**time being.**
+**Note: the Raspberry Pi Docker now includes influxdb and grafana yet.**
 
 ### ToDo
 * NTP: 
