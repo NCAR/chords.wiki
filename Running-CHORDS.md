@@ -91,4 +91,4 @@ you should not change them. Otherwise, the Rails application will not be able to
 
 ### More Information  
 * More [[CHORDS Docker tips|Docker-Details-and-Tips]] are available on the project wiki.
-* The CHORDS docker images are served from Docker Hub [repository](https://hub.docker.com/r/ncareol/chords_app/).
+* The CHORDS docker images are served from Docker Hub [repository](https://hub.docker.com/r/ncareol/chords/).
