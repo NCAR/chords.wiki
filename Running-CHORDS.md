@@ -16,7 +16,7 @@ _Note: On systems where docker requires root, you may need to use sudo to run th
    * Raspberry Pi: See the easy to follow [[instructions|Docker-on-Raspberry-Pi]] for bringing up a Docker enabled
    Raspberry Pi.
  * Port 25 must be open. Port 3000 must be open for the Grafana visualization, but you can use CHORDs without this 
-   feature. In most cases these seem to be open.
+   feature. In most systems these ports seem to be open.
 
 #### Installation:
 ````
