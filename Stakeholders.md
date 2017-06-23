@@ -22,6 +22,12 @@ Matt Bartos | University of Michigan | Research Assistant
 Casey Calamaio | University of Alabama - Huntsville | Research Assistant
 Josh Jones | Virginia Tech | Research Assistant
 
+### Undergraduate Interns: Improve documentation, research technologies and standards, develop software and implement specific features for the project.
+Name | Affiliation | Role 
+----- | ----- | -----
+Robyn Collins | Red Rocks Community College | Applied Science Student
+Terre Yang | University of California Berkeley | Computer Science Student
+
 ### Partners within the EarthCube community: UNAVCO (Geodesy), IRIS (Seismic, Oceans), CUAHSI (Hydrology), University of San Diego (Computer Science), University of Texas at Arlington (Urban Water).  
 * UNAVCO, CUAHSI and IRIS: connect CHORDS streams to large and established archive systems and to disseminate new real-time data streams among their broad community of users 
 * University of San Diego: register the new real-time data streams and sensors among the broader EarthCube community. 
