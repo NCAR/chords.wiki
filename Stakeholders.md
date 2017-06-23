@@ -25,8 +25,8 @@ Josh Jones | Virginia Tech | Research Assistant
 ### Undergraduate Interns: Improve documentation, research technologies and standards, develop software and implement specific features for the project.
 Name | Affiliation | Role 
 ----- | ----- | -----
-Robyn Collins | Red Rocks Community College | Applied Science Student
-Terre Yang | University of California Berkeley | Computer Science Student
+Robyn Collins | Red Rocks Community College | Applied Science Student (January 2017 - March 2017)
+Terre Yang | University of California Berkeley | Computer Science Student (May 2017 - August 2017)
 
 ### Partners within the EarthCube community: UNAVCO (Geodesy), IRIS (Seismic, Oceans), CUAHSI (Hydrology), University of San Diego (Computer Science), University of Texas at Arlington (Urban Water).  
 * UNAVCO, CUAHSI and IRIS: connect CHORDS streams to large and established archive systems and to disseminate new real-time data streams among their broad community of users 
