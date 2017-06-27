@@ -1,4 +1,5 @@
-CHORDS is packaged as a collection of [Docker containers](https://hub.docker.com/r/ncareol/chords/). 
+CHORDS is packaged as a collection of [Docker containers](https://hub.docker.com/r/ncareol/chords/),
+which can be run on a Linux, MacOS or Windows system.
 Configuration and control of these containers are performed by running a python management script. The script
 shares the directory containing CHORDS configuration files. ```python chords_control --help```
 explains the script options.
