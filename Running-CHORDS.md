@@ -7,7 +7,7 @@ explains the script options.
 _Note: On systems where docker requires root, you may need to use sudo to run these commands._
 
 #### Requirements:
- * python 2.7 (Linux and MacOS have this by default; [install](https://www.python.org/downloads/windows/) on Windows)
+ * python 2.7 (Linux and MacOS have this by default; [install](https://www.python.org/downloads/windows/) on Windows). If you prefer python 3, but have python 2 as well, you can alter the 'python' commands below to 'python2'.
  * curl (Linux and MacOS have this by default; [install](https://help.zendesk.com/hc/en-us/articles/229136847-Installing-and-using-cURL#install) on Windows)
  * A running docker system
    * OSX: [Docker for Mac](https://docs.docker.com/engine/installation/mac/#/docker-for-mac) is fantastic on the Mac.
