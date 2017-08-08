@@ -53,6 +53,7 @@ Miscellaneous
 * [[Postgres Testing|Postgres-Testing]]
 * [[Rails Tips|Rails-Tips]]
 * [[Ruby and Rails Resources|Ruby-and-Rails-Resources]]
+* [[CUAHSI Archive|CUAHSI Archive]]
 
 Historical Archive
 * [[Amazon Appliance Workflow|Amazon-Appliance-Workflow]]
