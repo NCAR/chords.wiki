@@ -24,7 +24,7 @@
 Note: If new sites, instruments, or variables are added, be sure to also configure them in the archive.
 
 ## Monitoring the archive  
-The archive jobs link on the archive configuration page leads to a list of existing archive jobs. Each archive job corresponds to a specific time frame as set by the push frequency. Each archive job will have one of the following statuses:
+The archive jobs link on the archive configuration page leads to a list of existing archive jobs. Each archive job corresponds to a specific time frame as determined by the push frequency. Each archive job will have one of the following statuses:
 * **scheduled:** data values are scheduled to be pushed into the archive
 * **success:** data values were successfully pushed into the archive
 * **failure:** one or more data values failed to be pushed into the archive.
