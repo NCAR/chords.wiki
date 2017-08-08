@@ -5,7 +5,7 @@
 
 **2. Archive configuration**
 
-* Select CUAHSI as the archive name and push frequency.  
+* Select CUAHSI as the archive name and choose a push frequency.  
 * Enter archive URL, username, and password.
 
 **3. Create sites, instruments and variables**
