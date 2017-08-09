@@ -16,10 +16,11 @@
 * Specify a measured property and general category for each variable.
 
 **4. Configure resources**  
-* Return to archive configuration page
-* Configure resources in the following order: sources, sites, instruments, variables
+* Return to archive configuration page.
+* Configure resources in the following order: sources, sites, instruments, variables.
 
 **5. The archive is now ready to receive data!**  
+* Click on the Check Configuration and Enable Archiving to start sending data. 
 
 Note: If new sites, instruments, or variables are added, be sure to also configure them in the archive.
 
@@ -30,3 +31,9 @@ The archive jobs link on the archive configuration page leads to a list of exist
 * **failure:** one or more data values failed to be pushed into the archive.
 
 If an archive job has failed, the message will contain the timestamps of the measurements that could not be pushed and the error that occurred.
+
+## Archive Limitations  
+The archive system is linked to CUAHSI's HydroServer Lite. There are currently some limitation to this system:  
+* Multiple pushes of the same resource or data value will go through. We have implemented duplicate checking for resources within CHORDS to prevent this from occurring, but be aware that duplicate pushes are possible.
+* All resources (sources, sites, instruments, and variables) must be configured before activating the enable archiving button.
+* Common configuration errors include not having unique site codes or site names, using a units or measured property ontology other than CUAHSI, and not specifying a site type, topic category, general category, or measured property.
