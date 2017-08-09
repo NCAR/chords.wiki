@@ -1,12 +1,12 @@
-## Setting up a CUAHSI archive
+## Connecting CHORDS streams to a CUAHSI archive
 **1. Portal configuration**  
 
-* Both the units ontology and the measured property ontologies need to be set to CUAHSI.  
+* Both the units ontology and the measured property ontologies need to be set to "CUAHSI".  
 
 **2. Archive configuration**
 
-* Select CUAHSI as the archive name and choose a push frequency.  
-* Enter archive URL, username, and password.
+* Select CUAHSI as the archive name and choose a push frequency which determines how often the data are archived.  
+* Enter HydroServer Lite archive URL, username, and password.
 
 **3. Create sites, instruments and variables**
 
