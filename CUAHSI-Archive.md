@@ -7,7 +7,7 @@
 
 * Click on the Archive button from your portal
 
-<img class="img-responsive" src="blob/gh-pages/images/Archive_Step2_pt1.png" alt="Archive button">
+<img class="img-responsive" src="https://github.com/NCAR/chords/blob/gh-pages/images/Archive_Step2_pt1.png?raw=true" alt="Archive button">
 
 * Select CUAHSI as the archive name and choose a push frequency which determines how often the data are archived.  
 * Enter HydroServer Lite archive URL, username, and password.
