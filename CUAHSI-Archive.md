@@ -9,7 +9,7 @@
 
 <img class="img-responsive" src="https://github.com/NCAR/chords/blob/gh-pages/images/Archive_Step2_pt1.png?raw=true" alt="Archive button">
 
-* Select CUAHSI as the archive name and choose a push frequency which determines how often the data are archived.  Click the **Enable Archiving** button. Enter the following information:
+* Select CUAHSI as the archive name and choose a push frequency which determines how often the data are archived. Enter the following information:
 
 `````
 Base URL of Archive: http://hydroportal.cuahsi.org/CHORDS/index.php
@@ -19,6 +19,8 @@ Archive Password: chords
 `````
 
 <img class="img-responsive" src="https://github.com/NCAR/chords/blob/gh-pages/images/Archive_Step2_pt2.png?raw=true" alt="Configure Archive">
+
+* Click **Save*
 
 **3. Create sites, instruments and variables**
 
