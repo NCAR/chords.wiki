@@ -20,7 +20,7 @@ Archive Password: chords
 
 <img class="img-responsive" src="https://github.com/NCAR/chords/blob/gh-pages/images/Archive_Step2_pt2.png?raw=true" alt="Configure Archive">
 
-* Click **Save*
+* Click **Save**
 
 **3. Create sites, instruments and variables**
 
