@@ -9,8 +9,10 @@
 
 <img class="img-responsive" src="https://github.com/NCAR/chords/blob/gh-pages/images/Archive_Step2_pt1.png?raw=true" alt="Archive button">
 
-* Select CUAHSI as the archive name and choose a push frequency which determines how often the data are archived.  
+* Select CUAHSI as the archive name and choose a push frequency which determines how often the data are archived.  Click the **Enable Archiving** button.
 * Enter HydroServer Lite archive URL, username, and password.
+
+<img class="img-responsive" src="https://github.com/NCAR/chords/blob/gh-pages/images/Archive_Step2_pt2.png?raw=true" alt="Archive button">
 
 **3. Create sites, instruments and variables**
 
