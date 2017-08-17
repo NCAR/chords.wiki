@@ -5,6 +5,10 @@
 
 **2. Archive configuration**
 
+* Click on the Archive button from your portal
+
+
+
 * Select CUAHSI as the archive name and choose a push frequency which determines how often the data are archived.  
 * Enter HydroServer Lite archive URL, username, and password.
 
