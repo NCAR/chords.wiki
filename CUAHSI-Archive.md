@@ -38,7 +38,7 @@ Archive Password: chords
 * Return to archive configuration page.
 * Configure resources in the following order: sources, sites, instruments, variables:
 
-<img class="img-responsive" src="https://github.com/NCAR/chords/blob/gh-pages/images/Archive_Step3_pt1.png?raw=true" alt="Configure Archive">
+<img class="img-responsive" src="https://github.com/NCAR/chords/blob/gh-pages/images/Archive_Step4_pt1.png?raw=true" alt="Configure Archive">
 
 **5. The archive is now ready to receive data!**  
 * Click on the Check Configuration and click on **Enable Archiving** to start sending data. 
