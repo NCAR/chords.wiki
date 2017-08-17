@@ -22,12 +22,15 @@ Archive Password: chords
 
 * Click **Save**
 
-**3. Create sites, instruments and variables**
+**3. Verify sites, instruments and variables**
 
-* Site names and CUAHSI site codes need to be unique.  
-* Specify a site type for each site.  
-* Specify a topic category for each instrument.
-* Specify a measured property and general category for each variable.
+* Site names and CUAHSI site codes need to be unique.  Be sure you have: 
+* Specified a site type for each site.  
+<img class="img-responsive" src="https://github.com/NCAR/chords/blob/gh-pages/images/Archive_Step3_pt1.png?raw=true" alt="Configure Archive">
+* Specified a topic category for each instrument.
+<img class="img-responsive" src="https://github.com/NCAR/chords/blob/gh-pages/images/Archive_Step3_pt2.png?raw=true" alt="Configure Archive">
+* Specified a measured property and general category for each variable.
+<img class="img-responsive" src="https://github.com/NCAR/chords/blob/gh-pages/images/Archive_Step3_pt3.png?raw=true" alt="Configure Archive">
 
 **4. Configure resources**  
 * Return to archive configuration page.
