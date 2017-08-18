@@ -26,4 +26,46 @@ latest: Pulling from library/alpine
 failed to register layer: devmapper: Thin Pool has 47639 free data blocks which is less than minimum required 163840 free data blocks. Create more free space in thin pool or use dm.min_free_space option to change behavior
 ```
 
+The advice for this is to completely remove docker. But this would wipe out the tzvolcano data. Also, I didn't want to loose the CHORDS image that was running currently, since it is 'latest', and a pull would have gotten a much newer one. To deal with these issues, the following was performed:
+```
+# Save the CHORDS image: 
+docker save <image_id> > ~/chords.img
+# Save the CHORDS volumes: 
+tar -cvf /var/lib/docker/volumes ~/volumes.tar
+# Uninstall docker: 
+service docker stop 
+yum remove docker
+# Get rid of docker artifacts: 
+mv /var/lib/docker /var/lib/docker.save
+# Reinstall docker:
+yum install docker
+# Restore the volumes: 
+cd /var/lib/docker; tar -xvf ~/volumes.tar
+# Restart docker: 
+service docker start
+```
+
+At this point, docker was functioning properly. I was able to pull the
+alpine image, and ```docker volume ls``` showed the CHORDS volumes were intact.
+
+Finally, it was time to restore the CHORDS images:
+```
+cd
+docker-compose -p chords pull
+docker rmi ncareol/chords:latest
+docker load < ~/chords.img
+docker images
+docker tag <image_id> ncareol/chords:latest
+docker images
+```
+
+After verify that the images were correct, the portal was restarted:
+```
+docker-compose -p chords up -d
+```
+
+*The saving feature of this activity was the fact that I was able to save and restore 
+the named volumes just by copying the existing contents of /var/lib/docker/volumes 
+into the new /var/lib/docker/volumes.
+
 
