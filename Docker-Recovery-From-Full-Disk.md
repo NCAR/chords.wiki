@@ -51,12 +51,15 @@ alpine image, and ```docker volume ls``` showed the CHORDS volumes were intact.
 
 Finally, it was time to restore the CHORDS images:
 ```
+# Pull the images
 cd
 docker-compose -p chords pull
+# replace ncareol/chords:latest with the saved version
 docker rmi ncareol/chords:latest
 docker load < ~/chords.img
 docker images
 docker tag <image_id> ncareol/chords:latest
+# Verify
 docker images
 ```
 
