@@ -6,7 +6,7 @@ The tzvolcano portal ran out of disk space. These are the relevant factors:
   the volume page shows a disk type of 'gp2' for other instance types.
 * It appears that you can't resize this type of disk.
 
-I was able to log into tzvolcano, but I couldn't do anything with docker, due to the lack of disk space. To increase the disk space, I did the following from the ec2 console ([here](https://n2ws.com/how-to-guides/how-to-change-your-ebs-volume-type.html) is guidance on [changing storage types]):
+I was able to log into tzvolcano, but I couldn't do anything with docker, due to the lack of disk space. To increase the disk space, I did the following from the ec2 console ([here](https://n2ws.com/how-to-guides/how-to-change-your-ebs-volume-type.html) is guidance on changing storage types):
 * Stop the tzvolcano instance.
 * Write down the availability zone of the instance (uswest-2b).
 * Write down the root device name for the instance (/dev/sda1).
