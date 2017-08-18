@@ -63,13 +63,13 @@ docker tag <image_id> ncareol/chords:latest
 docker images
 ```
 
-After verify that the images were correct, the portal was restarted:
+After verifying that the images were correct, the portal was restarted:
 ```
 docker-compose -p chords up -d
 ```
 
-*The saving feature of this activity was the fact that I was able to save and restore 
+_The saving feature of this activity was the fact that I was able to save and restore 
 the named volumes just by copying the existing contents of /var/lib/docker/volumes 
-into the new /var/lib/docker/volumes.
+into the new /var/lib/docker/volumes._
 
 
