@@ -40,7 +40,8 @@ mv /var/lib/docker /var/lib/docker.save
 # Reinstall docker:
 yum install docker
 # Restore the volumes: 
-cd /var/lib/docker; tar -xvf ~/volumes.tar
+cd /var/lib/docker
+tar -xvf ~/volumes.tar
 # Restart docker: 
 service docker start
 ```
