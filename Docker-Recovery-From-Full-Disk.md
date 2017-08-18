@@ -2,7 +2,7 @@ This emergency recovery was triggered by issue #375.
 
 The tzvolcano portal ran out of disk space. These are the relevant factors:
 * The m3.large instance creates a root disk of 8G. We typically bump this up to 20G for tzvolcano.
-* But the instance type of m3.large had created a root disk of type standard. Normally
+* But the instance type of m3.large had created a root disk of type 'standard'. Normally
   the volume page shows a disk type of 'gp2' for other instance types.
 * It appears that you can't resize this type of disk.
 
