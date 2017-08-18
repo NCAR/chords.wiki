@@ -17,7 +17,7 @@ I was able to log into tzvolcano, but I couldn't do anything with docker, due to
 * Restart the instance.
 
 I ssh'ed back into tzvolcano. It now had plenty of free disk space. However, docker was completely hosed, apparently from
-a corrupted devicemapper scheme. Any docker command would produce a result such as:
+a corrupted devmapper scheme. Any docker command would produce a result such as:
 ```
 [root@ip-172-31-45-116 ~]# docker pull alpine
 Using default tag: latest
