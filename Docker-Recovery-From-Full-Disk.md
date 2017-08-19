@@ -26,7 +26,7 @@ latest: Pulling from library/alpine
 failed to register layer: devmapper: Thin Pool has 47639 free data blocks which is less than minimum required 163840 free data blocks. Create more free space in thin pool or use dm.min_free_space option to change behavior
 ```
 
-The advice for this is to completely remove docker. But this would wipe out the tzvolcano data. Also, I didn't want to loose the CHORDS image that was running currently, since it is 'latest', and a pull would have gotten a much newer one. To deal with these issues, the following was performed:
+The advice for this is to completely remove docker. But this would wipe out the tzvolcano data. Also, I didn't want to lose the CHORDS image that was running currently, since it is 'latest', and a pull would have gotten a much newer one. To deal with these issues, the following was performed:
 ```
 # Save the CHORDS image: 
 docker save <image_id> > ~/chords.img
@@ -68,7 +68,7 @@ After verifying that the images were correct, the portal was restarted:
 docker-compose -p chords up -d
 ```
 
-_The saving feature of this activity was the fact that I was able to save and restore 
+_A critical aspect of this exercise was the fact that I was able to save and restore 
 the named volumes just by copying the existing contents of /var/lib/docker/volumes 
 into the new /var/lib/docker/volumes._
 
