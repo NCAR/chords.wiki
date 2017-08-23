@@ -1,7 +1,7 @@
 ## Connecting CHORDS streams to a CUAHSI archive
 **1. Portal configuration**  
 
-* The domain name to the fully qualified domain name or IP address of your portal.
+* Set the domain name to the fully qualified domain name or IP address of your portal.
 * Both the units ontology and the measured property ontologies need to be set to "CUAHSI".  
 
 **2. Archive configuration**
