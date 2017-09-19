@@ -30,6 +30,10 @@ Influxdb
  * [[InfluxDB Performance|InfluxDB-Performance]]
  * [[Grafana|Grafana]]
 
+Data Formats
+ * [[GeoCSV|Geo-CSV]]
+ * [[CSV versus GeoCSV|CSV-vs-GeoCSV]]
+
 Google Maps
 * [[Google Maps API|Google-Maps-API]]
 
