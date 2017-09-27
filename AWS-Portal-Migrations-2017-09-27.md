@@ -1,4 +1,4 @@
-We used this opportunity to instal chords_control on the AWS instances. In the future, the CloudFormation template
+We used this opportunity to install chords_control on the AWS instances. In the future, the CloudFormation template
 will be modified to use chords_control right off the bat.
 
 * Become root. We will be working in /chords.
