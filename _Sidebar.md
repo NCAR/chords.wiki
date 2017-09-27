@@ -11,6 +11,7 @@ Project Management
 * [[Github Workflow|GitHub-Development-Workflow]]
 
 AWS
+* [[AWS Portal Migrations|AWS-Portal-Migrations-2017-09-27]]
 * [[Amazon Appliance Workflow|Amazon-Appliance-Workflow]]
 * [[Overview|AWS:-Overview]]
 * [[Bringing up a new CHORDS Portal|AWS:-Bringing-up-a-new-CHORDS-Portal]]
