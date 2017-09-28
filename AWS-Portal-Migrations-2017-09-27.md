@@ -1,7 +1,11 @@
 We used this opportunity to install chords_control on the AWS instances. In the future, the CloudFormation template
 will be modified to use chords_control right off the bat.
+* Preparations:
+  * On AWS, create an ec2 snapshot of the instance volume.
+  * ssh into the portal, exec into chords_influxdb, and dump the influxdb database to a file. Use the command copied from  _bin/influxdb/export_influxdb_tsdata_file.sh_. Exit chords_influxdb. Use ```docker cp ...``` to copy the dump file to _~ec2-user/_. Then copy this file off of the AWS instance. (This process can be done from the portal configure interface, if the database is small enough).
+  * From the portal website configure page, export the portal configuration.
 
-* Become root. We will be working in /chords.
+* ssh into the portal, and become root. We will be working in /chords.
 ```
 sudo -i
 ```
