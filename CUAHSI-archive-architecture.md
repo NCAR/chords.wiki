@@ -7,5 +7,7 @@ The CUAHSI archive integration consists of the following elements:
 * ArchiveJob MVC
   * This MVC acts a a job scheduler, tracking the status of which data need to be archived
   * It also tracks the success status of each attempted transmission 
+  * Jobs are created by the archive:create_jobs rake task (this is called by the cron job)
+  * Data are sent to the archive by the archive:send_data rake task
 * 
   
