@@ -9,5 +9,14 @@ The CUAHSI archive integration consists of the following elements:
   * It also tracks the success status of each attempted transmission 
   * Jobs are created by the archive:create_jobs rake task (this is called by the cron job)
   * Data are sent to the archive by the archive:send_data rake task
-* 
+* Contact Info fields were added to the Profile (this is required by CUAHSI)
+* Several Controlled Vocabularies / Ontologies were integrated into the portal specifically to enable CUAHSI compatibility:
+  * MeasuredProperties
+  * SiteType
+  * TopicCategory
+  * Units
+  * GeneralCategory 
+
+
+
   
