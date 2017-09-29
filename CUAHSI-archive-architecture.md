@@ -1,5 +1,11 @@
 The CUAHSI archive integration consists of the following elements:
 * Archive MVC 
   * This defines which archive is selected along with a couple of configuration parameters such as user credentials
-  *currently this is limited to CUAHSI
-* ArchiveJob MVC 
+  * Currently this is limited to CUAHSI
+  * It also schedules cron jobs using the "Whenever" gem 
+  * Credential are securely stored stored in the config/archive.yml file
+* ArchiveJob MVC
+  * This MVC acts a a job scheduler, tracking the status of which data need to be archived
+  * It also tracks the success status of each attempted transmission 
+* 
+  
