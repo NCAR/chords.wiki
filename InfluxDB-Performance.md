@@ -1,4 +1,10 @@
 ### Performance
+
+***Note: the Docker performance numbers were measured when the influx database was
+located within the docker image, which imposes a severe penalty. We have since
+located the database in a docker volume, which should provide near-native
+performance.***
+
 Times are determined from the total time reported in the Rails log:
 ````
  tail -f log/production.log | grep Completed
@@ -65,5 +71,4 @@ I, [2016-11-25T23:29:44.694482 #48]  INFO -- : Completed 200 OK in 4573ms (Views
 |**12/10/2016**|
 |AWS t2.medium|influx |5     |4     | 6.83M               |1.887|
 |AWS t2.medium|docker |5     |4     | 6.98M               |failed, > 52|
-
 
