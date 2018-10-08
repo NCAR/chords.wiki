@@ -16,6 +16,8 @@ InfluxDB times for _select count(value) from "tsdata"_, and total page render ti
 |   2   |  4.0G  |      3261ms |    4926ms   |
 |   4   |  4.0G  |      1841ms |    2862ms   |
  
+## Observed Values
+
 ### 1 vCPU, 1.7GB
 ```
 I, [2018-10-08T17:12:53.421890 #8516]  INFO -- : Started GET "/dashboard" for 128.117.153.159 at 2018-10-08 17:12:53 +0000
