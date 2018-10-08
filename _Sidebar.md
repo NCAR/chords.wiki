@@ -31,7 +31,8 @@ Mail
 
 Influxdb
  * [[InfluxDB Notes|InfluxDB-Notes]]
- * [[InfluxDB Performance|InfluxDB-Performance]]
+ * [[InfluxDB Dashboard Page Performance|InfluxDB-Measurement-Count-Performance]]
+ * [[InfluxDB Performance|InfluxDB-Performance]] (deprecated)
  * [[Grafana|Grafana]]
 
 Data Formats
